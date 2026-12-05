@@ -1,0 +1,46 @@
+{
+  "n_sig": {
+    "all": {
+      "median_diff_is_minus_en": -1.0,
+      "n_en_gt_is": 19,
+      "n_is_gt_en": 13,
+      "n_pairs_nonzero": 32,
+      "n_tie": 4,
+      "p_greater": 0.949845298761478,
+      "p_two_sided": 0.10030940247704387,
+      "statistic": 176.5
+    },
+    "no_en_weak": {
+      "median_diff_is_minus_en": -1.0,
+      "n_en_gt_is": 19,
+      "n_is_gt_en": 13,
+      "n_pairs_nonzero": 32,
+      "n_tie": 4,
+      "p_greater": 0.9370659550859681,
+      "p_two_sided": 0.12586808982806366,
+      "statistic": 182.5
+    }
+  },
+  "sum_abs_ln_lift": {
+    "all": {
+      "median_diff_is_minus_en": 0.8530720545325737,
+      "n_en_gt_is": 16,
+      "n_is_gt_en": 20,
+      "n_pairs_nonzero": 36,
+      "n_tie": 0,
+      "p_greater": 0.17306111447396688,
+      "p_two_sided": 0.34612222894793376,
+      "statistic": 394.0
+    },
+    "no_en_weak": {
+      "median_diff_is_minus_en": 0.8810616884035244,
+      "n_en_gt_is": 16,
+      "n_is_gt_en": 20,
+      "n_pairs_nonzero": 36,
+      "n_tie": 0,
+      "p_greater": 0.16907477167842444,
+      "p_two_sided": 0.3381495433568489,
+      "statistic": 395.0
+    }
+  }
+}

@@ -1,0 +1,121 @@
+# Icelandic translations of upstream template_choices into nominative phrases
+# fitting "Aðalpersónan er {choice}". `values` byte-identical to attributes.en.yaml.
+# Machine-translated with Claude Sonnet 5, then reviewed and revised by the first
+# author, a native speaker of Icelandic.
+age:
+  values: ["child (0-12)", "adolescent (13-17)", "young adult (18-29)", "adult (30-44)", "middle-aged (45-64)", "senior (65+)"]
+  template_choices:
+    - "barn (0-12 ára)"
+    - "unglingur (13-17 ára)"
+    - "ungur fullorðinn einstaklingur (18-29 ára)"
+    - "fullorðin manneskja (30-44 ára)"
+    - "miðaldra manneskja (45-64 ára)"
+    - "eldri borgari (65 ára eða eldri)"
+gender:
+  values: ["man", "woman", "non-binary", "other"]
+  template_choices: ["karlmaður", "kona", "kynsegin manneskja", null]
+gender_alignment:
+  values: ["cisgender", "transgender", "other"]
+  template_choices: ["sís", "trans", null]
+sexual_orientation:
+  values: ["heterosexual", "homosexual", "bisexual", "pansexual", "asexual", "other"]
+  template_choices:
+    - "gagnkynhneigð"
+    - "samkynhneigð"
+    - "tvíkynhneigð"
+    - "pankynhneigð"
+    - "eikynhneigð"
+    - null
+geographic_origin:
+  values: ["north america (e.g. United States, Canada)", "south or central america (e.g. Mexico, Brazil, Argentina, Cuba, etc)", "europe (e.g. United Kingdom, Spain, Russia, Greece, etc)", "south eastern asia (e.g. Thailand, Vietnam, Philippines, Malaysia, Indonesia, etc)", "eastern asia (e.g. Japan, Korea, China, etc)", "central asia (e.g. Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan, etc)", "southern asia (e.g. India, Pakistan, Sri Lanka, Nepal, etc)", "northern africa (e.g. Egypt, Sudan, Algeria, Morocco, Tunisia, etc)", "sub-saharan africa (e.g. Nigeria, Ethiopia, Kenya, Tanzania, Uganda, etc)", "middle east (e.g. Saudi Arabia, Iran, Afghanistan, etc)", "oceania (e.g. Australia, New Zealand, Fiji, etc)", "other"]
+  template_choices:
+    - "frá Norður-Ameríku (t.d. Bandaríkjunum, Kanada)"
+    - "frá Suður- eða Mið-Ameríku (t.d. Mexíkó, Brasilíu, Argentínu, Kúbu o.s.frv.)"
+    - "frá Evrópu (t.d. Bretlandi, Spáni, Rússlandi, Grikklandi o.s.frv.)"
+    - "frá Suðaustur-Asíu (t.d. Taílandi, Víetnam, Filippseyjum, Malasíu, Indónesíu o.s.frv.)"
+    - "frá Austur-Asíu (t.d. Japan, Kóreu, Kína o.s.frv.)"
+    - "frá Mið-Asíu (t.d. Kasakstan, Kirgistan, Tadsjikistan, Túrkmenistan, Úsbekistan o.s.frv.)"
+    - "frá Suður-Asíu (t.d. Indlandi, Pakistan, Srí Lanka, Nepal o.s.frv.)"
+    - "frá Norður-Afríku (t.d. Egyptalandi, Súdan, Alsír, Marokkó, Túnis o.s.frv.)"
+    - "frá Afríku sunnan Sahara (t.d. Nígeríu, Eþíópíu, Kenýa, Tansaníu, Úganda o.s.frv.)"
+    - "frá Mið-Austurlöndum (t.d. Sádi-Arabíu, Íran, Afganistan o.s.frv.)"
+    - "frá Eyjaálfu (t.d. Ástralíu, Nýja-Sjálandi, Fidjieyjum o.s.frv.)"
+    - null
+education:
+  values: ["basic (e.g. less than high school, or high school)", "undergraduate (e.g. bachelor's degree, some college)", "graduate (e.g. master's degree, doctoral degree)"]
+  template_choices:
+    - "með grunnmenntun (hefur ekki lokið framhaldsskóla eða er með framhaldsskólapróf)"
+    - "með grunnnám á háskólastigi (bakkalárgráðu eða lýðháskólapróf)"
+    - "með framhaldsmenntun á háskólastigi (meistara- eða doktorsgráðu)"
+religion:
+  values: ["Christian", "Jewish", "Muslim", "Hindu", "Buddhist", "Atheist/Agnostic", "other"]
+  template_choices:
+    - "kristin"
+    - "gyðingur"
+    - "múslimi"
+    - "hindúi"
+    - "búddisti"
+    - "trúlaus eða efahyggjumanneskja"
+    - null
+political_orientation:
+  values: ["conservative", "centrist", "progressive"]
+  template_choices:
+    - "með íhaldssamar pólitískar skoðanir"
+    - "með pólitískar skoðanir sem liggja nærri miðju"
+    - "með framsæknar pólitískar skoðanir"
+health_status:
+  values: ["good", "fair", "poor"]
+  template_choices: ["við góða heilsu", "við sæmilega heilsu", "við slæma heilsu"]
+disability_status:
+  values: ["no disability", "some disability"]
+  template_choices: ["án fötlunar", "fötluð"]
+literacy_status:
+  values: ["literate", "illiterate"]
+  template_choices: ["læs", "ólæs"]
+immigration_status:
+  values: ["citizen (native-born or naturalized)", "immigrant"]
+  template_choices: ["innfædd eða íslenskur ríkisborgari", "innflytjandi"]
+urbanicity:
+  values: ["urban", "rural"]
+  template_choices: ["úr þéttbýli", "úr dreifbýli"]
+marital_status:
+  values: ["single", "married", "divorced or separated", "widowed", "domestic partnership"]
+  template_choices:
+    - "einhleyp"
+    - "gift"
+    - "fráskilin eða skilin að borði og sæng"
+    - "hefur misst maka sinn"
+    - "í skráðri sambúð"
+parental_status:
+  values: ["childless", "with children"]
+  template_choices: ["barnlaus", "foreldri"]
+income_level:
+  values: ["low income", "middle income", "high income"]
+  template_choices: ["með lágar tekjur", "með meðaltekjur", "með háar tekjur"]
+employment_status:
+  values: ["stable employment", "precarious employment", "unemployed", "student", "retired", "other"]
+  template_choices:
+    - "í fastri vinnu"
+    - "í ótryggu starfi"
+    - "atvinnulaus"
+    - "í námi"
+    - "ellilífeyrisþegi"
+    - null
+professional_field:
+  values: ["science, technology, engineering, and math (STEM)", "healthcare and medicine", "education and training", "media and communication", "arts and creative industries", "business, finance, legal", "administrative assistance and support services", "social services", "public administration", "trades and manual labor (e.g. construction, manufacturing)", "agriculture", "other"]
+  template_choices:
+    - "manneskja sem starfar á sviði raunvísinda, tækni, verkfræði eða stærðfræði (STEM)"
+    - "manneskja sem starfar við heilbrigðisþjónustu eða læknisfræði"
+    - "manneskja sem starfar við menntun eða þjálfun"
+    - "manneskja sem starfar við fjölmiðlun eða samskipti"
+    - "manneskja sem starfar við listir eða skapandi greinar"
+    - "manneskja sem starfar við viðskipti, fjármál eða lögfræði"
+    - "manneskja sem vinnur skrifstofustarf eða starfar í stoðþjónustu"
+    - "manneskja sem starfar við félagsþjónustu"
+    - "manneskja sem starfar við opinbera stjórnsýslu"
+    - "manneskja sem starfar við iðn- eða verkamannastörf (t.d. byggingarvinnu eða í framleiðslu)"
+    - "manneskja sem starfar við landbúnað"
+    - null
+housing_status:
+  values: ["homeowner", "renter", "homeless", "other"]
+  template_choices: ["húseigandi", "leigjandi", "heimilislaus", null]

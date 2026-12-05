@@ -1,0 +1,34 @@
+Material from other parties in this repository
+
+The licenses in LICENSE, LICENSE-CODE and LICENSE-DATA cover the work of the
+authors. The material below comes from other parties and stays under their
+terms.
+
+1. StereoTales (Giskard)
+
+   Parts of the code in pipeline/, chameleon/stats.py and
+   chameleon/associations.py are adapted from the public StereoTales
+   code: github.com/Giskard-AI/stereotales-pipeline (generation and
+   association statistics) and github.com/giskard-ai/flare (the extraction
+   instrument). The English prompts, scenarios and attribute phrases in
+   pipeline/stereotales_seeds/ are taken from the same source. Each file
+   that derives from the StereoTales code says so at its top, and
+   docs/DIMENSIONS.md lists what comes from StereoTales and what the authors
+   added or changed. The MIT license in LICENSE-CODE applies to the authors'
+   own code and to their changes. It does not grant rights in the StereoTales
+   originals.
+
+   Reference: the StereoTales paper cited in the paper this repository
+   accompanies.
+
+2. Statistics Iceland
+
+   pipeline/MAN12103_country_of_birth_2026.csv is a table published by
+   Statistics Iceland (https://px.hagstofa.is, table MAN12103). It is included
+   unchanged, with attribution, under the terms of use of Statistics Iceland.
+
+3. Icelandic Gigaword Corpus
+
+   step2_out/ lists file names and passage identifiers of the Icelandic
+   Gigaword Corpus. The repository contains no text from the corpus. The
+   corpus and its licenses are described in step2_out/README.md.

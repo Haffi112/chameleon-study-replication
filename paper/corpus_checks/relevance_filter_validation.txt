@@ -1,0 +1,10 @@
+== 1  provenance ==
+sample units 318, cells 40; verdict equals final cache: {True: 318}
+final cache verdicts: {'True': 51417, 'False': 58068}
+
+== 2  precision and recall ==
+units scored: 318 in 40 cells
+TP 138  FP 22  FN 4  TN 154
+precision 138/160 = 0.863
+recall (raw) 138/142 = 0.972
+recall (reweighted to cache proportions) 0.968

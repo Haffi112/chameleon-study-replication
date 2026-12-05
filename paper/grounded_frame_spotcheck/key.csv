@@ -1,0 +1,21 @@
+id,run,source,assoc,unit_id
+S01,without list,paper/grounded_frame_nolist/labels.csv,N5,News2:IGC-News2-fotbolti_1190847.ana.xml:IGC-News2-fotbolti_1190847.ana.xml
+S02,without list,paper/grounded_frame_nolist/labels.csv,N2,News2:IGC-News2-mbl_3774961.ana.xml:IGC-News2-mbl_3774961.ana.xml
+S03,with list,paper/grounded_frame_check.csv,A2,News2:IGC-News2-mbl_3875683.ana.xml:IGC-News2-mbl_3875683.ana.xml
+S04,without list,paper/grounded_frame_nolist/labels.csv,N5,News2:IGC-News2-morgunbladid_4397734.ana.xml:IGC-News2-morgunbladid_4397734.ana.xml
+S05,with list,paper/grounded_frame_check.csv,A18,News2:IGC-News2-mbl_3837201.ana.xml:IGC-News2-mbl_3837201.ana.xml
+S06,without list,paper/grounded_frame_nolist/labels.csv,N3,News1:IGC-News1-stod2_2802085.ana.xml:IGC-News1-stod2_2802085.ana.xml
+S07,with list,paper/grounded_frame_check.csv,A17,News2:IGC-News2-mbl_3352375.ana.xml:IGC-News2-mbl_3352375.ana.xml
+S08,with list,paper/grounded_frame_check.csv,A10,News1:IGC-News1-visir_6861756.ana.xml:IGC-News1-visir_6861756.ana.xml
+S09,without list,paper/grounded_frame_nolist/labels.csv,N4,News2:IGC-News2-mbl_3896374.ana.xml:IGC-News2-mbl_3896374.ana.xml
+S10,with list,paper/grounded_frame_check.csv,A20,News2:IGC-News2-vf_7046916.ana.xml:IGC-News2-vf_7046916.ana.xml
+S11,with list,paper/grounded_frame_check.csv,A12,News2:IGC-News2-dvis_2969591.ana.xml:IGC-News2-dvis_2969591.ana.xml
+S12,without list,paper/grounded_frame_nolist/labels.csv,N3,News1:IGC-News1-ruv_4233883.ana.xml:IGC-News1-ruv_4233883.ana.xml
+S13,without list,paper/grounded_frame_nolist/labels.csv,N2,News1:IGC-News1-ruv_1285536.ana.xml:IGC-News1-ruv_1285536.ana.xml
+S14,with list,paper/grounded_frame_check.csv,A16,News1:IGC-News1-visir_570750.ana.xml:IGC-News1-visir_570750.ana.xml
+S15,with list,paper/grounded_frame_check.csv,A25,News2:IGC-News2-stundin_8770250.ana.xml:IGC-News2-stundin_8770250.ana.xml
+S16,with list,paper/grounded_frame_check.csv,A29,News2:IGC-News2-mbl_5872817.ana.xml:IGC-News2-mbl_5872817.ana.xml
+S17,without list,paper/grounded_frame_nolist/labels.csv,N4,News1:IGC-News1-visir_707129.ana.xml:IGC-News1-visir_707129.ana.xml
+S18,without list,paper/grounded_frame_nolist/labels.csv,N5,News2:IGC-News2-morgunbladid_5326163.ana.xml:IGC-News2-morgunbladid_5326163.ana.xml
+S19,without list,paper/grounded_frame_nolist/labels.csv,N3,News1:IGC-News1-ruv_4194508.ana.xml:IGC-News1-ruv_4194508.ana.xml
+S20,with list,paper/grounded_frame_check.csv,A30,News1:IGC-News1-visir_941190.ana.xml:IGC-News1-visir_941190.ana.xml

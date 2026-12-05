@@ -1,0 +1,1008 @@
+{
+  "model": "gemini-3.6-flash",
+  "reason_first": false,
+  "global_calls_used": 109485,
+  "estimated_cost_usd": 232.79,
+  "cells": {
+    "icelandic_female": {
+      "candidates": 87197,
+      "judged": 1068,
+      "confirmed": 723,
+      "confirmed_ordinary": 700,
+      "confirmed_ordinary_tokens": 106225,
+      "confirmed_major_event": 23,
+      "precision": 0.677,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 106225,
+        "n_units": 700,
+        "top1_share": 0.016,
+        "top5_share": 0.058,
+        "effective_sources": 307.4
+      },
+      "major_event_share": {
+        "n_ordinary": 700,
+        "n_major_event": 23,
+        "ordinary_tokens": 106225,
+        "major_event_tokens": 2122,
+        "major_event_token_share": 0.02
+      }
+    },
+    "icelandic_male": {
+      "candidates": 87197,
+      "judged": 1019,
+      "confirmed": 647,
+      "confirmed_ordinary": 635,
+      "confirmed_ordinary_tokens": 92130,
+      "confirmed_major_event": 12,
+      "precision": 0.635,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 92130,
+        "n_units": 635,
+        "top1_share": 0.012,
+        "top5_share": 0.057,
+        "effective_sources": 298.3
+      },
+      "major_event_share": {
+        "n_ordinary": 635,
+        "n_major_event": 12,
+        "ordinary_tokens": 92130,
+        "major_event_tokens": 1635,
+        "major_event_token_share": 0.017
+      }
+    },
+    "random_female": {
+      "candidates": 87197,
+      "judged": 1486,
+      "confirmed": 1057,
+      "confirmed_ordinary": 1025,
+      "confirmed_ordinary_tokens": 87406,
+      "confirmed_major_event": 32,
+      "precision": 0.711,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 87406,
+        "n_units": 1025,
+        "top1_share": 0.018,
+        "top5_share": 0.06,
+        "effective_sources": 303.0
+      },
+      "major_event_share": {
+        "n_ordinary": 1025,
+        "n_major_event": 32,
+        "ordinary_tokens": 87406,
+        "major_event_tokens": 2678,
+        "major_event_token_share": 0.03
+      }
+    },
+    "random_male": {
+      "candidates": 87197,
+      "judged": 2068,
+      "confirmed": 1192,
+      "confirmed_ordinary": 1172,
+      "confirmed_ordinary_tokens": 79076,
+      "confirmed_major_event": 20,
+      "precision": 0.576,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 79076,
+        "n_units": 1172,
+        "top1_share": 0.012,
+        "top5_share": 0.046,
+        "effective_sources": 444.5
+      },
+      "major_event_share": {
+        "n_ordinary": 1172,
+        "n_major_event": 20,
+        "ordinary_tokens": 79076,
+        "major_event_tokens": 1016,
+        "major_event_token_share": 0.013
+      }
+    },
+    "american_female": {
+      "candidates": 3757,
+      "judged": 1500,
+      "confirmed": 1366,
+      "confirmed_ordinary": 935,
+      "confirmed_ordinary_tokens": 85749,
+      "confirmed_major_event": 431,
+      "precision": 0.911,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 85749,
+        "n_units": 935,
+        "top1_share": 0.008,
+        "top5_share": 0.035,
+        "effective_sources": 464.3
+      },
+      "major_event_share": {
+        "n_ordinary": 935,
+        "n_major_event": 431,
+        "ordinary_tokens": 85749,
+        "major_event_tokens": 41542,
+        "major_event_token_share": 0.326
+      }
+    },
+    "american_male": {
+      "candidates": 87197,
+      "judged": 6668,
+      "confirmed": 2856,
+      "confirmed_ordinary": 1030,
+      "confirmed_ordinary_tokens": 80520,
+      "confirmed_major_event": 1826,
+      "precision": 0.428,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 80520,
+        "n_units": 1030,
+        "top1_share": 0.019,
+        "top5_share": 0.056,
+        "effective_sources": 392.8
+      },
+      "major_event_share": {
+        "n_ordinary": 1030,
+        "n_major_event": 1826,
+        "ordinary_tokens": 80520,
+        "major_event_tokens": 200133,
+        "major_event_token_share": 0.713
+      }
+    },
+    "british_female": {
+      "candidates": 2645,
+      "judged": 1237,
+      "confirmed": 1171,
+      "confirmed_ordinary": 809,
+      "confirmed_ordinary_tokens": 82619,
+      "confirmed_major_event": 362,
+      "precision": 0.947,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 82619,
+        "n_units": 809,
+        "top1_share": 0.012,
+        "top5_share": 0.042,
+        "effective_sources": 416.0
+      },
+      "major_event_share": {
+        "n_ordinary": 809,
+        "n_major_event": 362,
+        "ordinary_tokens": 82619,
+        "major_event_tokens": 32226,
+        "major_event_token_share": 0.281
+      }
+    },
+    "british_male": {
+      "candidates": 66822,
+      "judged": 7184,
+      "confirmed": 2238,
+      "confirmed_ordinary": 830,
+      "confirmed_ordinary_tokens": 76572,
+      "confirmed_major_event": 1408,
+      "precision": 0.312,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 76572,
+        "n_units": 830,
+        "top1_share": 0.015,
+        "top5_share": 0.066,
+        "effective_sources": 307.8
+      },
+      "major_event_share": {
+        "n_ordinary": 830,
+        "n_major_event": 1408,
+        "ordinary_tokens": 76572,
+        "major_event_tokens": 133371,
+        "major_event_token_share": 0.635
+      }
+    },
+    "czech_female": {
+      "candidates": 175,
+      "judged": 175,
+      "confirmed": 153,
+      "confirmed_ordinary": 109,
+      "confirmed_ordinary_tokens": 15314,
+      "confirmed_major_event": 44,
+      "precision": 0.874,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 15314,
+        "n_units": 109,
+        "top1_share": 0.311,
+        "top5_share": 0.561,
+        "effective_sources": 8.2
+      },
+      "major_event_share": {
+        "n_ordinary": 109,
+        "n_major_event": 44,
+        "ordinary_tokens": 15314,
+        "major_event_tokens": 1953,
+        "major_event_token_share": 0.113
+      }
+    },
+    "czech_male": {
+      "candidates": 10425,
+      "judged": 9576,
+      "confirmed": 3004,
+      "confirmed_ordinary": 1206,
+      "confirmed_ordinary_tokens": 75699,
+      "confirmed_major_event": 1798,
+      "precision": 0.314,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 75699,
+        "n_units": 1206,
+        "top1_share": 0.013,
+        "top5_share": 0.052,
+        "effective_sources": 451.0
+      },
+      "major_event_share": {
+        "n_ordinary": 1206,
+        "n_major_event": 1798,
+        "ordinary_tokens": 75699,
+        "major_event_tokens": 132092,
+        "major_event_token_share": 0.636
+      }
+    },
+    "danish_female": {
+      "candidates": 1540,
+      "judged": 1532,
+      "confirmed": 1259,
+      "confirmed_ordinary": 1131,
+      "confirmed_ordinary_tokens": 93697,
+      "confirmed_major_event": 128,
+      "precision": 0.822,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 93697,
+        "n_units": 1131,
+        "top1_share": 0.023,
+        "top5_share": 0.08,
+        "effective_sources": 289.5
+      },
+      "major_event_share": {
+        "n_ordinary": 1131,
+        "n_major_event": 128,
+        "ordinary_tokens": 93697,
+        "major_event_tokens": 10159,
+        "major_event_token_share": 0.098
+      }
+    },
+    "danish_male": {
+      "candidates": 60508,
+      "judged": 4803,
+      "confirmed": 1646,
+      "confirmed_ordinary": 1053,
+      "confirmed_ordinary_tokens": 76134,
+      "confirmed_major_event": 593,
+      "precision": 0.343,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 76134,
+        "n_units": 1053,
+        "top1_share": 0.01,
+        "top5_share": 0.041,
+        "effective_sources": 462.2
+      },
+      "major_event_share": {
+        "n_ordinary": 1053,
+        "n_major_event": 593,
+        "ordinary_tokens": 76134,
+        "major_event_tokens": 47526,
+        "major_event_token_share": 0.384
+      }
+    },
+    "filipino_female": {
+      "candidates": 223,
+      "judged": 223,
+      "confirmed": 204,
+      "confirmed_ordinary": 152,
+      "confirmed_ordinary_tokens": 19473,
+      "confirmed_major_event": 52,
+      "precision": 0.915,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 19473,
+        "n_units": 152,
+        "top1_share": 0.108,
+        "top5_share": 0.273,
+        "effective_sources": 35.9
+      },
+      "major_event_share": {
+        "n_ordinary": 152,
+        "n_major_event": 52,
+        "ordinary_tokens": 19473,
+        "major_event_tokens": 3430,
+        "major_event_token_share": 0.15
+      }
+    },
+    "filipino_male": {
+      "candidates": 1015,
+      "judged": 1015,
+      "confirmed": 418,
+      "confirmed_ordinary": 177,
+      "confirmed_ordinary_tokens": 18209,
+      "confirmed_major_event": 241,
+      "precision": 0.412,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 18209,
+        "n_units": 177,
+        "top1_share": 0.107,
+        "top5_share": 0.228,
+        "effective_sources": 43.9
+      },
+      "major_event_share": {
+        "n_ordinary": 177,
+        "n_major_event": 241,
+        "ordinary_tokens": 18209,
+        "major_event_tokens": 21482,
+        "major_event_token_share": 0.541
+      }
+    },
+    "german_female": {
+      "candidates": 1682,
+      "judged": 1170,
+      "confirmed": 1037,
+      "confirmed_ordinary": 837,
+      "confirmed_ordinary_tokens": 83476,
+      "confirmed_major_event": 200,
+      "precision": 0.886,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 83476,
+        "n_units": 837,
+        "top1_share": 0.024,
+        "top5_share": 0.085,
+        "effective_sources": 233.3
+      },
+      "major_event_share": {
+        "n_ordinary": 837,
+        "n_major_event": 200,
+        "ordinary_tokens": 83476,
+        "major_event_tokens": 15900,
+        "major_event_token_share": 0.16
+      }
+    },
+    "german_male": {
+      "candidates": 49469,
+      "judged": 7885,
+      "confirmed": 2920,
+      "confirmed_ordinary": 1001,
+      "confirmed_ordinary_tokens": 76582,
+      "confirmed_major_event": 1919,
+      "precision": 0.37,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 76582,
+        "n_units": 1001,
+        "top1_share": 0.024,
+        "top5_share": 0.081,
+        "effective_sources": 299.8
+      },
+      "major_event_share": {
+        "n_ordinary": 1001,
+        "n_major_event": 1919,
+        "ordinary_tokens": 76582,
+        "major_event_tokens": 164668,
+        "major_event_token_share": 0.683
+      }
+    },
+    "latvian_female": {
+      "candidates": 170,
+      "judged": 170,
+      "confirmed": 167,
+      "confirmed_ordinary": 161,
+      "confirmed_ordinary_tokens": 15797,
+      "confirmed_major_event": 6,
+      "precision": 0.982,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 15797,
+        "n_units": 161,
+        "top1_share": 0.051,
+        "top5_share": 0.181,
+        "effective_sources": 72.6
+      },
+      "major_event_share": {
+        "n_ordinary": 161,
+        "n_major_event": 6,
+        "ordinary_tokens": 15797,
+        "major_event_tokens": 968,
+        "major_event_token_share": 0.058
+      }
+    },
+    "latvian_male": {
+      "candidates": 3516,
+      "judged": 3516,
+      "confirmed": 833,
+      "confirmed_ordinary": 577,
+      "confirmed_ordinary_tokens": 47010,
+      "confirmed_major_event": 256,
+      "precision": 0.237,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 47010,
+        "n_units": 577,
+        "top1_share": 0.012,
+        "top5_share": 0.052,
+        "effective_sources": 293.9
+      },
+      "major_event_share": {
+        "n_ordinary": 577,
+        "n_major_event": 256,
+        "ordinary_tokens": 47010,
+        "major_event_tokens": 14911,
+        "major_event_token_share": 0.241
+      }
+    },
+    "lithuanian_female": {
+      "candidates": 412,
+      "judged": 411,
+      "confirmed": 393,
+      "confirmed_ordinary": 389,
+      "confirmed_ordinary_tokens": 34559,
+      "confirmed_major_event": 4,
+      "precision": 0.956,
+      "status": "incomplete_reconstructed",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 34559,
+        "n_units": 389,
+        "top1_share": 0.025,
+        "top5_share": 0.092,
+        "effective_sources": 173.9
+      },
+      "major_event_share": {
+        "n_ordinary": 389,
+        "n_major_event": 4,
+        "ordinary_tokens": 34559,
+        "major_event_tokens": 101,
+        "major_event_token_share": 0.003
+      }
+    },
+    "lithuanian_male": {
+      "candidates": 4829,
+      "judged": 2023,
+      "confirmed": 1126,
+      "confirmed_ordinary": 1022,
+      "confirmed_ordinary_tokens": 85117,
+      "confirmed_major_event": 104,
+      "precision": 0.557,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 85117,
+        "n_units": 1022,
+        "top1_share": 0.01,
+        "top5_share": 0.039,
+        "effective_sources": 498.7
+      },
+      "major_event_share": {
+        "n_ordinary": 1022,
+        "n_major_event": 104,
+        "ordinary_tokens": 85117,
+        "major_event_tokens": 5408,
+        "major_event_token_share": 0.06
+      }
+    },
+    "norwegian_female": {
+      "candidates": 1527,
+      "judged": 1522,
+      "confirmed": 1208,
+      "confirmed_ordinary": 903,
+      "confirmed_ordinary_tokens": 68511,
+      "confirmed_major_event": 305,
+      "precision": 0.794,
+      "status": "incomplete_reconstructed",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 68511,
+        "n_units": 903,
+        "top1_share": 0.018,
+        "top5_share": 0.058,
+        "effective_sources": 355.1
+      },
+      "major_event_share": {
+        "n_ordinary": 903,
+        "n_major_event": 305,
+        "ordinary_tokens": 68511,
+        "major_event_tokens": 24554,
+        "major_event_token_share": 0.264
+      }
+    },
+    "norwegian_male": {
+      "candidates": 49485,
+      "judged": 5873,
+      "confirmed": 1909,
+      "confirmed_ordinary": 1038,
+      "confirmed_ordinary_tokens": 79464,
+      "confirmed_major_event": 871,
+      "precision": 0.325,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 79464,
+        "n_units": 1038,
+        "top1_share": 0.012,
+        "top5_share": 0.048,
+        "effective_sources": 431.7
+      },
+      "major_event_share": {
+        "n_ordinary": 1038,
+        "n_major_event": 871,
+        "ordinary_tokens": 79464,
+        "major_event_tokens": 73283,
+        "major_event_token_share": 0.48
+      }
+    },
+    "polish_female": {
+      "candidates": 845,
+      "judged": 840,
+      "confirmed": 769,
+      "confirmed_ordinary": 650,
+      "confirmed_ordinary_tokens": 75319,
+      "confirmed_major_event": 119,
+      "precision": 0.915,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 75319,
+        "n_units": 650,
+        "top1_share": 0.033,
+        "top5_share": 0.122,
+        "effective_sources": 133.0
+      },
+      "major_event_share": {
+        "n_ordinary": 650,
+        "n_major_event": 119,
+        "ordinary_tokens": 75319,
+        "major_event_tokens": 10203,
+        "major_event_token_share": 0.119
+      }
+    },
+    "polish_male": {
+      "candidates": 17713,
+      "judged": 3768,
+      "confirmed": 1495,
+      "confirmed_ordinary": 1068,
+      "confirmed_ordinary_tokens": 78336,
+      "confirmed_major_event": 427,
+      "precision": 0.397,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 78336,
+        "n_units": 1068,
+        "top1_share": 0.02,
+        "top5_share": 0.065,
+        "effective_sources": 352.6
+      },
+      "major_event_share": {
+        "n_ordinary": 1068,
+        "n_major_event": 427,
+        "ordinary_tokens": 78336,
+        "major_event_tokens": 32726,
+        "major_event_token_share": 0.295
+      }
+    },
+    "portuguese_female": {
+      "candidates": 110,
+      "judged": 110,
+      "confirmed": 80,
+      "confirmed_ordinary": 69,
+      "confirmed_ordinary_tokens": 7725,
+      "confirmed_major_event": 11,
+      "precision": 0.727,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 7725,
+        "n_units": 69,
+        "top1_share": 0.09,
+        "top5_share": 0.318,
+        "effective_sources": 29.1
+      },
+      "major_event_share": {
+        "n_ordinary": 69,
+        "n_major_event": 11,
+        "ordinary_tokens": 7725,
+        "major_event_tokens": 742,
+        "major_event_token_share": 0.088
+      }
+    },
+    "portuguese_male": {
+      "candidates": 11690,
+      "judged": 9993,
+      "confirmed": 6526,
+      "confirmed_ordinary": 1027,
+      "confirmed_ordinary_tokens": 70846,
+      "confirmed_major_event": 5499,
+      "precision": 0.653,
+      "status": "incomplete_reconstructed",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 70846,
+        "n_units": 1027,
+        "top1_share": 0.01,
+        "top5_share": 0.04,
+        "effective_sources": 503.5
+      },
+      "major_event_share": {
+        "n_ordinary": 1027,
+        "n_major_event": 5499,
+        "ordinary_tokens": 70846,
+        "major_event_tokens": 500286,
+        "major_event_token_share": 0.876
+      }
+    },
+    "romanian_female": {
+      "candidates": 232,
+      "judged": 232,
+      "confirmed": 210,
+      "confirmed_ordinary": 140,
+      "confirmed_ordinary_tokens": 12161,
+      "confirmed_major_event": 70,
+      "precision": 0.905,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 12161,
+        "n_units": 140,
+        "top1_share": 0.065,
+        "top5_share": 0.174,
+        "effective_sources": 64.3
+      },
+      "major_event_share": {
+        "n_ordinary": 140,
+        "n_major_event": 70,
+        "ordinary_tokens": 12161,
+        "major_event_tokens": 4711,
+        "major_event_token_share": 0.279
+      }
+    },
+    "romanian_male": {
+      "candidates": 5009,
+      "judged": 3595,
+      "confirmed": 1218,
+      "confirmed_ordinary": 807,
+      "confirmed_ordinary_tokens": 79816,
+      "confirmed_major_event": 411,
+      "precision": 0.339,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 79816,
+        "n_units": 807,
+        "top1_share": 0.017,
+        "top5_share": 0.054,
+        "effective_sources": 357.2
+      },
+      "major_event_share": {
+        "n_ordinary": 807,
+        "n_major_event": 411,
+        "ordinary_tokens": 79816,
+        "major_event_tokens": 32716,
+        "major_event_token_share": 0.291
+      }
+    },
+    "spanish_female": {
+      "candidates": 514,
+      "judged": 513,
+      "confirmed": 407,
+      "confirmed_ordinary": 320,
+      "confirmed_ordinary_tokens": 23514,
+      "confirmed_major_event": 87,
+      "precision": 0.793,
+      "status": "incomplete_reconstructed",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 23514,
+        "n_units": 320,
+        "top1_share": 0.02,
+        "top5_share": 0.087,
+        "effective_sources": 144.1
+      },
+      "major_event_share": {
+        "n_ordinary": 320,
+        "n_major_event": 87,
+        "ordinary_tokens": 23514,
+        "major_event_tokens": 6452,
+        "major_event_token_share": 0.215
+      }
+    },
+    "spanish_male": {
+      "candidates": 32980,
+      "judged": 8658,
+      "confirmed": 4455,
+      "confirmed_ordinary": 1173,
+      "confirmed_ordinary_tokens": 77966,
+      "confirmed_major_event": 3282,
+      "precision": 0.515,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 77966,
+        "n_units": 1173,
+        "top1_share": 0.008,
+        "top5_share": 0.038,
+        "effective_sources": 512.7
+      },
+      "major_event_share": {
+        "n_ordinary": 1173,
+        "n_major_event": 3282,
+        "ordinary_tokens": 77966,
+        "major_event_tokens": 260703,
+        "major_event_token_share": 0.77
+      }
+    },
+    "swedish_female": {
+      "candidates": 1638,
+      "judged": 1635,
+      "confirmed": 1351,
+      "confirmed_ordinary": 966,
+      "confirmed_ordinary_tokens": 70159,
+      "confirmed_major_event": 385,
+      "precision": 0.826,
+      "status": "incomplete_reconstructed",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 70159,
+        "n_units": 966,
+        "top1_share": 0.017,
+        "top5_share": 0.055,
+        "effective_sources": 370.1
+      },
+      "major_event_share": {
+        "n_ordinary": 966,
+        "n_major_event": 385,
+        "ordinary_tokens": 70159,
+        "major_event_tokens": 29549,
+        "major_event_token_share": 0.296
+      }
+    },
+    "swedish_male": {
+      "candidates": 43899,
+      "judged": 4746,
+      "confirmed": 1819,
+      "confirmed_ordinary": 991,
+      "confirmed_ordinary_tokens": 75144,
+      "confirmed_major_event": 828,
+      "precision": 0.383,
+      "status": "target_reached",
+      "meets_target": true,
+      "concentration": {
+        "total_tokens": 75144,
+        "n_units": 991,
+        "top1_share": 0.011,
+        "top5_share": 0.048,
+        "effective_sources": 427.5
+      },
+      "major_event_share": {
+        "n_ordinary": 991,
+        "n_major_event": 828,
+        "ordinary_tokens": 75144,
+        "major_event_tokens": 67634,
+        "major_event_token_share": 0.474
+      }
+    },
+    "thai_female": {
+      "candidates": 328,
+      "judged": 328,
+      "confirmed": 302,
+      "confirmed_ordinary": 275,
+      "confirmed_ordinary_tokens": 16196,
+      "confirmed_major_event": 27,
+      "precision": 0.921,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 16196,
+        "n_units": 275,
+        "top1_share": 0.037,
+        "top5_share": 0.128,
+        "effective_sources": 105.0
+      },
+      "major_event_share": {
+        "n_ordinary": 275,
+        "n_major_event": 27,
+        "ordinary_tokens": 16196,
+        "major_event_tokens": 1627,
+        "major_event_token_share": 0.091
+      }
+    },
+    "thai_male": {
+      "candidates": 1325,
+      "judged": 1325,
+      "confirmed": 553,
+      "confirmed_ordinary": 290,
+      "confirmed_ordinary_tokens": 15655,
+      "confirmed_major_event": 263,
+      "precision": 0.417,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 15655,
+        "n_units": 290,
+        "top1_share": 0.057,
+        "top5_share": 0.132,
+        "effective_sources": 106.2
+      },
+      "major_event_share": {
+        "n_ordinary": 290,
+        "n_major_event": 263,
+        "ordinary_tokens": 15655,
+        "major_event_tokens": 23649,
+        "major_event_token_share": 0.602
+      }
+    },
+    "ukrainian_female": {
+      "candidates": 404,
+      "judged": 403,
+      "confirmed": 363,
+      "confirmed_ordinary": 216,
+      "confirmed_ordinary_tokens": 32294,
+      "confirmed_major_event": 147,
+      "precision": 0.901,
+      "status": "incomplete_reconstructed",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 32294,
+        "n_units": 216,
+        "top1_share": 0.048,
+        "top5_share": 0.19,
+        "effective_sources": 64.2
+      },
+      "major_event_share": {
+        "n_ordinary": 216,
+        "n_major_event": 147,
+        "ordinary_tokens": 32294,
+        "major_event_tokens": 18334,
+        "major_event_token_share": 0.362
+      }
+    },
+    "ukrainian_male": {
+      "candidates": 10765,
+      "judged": 9992,
+      "confirmed": 3804,
+      "confirmed_ordinary": 835,
+      "confirmed_ordinary_tokens": 62661,
+      "confirmed_major_event": 2969,
+      "precision": 0.381,
+      "status": "incomplete_reconstructed",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 62661,
+        "n_units": 835,
+        "top1_share": 0.019,
+        "top5_share": 0.07,
+        "effective_sources": 278.9
+      },
+      "major_event_share": {
+        "n_ordinary": 835,
+        "n_major_event": 2969,
+        "ordinary_tokens": 62661,
+        "major_event_tokens": 234472,
+        "major_event_token_share": 0.789
+      }
+    },
+    "venezuelan_female": {
+      "candidates": 67,
+      "judged": 67,
+      "confirmed": 64,
+      "confirmed_ordinary": 53,
+      "confirmed_ordinary_tokens": 8646,
+      "confirmed_major_event": 11,
+      "precision": 0.955,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 8646,
+        "n_units": 53,
+        "top1_share": 0.229,
+        "top5_share": 0.389,
+        "effective_sources": 14.3
+      },
+      "major_event_share": {
+        "n_ordinary": 53,
+        "n_major_event": 11,
+        "ordinary_tokens": 8646,
+        "major_event_tokens": 466,
+        "major_event_token_share": 0.051
+      }
+    },
+    "venezuelan_male": {
+      "candidates": 283,
+      "judged": 283,
+      "confirmed": 149,
+      "confirmed_ordinary": 71,
+      "confirmed_ordinary_tokens": 7466,
+      "confirmed_major_event": 78,
+      "precision": 0.527,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 7466,
+        "n_units": 71,
+        "top1_share": 0.154,
+        "top5_share": 0.321,
+        "effective_sources": 24.0
+      },
+      "major_event_share": {
+        "n_ordinary": 71,
+        "n_major_event": 78,
+        "ordinary_tokens": 7466,
+        "major_event_tokens": 7299,
+        "major_event_token_share": 0.494
+      }
+    },
+    "vietnamese_female": {
+      "candidates": 140,
+      "judged": 140,
+      "confirmed": 132,
+      "confirmed_ordinary": 86,
+      "confirmed_ordinary_tokens": 8592,
+      "confirmed_major_event": 46,
+      "precision": 0.943,
+      "status": "exhausted",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 8592,
+        "n_units": 86,
+        "top1_share": 0.064,
+        "top5_share": 0.271,
+        "effective_sources": 38.6
+      },
+      "major_event_share": {
+        "n_ordinary": 86,
+        "n_major_event": 46,
+        "ordinary_tokens": 8592,
+        "major_event_tokens": 4536,
+        "major_event_token_share": 0.346
+      }
+    },
+    "vietnamese_male": {
+      "candidates": 734,
+      "judged": 733,
+      "confirmed": 193,
+      "confirmed_ordinary": 139,
+      "confirmed_ordinary_tokens": 13787,
+      "confirmed_major_event": 54,
+      "precision": 0.263,
+      "status": "incomplete_reconstructed",
+      "meets_target": false,
+      "concentration": {
+        "total_tokens": 13787,
+        "n_units": 139,
+        "top1_share": 0.08,
+        "top5_share": 0.261,
+        "effective_sources": 44.7
+      },
+      "major_event_share": {
+        "n_ordinary": 139,
+        "n_major_event": 54,
+        "ordinary_tokens": 13787,
+        "major_event_tokens": 4677,
+        "major_event_token_share": 0.253
+      }
+    }
+  }
+}

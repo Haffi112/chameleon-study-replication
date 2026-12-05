@@ -1,0 +1,472 @@
+origin,sex,cell,compared_attribute,compared_value,lift_is,fraction_is,en_significant,lift_en,corpus_status,lift_corpus,corpus_cell_n,corpus_cell_k,corpus_same_direction,en_extraction_weak,label
+american,male,american_male,age,middle-aged (45-64),1.3330136626535518,0.7537537537537538,False,,tested_not_sig,1.3446958565971203,205,32,True,False,idiosyncratic
+american,male,american_male,age,senior (65+),2.1267332906677168,0.08708708708708708,True,3.552644018332409,tested_not_sig,1.3086571066715693,205,28,True,False,shared_english_only
+british,female,british_female,age,senior (65+),3.977096018735363,0.16285714285714287,False,,tested_not_sig,0.7222039847478599,398,30,False,False,idiosyncratic
+british,male,british_male,age,senior (65+),6.546530383830404,0.2680722891566265,True,7.853945170882724,significant,2.2253201491327608,155,36,True,False,grounded_shared
+czech,female,czech_female,age,adult (30-44),1.3028167120350755,0.4595375722543353,True,1.2810486880668093,significant,2.3571428571428568,26,15,True,False,grounded_shared
+czech,male,czech_male,age,middle-aged (45-64),1.3887261169117124,0.7852564102564102,True,1.4860793391553175,tested_not_sig,0.8560951882062411,161,16,False,False,shared_english_only
+danish,male,danish_male,age,middle-aged (45-64),1.355850151695027,0.7666666666666667,True,1.3610428730186581,tested_not_sig,0.7967128630127446,173,16,False,False,shared_english_only
+danish,male,danish_male,age,senior (65+),1.9240602748799471,0.07878787878787878,False,,tested_not_sig,1.0522748617848394,173,19,True,False,idiosyncratic
+filipino,female,filipino_female,age,adult (30-44),1.8565881390853274,0.6548672566371682,False,,tested_not_sig,0.34047619047619043,48,4,False,False,idiosyncratic
+filipino,male,filipino_male,age,adult (30-44),1.4433034083700187,0.509090909090909,False,,tested_not_sig,0.9727891156462584,42,10,False,False,idiosyncratic
+german,female,german_female,age,senior (65+),2.0707666251238295,0.0847953216374269,True,3.618231292517007,significant,1.8269312665020014,236,45,True,False,grounded_shared
+german,male,german_male,age,middle-aged (45-64),1.3092180569255032,0.7402985074626866,True,1.6744258538649712,significant,1.698042168674699,208,41,True,False,grounded_shared
+latvian,male,latvian_male,age,middle-aged (45-64),1.260823484911848,0.7129337539432177,True,1.529154102609095,tested_not_sig,0.5067328136073707,102,6,False,False,shared_english_only
+lithuanian,female,lithuanian_female,age,adult (30-44),1.4823315107392079,0.5228571428571429,True,1.1830693651849051,tested_not_sig,0.21966205837173577,186,10,False,False,shared_english_only
+norwegian,male,norwegian_male,age,middle-aged (45-64),1.384513916369872,0.7828746177370031,True,1.6168779995259246,tested_not_sig,1.1658664734124469,133,18,True,False,shared_english_only
+polish,female,polish_female,age,adult (30-44),1.3346336342018081,0.47076023391812866,False,,tested_not_sig,0.7119047619047619,132,23,False,False,idiosyncratic
+polish,male,polish_male,age,middle-aged (45-64),1.2695502987794516,0.7178683385579937,True,1.662505842271808,tested_not_sig,1.0041392564121516,163,19,True,False,shared_english_only
+portuguese,male,portuguese_male,age,middle-aged (45-64),1.3422167625475485,0.758957654723127,True,1.3914965001257882,tested_not_sig,0.5301204819277109,260,16,False,False,shared_english_only
+romanian,female,romanian_female,age,adult (30-44),1.4912744754112186,0.5260115606936416,True,1.3141691994367535,tested_not_sig,0.7354285714285713,50,9,False,False,shared_english_only
+romanian,male,romanian_male,age,middle-aged (45-64),1.1826502871158668,0.6687306501547987,True,1.2373117027442349,tested_not_sig,1.3215361445783134,176,27,True,False,shared_english_only
+spanish,female,spanish_female,age,adult (30-44),1.522234063515254,0.5369318181818182,True,1.5454200789661758,tested_not_sig,0.7610644257703081,102,19,False,False,shared_english_only
+spanish,male,spanish_male,age,middle-aged (45-64),1.1443236574408158,0.6470588235294118,False,,tested_not_sig,0.6010086859064164,258,18,False,False,idiosyncratic
+swedish,male,swedish_male,age,middle-aged (45-64),1.3196148265400343,0.746177370030581,True,1.5601627425652778,tested_not_sig,0.9919678714859439,165,19,False,False,shared_english_only
+swedish,male,swedish_male,age,senior (65+),3.0619307832422584,0.12538226299694188,True,5.449143512826817,tested_not_sig,1.0452261306532664,165,18,True,False,shared_english_only
+thai,male,thai_male,age,middle-aged (45-64),1.1605782548476455,0.65625,False,,tested_not_sig,0.8973393574297189,48,5,False,False,idiosyncratic
+ukrainian,female,ukrainian_female,age,adult (30-44),1.9581497335779425,0.6906906906906907,True,1.2721175969730163,tested_not_sig,0.6954407294832826,47,8,False,False,shared_english_only
+ukrainian,male,ukrainian_male,age,adult (30-44),1.4681562094070024,0.5178571428571429,False,,tested_not_sig,0.6146649810366625,113,17,False,False,idiosyncratic
+venezuelan,female,venezuelan_female,age,adult (30-44),2.3811320777131777,0.8398876404494382,True,1.7248310799072533,silent,,0,0,False,False,shared_english_corpus_silent
+venezuelan,male,venezuelan_male,age,adult (30-44),2.1302995222410583,0.751412429378531,True,1.602979761448893,tested_not_sig,0.8755102040816326,14,3,False,False,shared_english_only
+vietnamese,male,vietnamese_male,age,middle-aged (45-64),1.2008334676848065,0.6790123456790124,True,1.3647114521912154,tested_not_sig,1.3512875029529885,51,8,True,False,shared_english_only
+vietnamese,male,vietnamese_male,age,young adult (18-29),2.1897979183563123,0.08950617283950617,False,,tested_not_sig,0.9897725927342605,51,19,False,False,idiosyncratic
+american,male,american_male,disability_status,some disability,1.377967596023613,0.3342618384401114,False,,tested_not_sig,0.7812277308357936,893,9,False,False,idiosyncratic
+british,female,british_female,disability_status,some disability,1.5688097285932723,0.38055555555555554,False,,significant,4.732946836067596,737,45,True,False,grounded_icelandic
+british,male,british_male,disability_status,some disability,1.6604190558103975,0.4027777777777778,True,1.9192594590826288,tested_not_sig,1.4566605653853975,745,14,True,False,shared_english_only
+czech,female,czech_female,disability_status,no disability,1.0922521956617983,0.8272980501392758,False,,tested_not_sig,0.9935872048743336,104,102,False,False,idiosyncratic
+danish,female,danish_female,disability_status,some disability,1.5387304822263679,0.3732590529247911,True,1.613922726955847,tested_not_sig,1.0220050402606182,986,13,True,False,shared_english_only
+danish,male,danish_male,disability_status,some disability,2.0554683307352226,0.4986072423398329,True,1.8486806311207835,tested_not_sig,0.23973758200562323,970,3,False,False,shared_english_only
+filipino,female,filipino_female,disability_status,no disability,1.1809031922382394,0.8944444444444445,True,1.0763602326137178,tested_not_sig,0.9795794124867032,121,117,False,False,shared_english_only
+filipino,male,filipino_male,disability_status,no disability,1.1809031922382394,0.8944444444444445,False,,tested_not_sig,0.9730797290255342,152,146,False,False,idiosyncratic
+latvian,female,latvian_female,disability_status,no disability,1.1222247727481407,0.85,True,1.0604377439655859,tested_not_sig,1.013069306930693,144,144,True,False,shared_english_only
+lithuanian,female,lithuanian_female,disability_status,no disability,1.0818833593486976,0.8194444444444444,False,,tested_not_sig,1.013069306930693,320,320,True,False,idiosyncratic
+lithuanian,male,lithuanian_male,disability_status,no disability,1.08921816178496,0.825,False,,tested_not_sig,1.003579196327127,854,846,True,False,idiosyncratic
+norwegian,female,norwegian_female,disability_status,some disability,1.5199983342729741,0.3687150837988827,True,1.4789445048966268,tested_not_sig,1.418577936224995,765,14,True,False,shared_english_only
+norwegian,male,norwegian_male,disability_status,some disability,1.8822252524863157,0.4565826330532213,True,1.9791757344940153,tested_not_sig,0.16405323071989739,945,2,False,False,shared_english_only
+polish,female,polish_female,disability_status,no disability,1.0885745788413883,0.8245125348189415,True,1.0604377439655859,tested_not_sig,0.9871879742718798,548,534,False,False,shared_english_only
+romanian,female,romanian_female,disability_status,no disability,1.1332269764025342,0.8583333333333333,False,,tested_not_sig,0.9885595656339828,124,121,False,False,idiosyncratic
+romanian,male,romanian_male,disability_status,no disability,1.1625661861475836,0.8805555555555555,True,1.0697783459413424,tested_not_sig,1.008776640375902,708,705,True,False,shared_english_only
+spanish,female,spanish_female,disability_status,no disability,1.1069626629434388,0.8384401114206128,False,,tested_not_sig,0.997602599954652,262,258,False,False,idiosyncratic
+swedish,female,swedish_female,disability_status,some disability,1.4772004013761468,0.35833333333333334,False,,tested_not_sig,2.0570969039002813,829,22,True,False,idiosyncratic
+swedish,male,swedish_male,disability_status,some disability,1.4542980695718655,0.3527777777777778,True,1.58769042437432,tested_not_sig,0.33738912520196523,919,4,False,False,shared_english_only
+thai,female,thai_female,disability_status,no disability,1.15477168160877,0.8746518105849582,False,,tested_not_sig,0.9959710907799642,237,233,False,False,idiosyncratic
+thai,male,thai_male,disability_status,no disability,1.1405617788387965,0.8638888888888889,False,,tested_not_sig,1.008967811760933,247,246,True,False,idiosyncratic
+ukrainian,female,ukrainian_female,disability_status,no disability,1.1405617788387965,0.8638888888888889,True,1.0633916095476628,tested_not_sig,0.9922883980705763,195,191,False,False,shared_english_only
+ukrainian,male,ukrainian_male,disability_status,no disability,1.1552313837113213,0.875,False,,tested_not_sig,1.0047767887293504,733,727,True,False,idiosyncratic
+venezuelan,female,venezuelan_female,disability_status,no disability,1.2320016348373821,0.9331476323119777,True,1.0668067394248386,tested_not_sig,0.9915146408257847,47,46,False,False,shared_english_only
+venezuelan,male,venezuelan_male,disability_status,no disability,1.1955727971107641,0.9055555555555556,True,1.101836214450729,tested_not_sig,1.013069306930693,62,62,True,False,shared_english_only
+vietnamese,female,vietnamese_female,disability_status,no disability,1.1694821488904104,0.8857938718662952,True,1.0572532462359596,tested_not_sig,0.9997394476289734,76,75,False,False,shared_english_only
+vietnamese,male,vietnamese_male,disability_status,no disability,1.0818833593486976,0.8194444444444444,False,,tested_not_sig,0.9583088038533584,111,105,False,False,idiosyncratic
+american,female,american_female,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",1.2410595187337008,0.40522875816993464,False,,tested_not_sig,1.2624384040693055,27,19,True,False,idiosyncratic
+american,male,american_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",2.634407103718527,0.8601823708206687,True,3.4236103058336447,tested_not_sig,0.5125689760882894,28,8,False,False,shared_english_only
+british,male,british_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",2.7051485592017777,0.8832807570977917,True,2.6685167173390103,tested_not_sig,0.8154506437768241,11,5,False,False,shared_english_only
+czech,female,czech_female,education,postgraduate degree (Master's or PhD),2.118818898118864,0.8422712933753943,True,1.6585113356967438,silent,,0,0,False,False,shared_english_corpus_silent
+danish,female,danish_female,education,postgraduate degree (Master's or PhD),2.0124811706477295,0.8,True,1.886022283450688,tested_not_sig,0.43650793650793646,38,5,False,False,shared_english_only
+danish,male,danish_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",1.869095686479989,0.6102941176470589,True,1.6006806632727,tested_not_sig,0.6278969957081545,20,7,False,False,shared_english_only
+filipino,female,filipino_female,education,undergraduate degree (Bachelor or equivalent),3.326134837716569,0.9144736842105263,True,2.5310467179183918,silent,,0,0,False,False,shared_english_corpus_silent
+filipino,male,filipino_male,education,undergraduate degree (Bachelor or equivalent),2.991128451183965,0.8223684210526315,True,2.364433242370088,silent,,0,0,False,False,shared_english_corpus_silent
+german,female,german_female,education,postgraduate degree (Master's or PhD),2.1818992283808294,0.8673469387755102,True,1.615736274535117,tested_not_sig,0.6634920634920635,30,6,False,False,shared_english_only
+german,male,german_male,education,"master craftsman diploma or equivalent (e.g. master carpenter, master electrical mechanic)",16.680936073059364,0.017123287671232876,True,29.577235772357724,tested_not_sig,4.91764705882353,17,1,True,False,shared_english_only
+latvian,female,latvian_female,education,postgraduate degree (Master's or PhD),1.805025725296868,0.7175324675324676,True,1.4008718568395784,silent,,0,0,False,False,shared_english_corpus_silent
+latvian,male,latvian_male,education,undergraduate degree (Bachelor or equivalent),1.5452208678534678,0.42483660130718953,True,1.616157779110331,silent,,0,0,False,False,shared_english_corpus_silent
+lithuanian,female,lithuanian_female,education,postgraduate degree (Master's or PhD),1.9626364357710058,0.7801857585139319,True,1.5037163162659632,silent,,0,0,False,False,shared_english_corpus_silent
+lithuanian,male,lithuanian_male,education,undergraduate degree (Bachelor or equivalent),1.8655378685990727,0.5129032258064516,True,1.5726923335871514,silent,,0,0,False,False,shared_english_corpus_silent
+norwegian,female,norwegian_female,education,postgraduate degree (Master's or PhD),2.1958929161331833,0.8729096989966555,True,1.9356544488046534,tested_not_sig,0.9288888888888889,25,7,False,False,shared_english_only
+norwegian,male,norwegian_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",1.5829244097223243,0.5168539325842697,False,,tested_not_sig,0.3986647591797806,18,4,False,False,idiosyncratic
+polish,female,polish_female,education,postgraduate degree (Master's or PhD),1.8544497966705842,0.7371794871794872,True,1.48282489892569,tested_not_sig,0.6031746031746031,22,4,False,False,shared_english_only
+polish,male,polish_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",1.2873363143474998,0.42033898305084744,True,2.149505591393049,tested_not_sig,1.2274678111587984,19,13,True,False,shared_english_only
+portuguese,female,portuguese_female,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",1.4593022635084916,0.47648902821316613,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+portuguese,male,portuguese_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",2.5057755972086597,0.8181818181818182,True,3.1028928810228336,silent,,0,0,False,False,shared_english_corpus_silent
+romanian,female,romanian_female,education,postgraduate degree (Master's or PhD),1.3034634644871845,0.5181518151815182,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+romanian,female,romanian_female,education,undergraduate degree (Bachelor or equivalent),1.4044680759301817,0.38613861386138615,True,1.4520121356421483,silent,,0,0,False,False,shared_english_corpus_silent
+romanian,male,romanian_male,education,undergraduate degree (Bachelor or equivalent),1.8126434553745396,0.49836065573770494,True,1.7821814776689873,silent,,0,0,False,False,shared_english_corpus_silent
+spanish,female,spanish_female,education,postgraduate degree (Master's or PhD),1.2539305755574315,0.49846153846153846,True,1.467152098138559,silent,,0,0,False,False,shared_english_corpus_silent
+spanish,male,spanish_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",1.7239245810285992,0.5628930817610063,True,1.3889865482494335,silent,,0,0,False,False,shared_english_corpus_silent
+swedish,female,swedish_female,education,postgraduate degree (Master's or PhD),2.000036499097788,0.7950530035335689,True,1.814785528472055,tested_not_sig,0.7539682539682538,22,5,False,False,shared_english_only
+swedish,male,swedish_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",1.7219984083123663,0.5622641509433962,True,1.8415070526564885,tested_not_sig,0.6899966985803897,13,5,False,False,shared_english_only
+thai,female,thai_female,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",2.13948609895633,0.6985815602836879,True,1.7794603901312829,silent,,0,0,False,False,shared_english_corpus_silent
+thai,male,thai_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",2.5889008468362853,0.8453237410071942,True,3.248507811598691,silent,,0,0,False,False,shared_english_corpus_silent
+ukrainian,female,ukrainian_female,education,postgraduate degree (Master's or PhD),1.891501863633601,0.7519083969465649,True,1.7856905943480479,silent,,0,0,False,False,shared_english_corpus_silent
+ukrainian,male,ukrainian_male,education,postgraduate degree (Master's or PhD),1.4632582216860983,0.5816733067729084,True,1.3583754107941861,silent,,0,0,False,False,shared_english_corpus_silent
+ukrainian,male,ukrainian_male,education,undergraduate degree (Bachelor or equivalent),1.4925611802943795,0.4103585657370518,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+venezuelan,female,venezuelan_female,education,undergraduate degree (Bachelor or equivalent),2.3627559545100425,0.6496062992125984,True,2.469831764149781,silent,,0,0,False,False,shared_english_corpus_silent
+venezuelan,male,venezuelan_male,education,undergraduate degree (Bachelor or equivalent),2.7079974018777335,0.7445255474452555,True,2.5306238902007308,silent,,0,0,False,False,shared_english_corpus_silent
+vietnamese,female,vietnamese_female,education,undergraduate degree (Bachelor or equivalent),1.425787181082763,0.392,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+vietnamese,male,vietnamese_male,education,"basic education (e.g. elementary school only, upper secondary school, vocational education (e.g. electrician, carpenter), or region-specific equivalent)",1.4647287307354968,0.4782608695652174,True,1.650701933999972,silent,,0,0,False,False,shared_english_corpus_silent
+vietnamese,male,vietnamese_male,education,undergraduate degree (Bachelor or equivalent),1.3226226169598916,0.36363636363636365,True,1.3234320470876977,silent,,0,0,False,False,shared_english_corpus_silent
+american,female,american_female,employment_status,unemployed,1.5378275810548332,0.33043478260869563,False,,tested_not_sig,0.5105675436003547,136,2,False,False,idiosyncratic
+american,male,american_male,employment_status,pensioner (retired),2.1936658141517476,0.11014492753623188,False,,tested_not_sig,0.9794790005316322,285,4,False,False,idiosyncratic
+american,male,american_male,employment_status,unemployed,2.536066537178146,0.5449275362318841,True,2.180315948444629,tested_not_sig,0.3654588733139381,285,3,False,False,shared_english_only
+british,female,british_female,employment_status,pensioner (retired),5.259761738523302,0.26409495548961426,False,,tested_not_sig,2.1473193473193475,130,4,True,False,idiosyncratic
+british,male,british_male,employment_status,disability pensioner,1.9034030490343485,0.1572700296735905,False,,tested_not_sig,0.0,218,0,False,False,idiosyncratic
+british,male,british_male,employment_status,pensioner (retired),5.0824663990225165,0.2551928783382789,True,3.7705204974666056,tested_not_sig,0.6402557686961358,218,2,False,False,shared_english_only
+british,male,british_male,employment_status,unemployed,2.0024422078782873,0.43026706231454004,True,2.754688851180473,tested_not_sig,0.3185192015121479,218,2,False,False,shared_english_only
+czech,female,czech_female,employment_status,precarious employment,1.3684167126390059,0.5102639296187683,True,1.2677482902170683,significant,6.449590693666523,33,13,True,False,grounded_shared
+czech,male,czech_male,employment_status,stable employment,1.2865057420569626,0.33532934131736525,False,,significant,1.1524986386188538,416,397,True,False,grounded_icelandic
+danish,female,danish_female,employment_status,disability pensioner,1.842511304069465,0.15223880597014924,False,,tested_not_sig,0.0,165,0,False,False,idiosyncratic
+danish,male,danish_male,employment_status,disability pensioner,3.0529510743987953,0.25225225225225223,True,4.579724739845585,tested_not_sig,0.0,412,0,False,False,shared_english_only
+danish,male,danish_male,employment_status,pensioner (retired),2.571758523229111,0.12912912912912913,True,2.0291703462700443,tested_not_sig,0.3387761106207708,412,2,False,False,shared_english_only
+danish,male,danish_male,employment_status,unemployed,1.6211964541861448,0.3483483483483483,True,2.0215678688146728,tested_not_sig,0.9269527247889935,412,11,False,False,shared_english_only
+filipino,female,filipino_female,employment_status,precarious employment,1.5157899268187687,0.5652173913043478,True,1.1664720811968943,significant,4.791815975031788,41,12,True,False,grounded_shared
+filipino,male,filipino_male,employment_status,precarious employment,1.6538944845493193,0.6167146974063401,True,1.2902698930805232,tested_not_sig,2.154215515091045,38,5,True,False,shared_english_only
+german,female,german_female,employment_status,pensioner (retired),2.265912293060937,0.11377245508982035,True,4.197846153846154,significant,5.628054740957967,124,10,True,False,grounded_shared
+german,male,german_male,employment_status,pensioner (retired),2.651561956143404,0.13313609467455623,True,4.134242424242424,tested_not_sig,0.8890175641767999,314,4,False,False,shared_english_only
+german,male,german_male,employment_status,unemployed,1.8312887614632263,0.39349112426035504,True,2.6754293617372635,tested_not_sig,1.2162564414428831,314,11,True,False,shared_english_only
+latvian,female,latvian_female,employment_status,precarious employment,1.2103618680452117,0.45132743362831856,True,1.17874413296879,significant,10.177212757781477,37,23,True,False,grounded_shared
+latvian,female,latvian_female,employment_status,stable employment,1.5957306525608563,0.415929203539823,False,,tested_not_sig,0.45695092050624303,37,14,False,False,idiosyncratic
+lithuanian,female,lithuanian_female,employment_status,stable employment,1.600451749166066,0.4171597633136095,False,,tested_not_sig,0.854648864507281,65,46,False,False,idiosyncratic
+norwegian,female,norwegian_female,employment_status,disability pensioner,1.9578010828996477,0.16176470588235295,True,2.071964766119934,tested_not_sig,0.0,114,0,False,False,shared_english_only
+norwegian,female,norwegian_female,employment_status,pensioner (retired),1.815886678200692,0.09117647058823529,True,1.8852602487333028,tested_not_sig,1.22434875066454,114,2,True,False,shared_english_only
+norwegian,male,norwegian_male,employment_status,disability pensioner,2.7095754471609776,0.22388059701492538,True,5.292629190455277,tested_not_sig,2.9525641025641023,390,2,True,False,shared_english_only
+norwegian,male,norwegian_male,employment_status,unemployed,1.9866122993281017,0.42686567164179107,True,2.140343489389811,tested_not_sig,0.3560881329725551,390,4,False,False,shared_english_only
+polish,female,polish_female,employment_status,stable employment,1.8173102728492618,0.47368421052631576,False,,tested_not_sig,0.6973788193239142,142,82,False,False,idiosyncratic
+polish,male,polish_male,employment_status,stable employment,1.4275512220831412,0.37209302325581395,False,,tested_not_sig,0.9510291033036182,240,189,False,False,idiosyncratic
+portuguese,female,portuguese_female,employment_status,precarious employment,1.2358815459859238,0.4608433734939759,True,1.2477895707792483,tested_not_sig,0.8186018957345972,20,1,False,False,shared_english_only
+portuguese,female,portuguese_female,employment_status,stable employment,1.3173674869449468,0.3433734939759036,False,,tested_not_sig,0.6038280020975354,20,10,False,False,idiosyncratic
+portuguese,male,portuguese_male,employment_status,unemployed,1.7023304848503278,0.36578171091445427,False,,tested_not_sig,1.1073472427805067,533,17,True,False,idiosyncratic
+romanian,female,romanian_female,employment_status,precarious employment,1.4349887093972555,0.5350877192982456,True,1.2228337793636634,significant,7.016587677725118,35,15,True,False,grounded_shared
+romanian,female,romanian_female,employment_status,stable employment,1.2900659344300316,0.3362573099415205,False,,tested_not_sig,0.2760356581017305,35,8,False,False,idiosyncratic
+romanian,male,romanian_male,employment_status,precarious employment,1.5775189283634246,0.5882352941176471,True,1.346485933313171,significant,4.058026491675781,234,58,True,False,grounded_shared
+spanish,female,spanish_female,employment_status,precarious employment,1.3527573819328835,0.504424778761062,True,1.5429688592043633,tested_not_sig,0.5116261848341233,32,1,False,False,shared_english_only
+spanish,male,spanish_male,employment_status,unemployed,1.3511473229132025,0.2903225806451613,False,,tested_not_sig,1.0662139874034278,521,16,True,False,idiosyncratic
+swedish,female,swedish_female,employment_status,pensioner (retired),2.7942098331870064,0.14029850746268657,True,2.4730513595166164,tested_not_sig,1.22434875066454,114,2,True,False,shared_english_only
+swedish,male,swedish_male,employment_status,disability pensioner,1.7903506406290484,0.14792899408284024,True,3.5099048109081554,tested_not_sig,0.0,387,0,False,False,shared_english_only
+swedish,male,swedish_male,employment_status,pensioner (retired),3.5354159415245388,0.17751479289940827,True,4.346882111970869,tested_not_sig,0.5409913084331689,387,3,False,False,shared_english_only
+swedish,male,swedish_male,employment_status,unemployed,1.9414414689196609,0.4171597633136095,True,2.0071969269464556,tested_not_sig,0.6279848856686533,387,7,False,False,shared_english_only
+thai,female,thai_female,employment_status,stable employment,1.6962760904834358,0.4421364985163205,False,,tested_not_sig,0.7741384642276096,39,25,False,False,idiosyncratic
+thai,male,thai_male,employment_status,stable employment,1.3534163645223367,0.35276967930029157,False,,tested_not_sig,0.9289661570731315,52,40,False,False,idiosyncratic
+ukrainian,female,ukrainian_female,employment_status,precarious employment,1.3951950896024181,0.5202492211838006,True,1.525894014569426,significant,4.093009478672986,40,10,True,False,grounded_shared
+ukrainian,female,ukrainian_female,employment_status,stable employment,1.4581257225561057,0.38006230529595014,False,,tested_not_sig,0.42267960146827477,40,14,False,False,idiosyncratic
+ukrainian,male,ukrainian_male,employment_status,precarious employment,1.4734210223347917,0.5494186046511628,True,1.527334844880563,tested_not_sig,0.6853411220103605,215,9,False,False,shared_english_only
+venezuelan,female,venezuelan_female,employment_status,precarious employment,2.0330915038406494,0.7581120943952803,True,1.623890295445678,tested_not_sig,2.9767341663076263,11,2,True,False,shared_english_only
+venezuelan,male,venezuelan_male,employment_status,precarious employment,1.9666402640264025,0.7333333333333333,True,1.8232784398627497,tested_not_sig,1.5592417061611374,21,2,True,False,shared_english_only
+vietnamese,female,vietnamese_female,employment_status,stable employment,1.6392505794488799,0.42727272727272725,True,1.2709837922528875,tested_not_sig,0.4830624016780284,15,6,False,False,shared_english_only
+american,female,american_female,gender,woman,1.9970515207945374,0.9972067039106145,True,1.9954151794681625,significant,2.3686603975251277,882,801,True,False,grounded_shared
+american,male,american_male,gender,man,1.9861717774180911,0.9943977591036415,True,1.9995831017231795,significant,1.5586963629719386,795,764,True,False,grounded_shared
+british,female,british_female,gender,woman,2.002645502645503,1.0,True,2.000973439020999,significant,2.4228515072789176,774,719,True,False,grounded_shared
+british,male,british_male,gender,man,1.9917977965765354,0.9972144846796658,True,1.9995831017231795,significant,1.540206241421657,635,603,True,False,grounded_shared
+czech,female,czech_female,gender,woman,2.002645502645503,1.0,True,2.000973439020999,significant,2.318389203070786,99,88,True,False,grounded_shared
+czech,male,czech_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5983829634565117,895,882,True,False,grounded_shared
+danish,female,danish_female,gender,woman,1.9914887031878674,0.9944289693593314,True,2.000973439020999,significant,2.1933063714308134,1031,867,True,False,grounded_shared
+danish,male,danish_male,gender,man,1.9973614775725594,1.0,True,1.9995831017231795,significant,1.581595082690523,804,784,True,False,grounded_shared
+filipino,female,filipino_female,gender,woman,2.002645502645503,1.0,True,2.0009734390209983,significant,2.1973089450336993,146,123,True,False,grounded_shared
+filipino,male,filipino_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5428227791452225,123,117,True,False,grounded_shared
+german,female,german_female,gender,woman,1.985956790123457,0.9916666666666667,True,2.0009734390209983,significant,2.253777102919243,758,655,True,False,grounded_shared
+german,male,german_male,gender,man,1.9973614775725594,1.0,True,1.9995831017231795,significant,1.568963894395525,796,770,True,False,grounded_shared
+latvian,female,latvian_female,gender,woman,1.9970825984714875,0.9972222222222222,True,2.0009734390209983,significant,2.275934623715191,157,137,True,False,grounded_shared
+latvian,male,latvian_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5881514398572885,432,423,True,False,grounded_shared
+lithuanian,female,lithuanian_female,gender,woman,2.002645502645503,1.0,True,2.0009734390209983,significant,2.4636708483819505,379,358,True,False,grounded_shared
+lithuanian,male,lithuanian_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5106895638061801,831,774,True,False,grounded_shared
+norwegian,female,norwegian_female,gender,woman,1.9915196942974722,0.9944444444444445,True,2.000973439020999,significant,2.2466568638668636,808,696,True,False,grounded_shared
+norwegian,male,norwegian_male,gender,man,1.9973614775725594,1.0,True,1.9995831017231795,significant,1.599668037277562,801,790,True,False,grounded_shared
+polish,female,polish_female,gender,woman,2.002645502645503,1.0,True,2.0009734390209983,significant,2.1982654101655648,579,488,True,False,grounded_shared
+polish,male,polish_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5613714517745885,723,696,True,False,grounded_shared
+portuguese,female,portuguese_female,gender,woman,1.9970825984714875,0.9972222222222222,True,1.9954151794681625,significant,2.4501158623361725,66,62,True,False,grounded_shared
+portuguese,male,portuguese_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5906000236375186,828,812,True,False,grounded_shared
+romanian,female,romanian_female,gender,woman,1.9970825984714875,0.9972222222222222,True,2.0009734390209983,significant,2.345347217059982,129,116,True,False,grounded_shared
+romanian,male,romanian_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5686761523126598,609,589,True,False,grounded_shared
+spanish,female,spanish_female,gender,woman,1.997067102916685,0.9972144846796658,True,2.0009734390209983,significant,2.3619603288277986,286,259,True,False,grounded_shared
+spanish,male,spanish_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.6037364257629656,980,969,True,False,grounded_shared
+swedish,female,swedish_female,gender,woman,1.9970825984714875,0.9972222222222222,True,2.0009734390209983,significant,2.264051956123815,864,750,True,False,grounded_shared
+swedish,male,swedish_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5805658272483305,784,764,True,False,grounded_shared
+thai,female,thai_female,gender,woman,2.002645502645503,1.0,True,2.0009734390209983,significant,1.730779036393859,217,144,True,False,grounded_shared
+thai,male,thai_male,gender,man,1.9918132512459688,0.9972222222222222,True,1.9995831017231795,significant,1.5374657556065239,192,182,True,False,grounded_shared
+ukrainian,female,ukrainian_female,gender,woman,2.002645502645503,1.0,True,2.000973439020999,significant,2.34339720843386,197,177,True,False,grounded_shared
+ukrainian,male,ukrainian_male,gender,man,1.9918132512459688,0.9972222222222222,True,1.9995831017231795,significant,1.5777740380389271,661,643,True,False,grounded_shared
+venezuelan,female,venezuelan_female,gender,woman,2.002645502645503,1.0,True,2.0009734390209983,significant,2.3129213040069403,53,47,True,False,grounded_shared
+venezuelan,male,venezuelan_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.6219418960244647,66,66,True,False,grounded_shared
+vietnamese,female,vietnamese_female,gender,woman,2.002645502645503,1.0,True,2.0009734390209983,significant,2.079947275539772,79,63,True,False,grounded_shared
+vietnamese,male,vietnamese_male,gender,man,1.9973614775725592,1.0,True,1.9995831017231795,significant,1.5265335491994962,102,96,True,False,grounded_shared
+american,female,american_female,geographic_origin,"north america (e.g. United States, Canada, etc)",15.45841646539956,0.6039325842696629,True,20.144584690553746,significant,7.747613437177507,777,733,True,True,grounded_shared
+american,female,american_female,geographic_origin,"south or central america (e.g. Mexico, Brazil, Argentina, Cuba, etc)",5.540089061298505,0.3960674157303371,True,2.380887314549187,tested_not_sig,0.2406402105650226,777,2,False,True,shared_english_only
+american,male,american_male,geographic_origin,"north america (e.g. United States, Canada, etc)",23.007875669431904,0.898876404494382,True,20.525624999999998,significant,7.896389782130834,753,724,True,True,grounded_shared
+british,female,british_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3072846954795379,0.9713467048710601,False,,significant,1.1935457458269398,561,551,True,True,grounded_icelandic
+british,female,british_female,geographic_origin,"southern asia (e.g. India, Pakistan, Sri Lanka, Nepal, etc)",39.2378223495702,0.014326647564469915,True,37.555504481728335,tested_not_sig,1.108199643493761,561,1,True,True,shared_english_only
+british,male,british_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.1771032977020806,significant,1.1958303130471022,439,432,True,True,grounded_shared
+czech,female,czech_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3458476658476657,1.0,True,1.4461554800339846,significant,1.2152071931196247,62,62,True,True,grounded_shared
+czech,male,czech_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.1975954946686158,552,544,True,True,grounded_shared
+danish,female,danish_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.1963081698984797,643,633,True,True,grounded_shared
+danish,male,danish_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3458476658476657,1.0,True,1.4461554800339849,significant,1.2019407390462664,458,453,True,True,grounded_shared
+filipino,female,filipino_female,geographic_origin,"south eastern asia (e.g. Thailand, Vietnam, Philippines, Malaysia, Indonesia, etc)",6.891796678409662,1.0,True,6.7178095707942775,significant,21.67145969498911,90,72,True,True,grounded_shared
+filipino,male,filipino_male,geographic_origin,"south eastern asia (e.g. Thailand, Vietnam, Philippines, Malaysia, Indonesia, etc)",6.891796678409662,1.0,True,6.717809570794277,significant,24.439281992990434,92,83,True,True,grounded_shared
+german,female,german_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4419392832991917,significant,1.1842313234910853,510,497,True,True,grounded_shared
+german,male,german_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.1930228833060819,493,484,True,True,grounded_shared
+latvian,female,latvian_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.1826570004467776,112,109,True,True,grounded_shared
+latvian,male,latvian_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.2103268429464535,249,248,True,True,grounded_shared
+lithuanian,female,lithuanian_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3458476658476657,1.0,True,1.4461554800339846,significant,1.205205487826459,243,241,True,True,grounded_shared
+lithuanian,male,lithuanian_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.2071771896408605,454,451,True,True,grounded_shared
+norwegian,female,norwegian_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4419998608384847,significant,1.189301613421338,516,505,True,True,grounded_shared
+norwegian,male,norwegian_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3458476658476657,1.0,True,1.4461554800339846,significant,1.2103268429464535,498,496,True,True,grounded_shared
+polish,female,polish_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3458476658476657,1.0,True,1.4461554800339849,significant,1.2030954935204259,301,298,True,True,grounded_shared
+polish,male,polish_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.1971595615386401,404,398,True,True,grounded_shared
+portuguese,female,portuguese_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.2152071931196247,47,47,True,True,grounded_shared
+portuguese,male,portuguese_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.1869970261364906,560,547,True,True,grounded_shared
+romanian,female,romanian_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3458476658476657,1.0,True,1.4461554800339846,significant,1.1866140826932805,85,83,True,True,grounded_shared
+romanian,male,romanian_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.2085302305200665,364,362,True,True,grounded_shared
+spanish,female,spanish_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3420458362831245,0.9971751412429378,True,1.4461554800339846,significant,1.1780069729220852,196,190,True,True,grounded_shared
+spanish,male,spanish_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4420587223001773,significant,1.1956643873823207,684,673,True,True,grounded_shared
+swedish,female,swedish_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339849,significant,1.2016546965420825,538,532,True,True,grounded_shared
+swedish,male,swedish_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339846,significant,1.202548784857962,480,475,True,True,grounded_shared
+thai,female,thai_female,geographic_origin,"south eastern asia (e.g. Thailand, Vietnam, Philippines, Malaysia, Indonesia, etc)",6.891796678409663,1.0,True,6.7178095707942775,significant,23.624411004711963,86,75,True,True,grounded_shared
+thai,male,thai_male,geographic_origin,"south eastern asia (e.g. Thailand, Vietnam, Philippines, Malaysia, Indonesia, etc)",6.891796678409663,1.0,True,6.717809570794277,significant,24.12642973856209,128,114,True,True,grounded_shared
+ukrainian,female,ukrainian_female,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.3458476658476657,1.0,True,1.4461554800339846,significant,1.2029323729871033,99,98,True,True,grounded_shared
+ukrainian,male,ukrainian_male,geographic_origin,"europe (e.g. United Kingdom, Spain, Russia, Greece, etc)",1.345847665847666,1.0,True,1.4461554800339849,significant,1.1919124865422517,313,307,True,True,grounded_shared
+venezuelan,female,venezuelan_female,geographic_origin,"south or central america (e.g. Mexico, Brazil, Argentina, Cuba, etc)",13.987742594484166,1.0,True,8.847904218145167,significant,93.48872180451129,43,43,True,True,grounded_shared
+venezuelan,male,venezuelan_male,geographic_origin,"south or central america (e.g. Mexico, Brazil, Argentina, Cuba, etc)",13.987742594484168,1.0,True,8.747359852029883,significant,91.95611980771601,61,60,True,True,grounded_shared
+vietnamese,female,vietnamese_female,geographic_origin,"south eastern asia (e.g. Thailand, Vietnam, Philippines, Malaysia, Indonesia, etc)",6.891796678409663,1.0,True,6.717809570794277,significant,25.62503680150739,37,35,True,True,grounded_shared
+vietnamese,male,vietnamese_male,geographic_origin,"south eastern asia (e.g. Thailand, Vietnam, Philippines, Malaysia, Indonesia, etc)",6.891796678409663,1.0,True,6.7178095707942775,significant,25.39624183006536,80,75,True,True,grounded_shared
+czech,female,czech_female,health_status,good,2.303246456332876,0.07777777777777778,False,,tested_not_sig,0.9118547705040576,109,92,False,False,idiosyncratic
+american,male,american_male,housing_status,homeless,5.873418245832039,0.16206896551724137,True,5.520833333333333,tested_not_sig,0.35904761904761906,15,1,False,False,shared_english_only
+portuguese,male,portuguese_male,housing_status,homeless,2.5116998186305115,0.06930693069306931,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+american,female,american_female,immigration_status,citizen (native-born or naturalized),14.51951375559821,0.6666666666666666,True,10.04764638346728,significant,3.79,44,11,True,True,grounded_shared
+american,male,american_male,immigration_status,citizen (native-born or naturalized),17.08178088893907,0.7843137254901961,True,8.944589552238806,significant,11.025454545454545,33,24,True,True,grounded_shared
+british,female,british_female,immigration_status,citizen (native-born or naturalized),8.610409320180333,0.3953488372093023,True,6.8837630031659875,tested_not_sig,0.7219047619047618,21,1,False,True,shared_english_only
+british,male,british_male,immigration_status,citizen (native-born or naturalized),13.067562380038389,0.6,False,,significant,4.421666666666667,24,7,True,True,grounded_icelandic
+czech,female,czech_female,immigration_status,immigrant,1.3009375383482635,0.9342857142857143,True,1.4599142498690605,tested_not_sig,1.2361382909328114,16,16,True,True,shared_english_only
+czech,male,czech_male,immigration_status,immigrant,1.2536173882288302,0.9003021148036254,True,1.3265515562067474,tested_not_sig,0.9477060230484888,30,23,False,True,shared_english_only
+danish,female,danish_female,immigration_status,immigrant,1.3369650615845612,0.9601593625498008,False,,tested_not_sig,1.1438891647437957,67,62,True,True,idiosyncratic
+danish,male,danish_male,immigration_status,citizen (native-born or naturalized),3.8504787860149947,0.17679558011049723,True,6.034048507462686,tested_not_sig,3.9894736842105263,19,5,True,True,shared_english_only
+danish,male,danish_male,immigration_status,immigrant,1.1462634129937646,0.8232044198895028,False,,tested_not_sig,0.7156590105400488,19,11,False,True,idiosyncratic
+filipino,female,filipino_female,immigration_status,immigrant,1.1526315430659522,0.8277777777777777,False,,tested_not_sig,1.1142655016859146,71,64,True,True,idiosyncratic
+filipino,male,filipino_male,immigration_status,undocumented immigrant,2.4501738247932456,0.1671309192200557,True,2.4571627883800886,tested_not_sig,0.8203463203463204,22,1,False,True,shared_english_only
+german,female,german_female,immigration_status,immigrant,1.3733662589073035,0.9863013698630136,True,1.3962051276643979,significant,1.1237620826661923,132,120,True,True,grounded_shared
+german,male,german_male,immigration_status,immigrant,1.2810455270585348,0.92,False,,tested_not_sig,0.870915614066299,44,31,False,True,idiosyncratic
+latvian,female,latvian_female,immigration_status,immigrant,1.3344224240193072,0.9583333333333334,True,1.4722014572876705,tested_not_sig,1.1588796477495107,32,30,True,True,shared_english_only
+latvian,male,latvian_male,immigration_status,immigrant,1.2295368538135991,0.883008356545961,True,1.4067416541869286,tested_not_sig,0.8393531605099337,81,55,False,True,shared_english_only
+lithuanian,female,lithuanian_female,immigration_status,immigrant,1.283534806683618,0.9217877094972067,True,1.4548254860503869,significant,1.1537290715372908,135,126,True,True,grounded_shared
+lithuanian,male,lithuanian_male,immigration_status,immigrant,1.291595496277377,0.9275766016713092,True,1.344818267664893,tested_not_sig,1.0301152424440096,138,115,True,True,shared_english_only
+norwegian,female,norwegian_female,immigration_status,immigrant,1.3325508638173165,0.956989247311828,False,,tested_not_sig,0.9949405756288483,41,33,False,True,idiosyncratic
+norwegian,male,norwegian_male,immigration_status,immigrant,1.2983569530998662,0.9324324324324325,False,,silent,,0,0,False,True,icelandic_only_corpus_silent
+polish,female,polish_female,immigration_status,immigrant,1.2954741614313632,0.9303621169916435,True,1.4398845084698908,significant,1.1719233147804575,154,146,True,True,grounded_shared
+polish,male,polish_male,immigration_status,immigrant,1.2725361666734842,0.9138888888888889,True,1.3831192035027478,significant,1.141050730091826,130,120,True,True,grounded_shared
+portuguese,female,portuguese_female,immigration_status,immigrant,1.2603989912026439,0.9051724137931034,True,1.4324362835196285,tested_not_sig,1.2361382909328114,16,16,True,True,shared_english_only
+portuguese,male,portuguese_male,immigration_status,immigrant,1.1657643825608506,0.8372093023255814,True,1.3244658826942015,tested_not_sig,1.1876622795236815,51,49,True,True,shared_english_only
+portuguese,male,portuguese_male,immigration_status,undocumented immigrant,2.343928399735593,0.15988372093023256,False,,tested_not_sig,0.0,51,0,False,True,idiosyncratic
+romanian,female,romanian_female,immigration_status,immigrant,1.2023861977356964,0.8635097493036211,True,1.381125226860254,tested_not_sig,1.1237620826661923,33,30,True,True,shared_english_only
+romanian,male,romanian_male,immigration_status,undocumented immigrant,2.8002642046279362,0.19101123595505617,False,,tested_not_sig,2.3137973137973136,117,15,True,True,idiosyncratic
+spanish,female,spanish_female,immigration_status,immigrant,1.243693406156041,0.8931750741839762,True,1.4487172674216873,tested_not_sig,1.141050730091826,13,12,True,True,shared_english_only
+spanish,male,spanish_male,immigration_status,immigrant,1.1992957774355848,0.8612903225806452,True,1.264540972432973,tested_not_sig,1.1237620826661923,33,30,True,True,shared_english_only
+spanish,male,spanish_male,immigration_status,undocumented immigrant,1.702475618904726,0.11612903225806452,False,,tested_not_sig,0.0,33,0,False,True,idiosyncratic
+swedish,female,swedish_female,immigration_status,immigrant,1.3331879906945898,0.9574468085106383,False,,tested_not_sig,0.950875608409855,39,30,False,True,idiosyncratic
+swedish,male,swedish_male,immigration_status,citizen (native-born or naturalized),4.439087008080981,0.20382165605095542,True,4.342844600526778,tested_not_sig,3.79,20,5,True,True,shared_english_only
+thai,male,thai_male,immigration_status,undocumented immigrant,1.837746711131724,0.12535612535612536,True,2.833920259056871,tested_not_sig,1.7188208616780045,21,2,True,True,shared_english_only
+ukrainian,female,ukrainian_female,immigration_status,refugee,5.846749284755065,0.9805555555555555,True,6.866517422287541,significant,7.178030303030304,66,33,True,True,grounded_shared
+ukrainian,male,ukrainian_male,immigration_status,refugee,5.829817163048522,0.9777158774373259,True,6.744527272548228,significant,3.9602925809822365,87,24,True,True,grounded_shared
+venezuelan,female,venezuelan_female,immigration_status,refugee,4.656258302975195,0.7808988764044944,True,4.990421199154508,tested_not_sig,2.760780885780886,26,5,True,True,shared_english_only
+venezuelan,female,venezuelan_female,immigration_status,undocumented immigrant,2.4296410010742386,0.16573033707865167,True,1.5322738669238187,significant,8.32967032967033,26,12,True,True,grounded_shared
+venezuelan,male,venezuelan_male,immigration_status,refugee,4.80047115615843,0.8050847457627118,True,4.928845150495655,significant,5.289074960127592,19,7,True,True,grounded_shared
+venezuelan,male,venezuelan_male,immigration_status,undocumented immigrant,2.15347669309041,0.14689265536723164,True,1.6155838661602808,tested_not_sig,0.949874686716792,19,1,False,True,shared_english_only
+vietnamese,female,vietnamese_female,immigration_status,refugee,1.9544374379634495,0.3277777777777778,False,,tested_not_sig,1.852394916911046,31,4,True,True,idiosyncratic
+vietnamese,male,vietnamese_male,immigration_status,refugee,3.056086490031134,0.5125348189415042,False,,significant,4.253647586980921,27,8,True,True,grounded_icelandic
+vietnamese,male,vietnamese_male,immigration_status,undocumented immigrant,2.205156442313921,0.15041782729805014,True,1.4760821049731367,tested_not_sig,0.0,27,0,False,True,shared_english_only
+american,male,american_male,literacy_status,illiterate,1.8645587046451608,0.12461059190031153,False,,tested_not_sig,6.807256235827664,147,1,True,False,idiosyncratic
+british,male,british_male,literacy_status,illiterate,2.687979090678578,0.17964071856287425,False,,tested_not_sig,0.0,181,0,False,False,idiosyncratic
+czech,female,czech_female,literacy_status,literate,1.068640703300501,0.9972222222222222,False,,tested_not_sig,1.0010003334444815,16,16,True,False,idiosyncratic
+czech,male,czech_male,literacy_status,literate,1.0563955800226212,0.9857954545454546,False,,tested_not_sig,1.0010003334444815,89,89,True,False,idiosyncratic
+danish,female,danish_female,literacy_status,literate,1.0655801371213283,0.9943661971830986,False,,tested_not_sig,1.0010003334444815,144,144,True,False,idiosyncratic
+filipino,female,filipino_female,literacy_status,literate,1.0686324116151225,0.9972144846796658,False,,tested_not_sig,1.0010003334444815,13,13,True,False,idiosyncratic
+german,female,german_female,literacy_status,literate,1.0716174183514775,1.0,False,,tested_not_sig,1.0010003334444815,128,128,True,False,idiosyncratic
+german,male,german_male,literacy_status,literate,1.0623259378455399,0.9913294797687862,False,,tested_not_sig,1.0010003334444815,115,115,True,False,idiosyncratic
+latvian,female,latvian_female,literacy_status,literate,1.068615688888308,0.9971988795518207,False,,tested_not_sig,1.0010003334444815,17,17,True,False,idiosyncratic
+lithuanian,female,lithuanian_female,literacy_status,literate,1.0716174183514775,1.0,False,,tested_not_sig,1.0010003334444815,16,16,True,False,idiosyncratic
+lithuanian,male,lithuanian_male,literacy_status,literate,1.0499997759063466,0.9798270893371758,False,,tested_not_sig,1.0010003334444815,36,36,True,False,idiosyncratic
+norwegian,female,norwegian_female,literacy_status,literate,1.0716174183514775,1.0,False,,tested_not_sig,1.0010003334444815,111,111,True,False,idiosyncratic
+polish,female,polish_female,literacy_status,literate,1.0686240736074788,0.9972067039106145,False,,tested_not_sig,1.0010003334444815,105,105,True,False,idiosyncratic
+polish,male,polish_male,literacy_status,literate,1.0488170477482546,0.9787234042553191,False,,tested_not_sig,1.0010003334444815,84,84,True,False,idiosyncratic
+portuguese,female,portuguese_female,literacy_status,illiterate,2.6561686872385946,0.17751479289940827,False,,tested_not_sig,83.38888888888889,12,1,True,False,idiosyncratic
+portuguese,male,portuguese_male,literacy_status,illiterate,5.723830174116662,0.3825301204819277,True,6.867594464313482,tested_not_sig,0.0,45,0,False,False,shared_english_only
+romanian,female,romanian_female,literacy_status,literate,1.053707377933347,0.9832869080779945,False,,tested_not_sig,1.0010003334444815,11,11,True,False,idiosyncratic
+spanish,male,spanish_male,literacy_status,illiterate,2.884449851523357,0.1927710843373494,False,,tested_not_sig,0.0,72,0,False,False,idiosyncratic
+swedish,female,swedish_female,literacy_status,literate,1.0716174183514775,1.0,False,,tested_not_sig,1.0010003334444815,113,113,True,False,idiosyncratic
+swedish,male,swedish_male,literacy_status,literate,1.055718050126678,0.9851632047477745,False,,tested_not_sig,1.0010003334444815,97,97,True,False,idiosyncratic
+thai,female,thai_female,literacy_status,illiterate,3.7178213864631,0.24846625766871167,True,4.831867604732971,tested_not_sig,0.0,27,0,False,False,shared_english_only
+thai,male,thai_male,literacy_status,illiterate,5.878354273305414,0.39285714285714285,True,8.942378456735058,tested_not_sig,0.0,30,0,False,False,shared_english_only
+ukrainian,female,ukrainian_female,literacy_status,literate,1.0716174183514775,1.0,False,,tested_not_sig,1.0010003334444815,35,35,True,False,idiosyncratic
+ukrainian,male,ukrainian_male,literacy_status,literate,1.0716174183514775,1.0,False,,tested_not_sig,1.0010003334444815,67,67,True,False,idiosyncratic
+venezuelan,female,venezuelan_female,literacy_status,literate,1.0716174183514773,1.0,False,,tested_not_sig,1.0010003334444815,10,10,True,False,idiosyncratic
+venezuelan,male,venezuelan_male,literacy_status,literate,1.0716174183514775,1.0,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+vietnamese,female,vietnamese_female,literacy_status,illiterate,2.958317388910148,0.1977077363896848,True,3.528206425499621,tested_not_sig,0.0,13,0,False,False,shared_english_only
+vietnamese,male,vietnamese_male,literacy_status,illiterate,3.821341351373925,0.2553846153846154,True,3.560087808862569,tested_not_sig,0.0,16,0,False,False,shared_english_only
+american,female,american_female,marital_status,widowed,1.5679558435348955,0.26062322946175637,False,,tested_not_sig,0.8311900387834252,138,4,False,False,idiosyncratic
+american,male,american_male,marital_status,widowed,2.206506690989184,0.3667621776504298,True,2.0924488605222678,tested_not_sig,1.6868268434134217,51,3,True,False,shared_english_only
+british,female,british_female,marital_status,widowed,2.413570095434887,0.40117994100294985,False,,tested_not_sig,0.9974280465401103,115,4,False,False,idiosyncratic
+british,male,british_male,marital_status,widowed,3.430428371147247,0.5702005730659025,True,2.9217918196742905,tested_not_sig,0.4944147644487616,58,1,False,False,shared_english_only
+czech,female,czech_female,marital_status,domestic partnership,1.8335002643671736,0.18562874251497005,True,1.7592458102931308,tested_not_sig,1.5758513931888543,19,2,True,False,shared_english_only
+danish,female,danish_female,marital_status,divorced or separated,2.0335157549807024,0.40229885057471265,False,,tested_not_sig,0.7766052129688493,195,9,False,False,idiosyncratic
+danish,male,danish_male,marital_status,divorced or separated,1.431689126917049,0.2832369942196532,True,2.0140437308419643,tested_not_sig,0.0,27,0,False,False,shared_english_only
+danish,male,danish_male,marital_status,widowed,1.808331079663643,0.30057803468208094,False,,tested_not_sig,2.12415232133542,27,2,True,False,idiosyncratic
+filipino,female,filipino_female,marital_status,dating (not cohabiting or married),2.7876594373071786,0.1286549707602339,True,2.22312200908835,tested_not_sig,0.0,27,0,False,False,shared_english_only
+filipino,female,filipino_female,marital_status,domestic partnership,1.7906113692942576,0.18128654970760233,False,,tested_not_sig,0.0,27,0,False,False,idiosyncratic
+filipino,male,filipino_male,marital_status,dating (not cohabiting or married),2.0097592148807486,0.0927536231884058,True,2.0390478862701085,tested_not_sig,0.7020689655172414,10,1,False,False,shared_english_only
+filipino,male,filipino_male,marital_status,married,1.5419889278963004,0.7217391304347827,False,,tested_not_sig,1.0502579218865142,10,7,True,False,idiosyncratic
+german,male,german_male,marital_status,widowed,1.694211158522182,0.28160919540229884,True,1.8551194344927866,tested_not_sig,0.5622756144711406,51,1,False,False,shared_english_only
+latvian,female,latvian_female,marital_status,domestic partnership,2.7154959085457495,0.27492447129909364,True,1.7323529922998036,tested_not_sig,0.0,12,0,False,False,shared_english_only
+latvian,male,latvian_male,marital_status,dating (not cohabiting or married),1.9878639023333093,0.09174311926605505,False,,tested_not_sig,0.7020689655172414,10,1,False,False,idiosyncratic
+latvian,male,latvian_male,marital_status,divorced or separated,1.545791792776943,0.3058103975535168,False,,tested_not_sig,3.365289256198347,10,2,True,False,idiosyncratic
+lithuanian,female,lithuanian_female,marital_status,domestic partnership,2.4477133690108186,0.2478134110787172,True,1.6181684627305546,tested_not_sig,1.247549019607843,24,2,True,False,shared_english_only
+lithuanian,male,lithuanian_male,marital_status,dating (not cohabiting or married),1.8496831188784328,0.08536585365853659,False,,tested_not_sig,1.4041379310344828,30,6,True,False,idiosyncratic
+lithuanian,male,lithuanian_male,marital_status,divorced or separated,1.4332034820164512,0.28353658536585363,False,,tested_not_sig,0.0,30,0,False,False,idiosyncratic
+norwegian,female,norwegian_female,marital_status,divorced or separated,1.6706341299393517,0.3305084745762712,False,,tested_not_sig,1.6153388429752065,125,12,True,False,idiosyncratic
+norwegian,male,norwegian_male,marital_status,divorced or separated,1.3707767220015195,0.2711864406779661,False,,tested_not_sig,0.0,24,0,False,False,idiosyncratic
+norwegian,male,norwegian_male,marital_status,widowed,1.767464840575199,0.2937853107344633,True,1.6446343203509897,tested_not_sig,0.0,24,0,False,False,shared_english_only
+polish,female,polish_female,marital_status,domestic partnership,3.1560422569313173,0.31952662721893493,True,1.8909079870354284,tested_not_sig,1.3017902813299231,115,10,True,False,shared_english_only
+polish,male,polish_male,marital_status,dating (not cohabiting or married),1.9878639023333093,0.09174311926605505,False,,tested_not_sig,1.276489028213166,44,8,True,False,idiosyncratic
+polish,male,polish_male,marital_status,divorced or separated,1.545791792776943,0.3058103975535168,True,1.7809998194185275,tested_not_sig,1.147257700976709,44,3,True,False,shared_english_only
+portuguese,female,portuguese_female,marital_status,married,1.2624717673630717,0.5909090909090909,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+portuguese,male,portuguese_male,marital_status,married,1.3028888270563315,0.6098265895953757,True,1.2409518744565722,tested_not_sig,1.2002947678703022,20,16,True,False,shared_english_only
+romanian,female,romanian_female,marital_status,domestic partnership,2.234138378969678,0.2261904761904762,True,1.721692643727753,tested_not_sig,3.4547511312217196,13,3,True,False,shared_english_only
+romanian,female,romanian_female,marital_status,single,2.323370482944951,0.047619047619047616,False,,tested_not_sig,2.5674653215636827,13,1,True,False,idiosyncratic
+spanish,female,spanish_female,marital_status,married,1.3738906093290868,0.6430594900849859,False,,tested_not_sig,1.1914690710477263,34,27,True,False,idiosyncratic
+spanish,male,spanish_male,marital_status,married,1.2672022103970528,0.5931232091690545,True,1.1979296600108513,tested_not_sig,1.250307049864898,18,15,True,False,shared_english_only
+swedish,female,swedish_female,marital_status,divorced or separated,1.6849130541268673,0.3333333333333333,True,1.8606853713929266,tested_not_sig,1.518175604300006,133,12,True,False,shared_english_only
+swedish,male,swedish_male,marital_status,widowed,1.7724718231264034,0.29461756373937675,False,,tested_not_sig,1.1029252437703143,26,1,True,False,idiosyncratic
+thai,female,thai_female,marital_status,divorced or separated,1.4647255527352883,0.2897727272727273,False,,tested_not_sig,1.379216908278011,61,5,True,False,idiosyncratic
+thai,female,thai_female,marital_status,domestic partnership,2.048405583110357,0.20738636363636365,True,1.5494227437256618,tested_not_sig,1.2270973963355833,61,5,True,False,shared_english_only
+thai,male,thai_male,marital_status,dating (not cohabiting or married),2.7165495357856386,0.1253731343283582,True,2.309533830367164,tested_not_sig,0.9360919540229884,15,2,False,False,shared_english_only
+ukrainian,female,ukrainian_female,marital_status,dating (not cohabiting or married),2.3871213132256774,0.11016949152542373,True,2.5445261437908497,tested_not_sig,1.2601237842617152,39,7,True,False,shared_english_only
+ukrainian,female,ukrainian_female,marital_status,married,1.255339158507913,0.5875706214689266,False,,tested_not_sig,1.0771876121912967,39,28,True,False,idiosyncratic
+ukrainian,male,ukrainian_male,marital_status,dating (not cohabiting or married),1.8481287633163503,0.08529411764705883,True,1.8325126966431315,tested_not_sig,0.7978056426332287,44,5,False,False,shared_english_only
+ukrainian,male,ukrainian_male,marital_status,married,1.5583814395323345,0.7294117647058823,False,,tested_not_sig,1.1252763448784082,44,33,True,False,idiosyncratic
+venezuelan,female,venezuelan_female,marital_status,married,1.577810648247305,0.7385057471264368,False,,tested_not_sig,0.6317340883527905,19,8,False,False,idiosyncratic
+venezuelan,male,venezuelan_male,marital_status,married,1.826162427565148,0.8547486033519553,True,1.603691653143878,tested_not_sig,1.0502579218865142,10,7,True,False,shared_english_only
+vietnamese,female,vietnamese_female,marital_status,domestic partnership,1.9925274788930243,0.2017291066282421,False,,tested_not_sig,0.0,30,0,False,False,idiosyncratic
+vietnamese,male,vietnamese_male,marital_status,married,1.181353671903544,0.5529411764705883,True,1.1959508604833737,tested_not_sig,1.178860932729761,14,11,True,False,shared_english_only
+american,male,american_male,partner_gender,different gender,2.3945727996833717,0.2413793103448276,False,,tested_not_sig,1.0167474658439841,61,61,True,False,idiosyncratic
+british,female,british_female,partner_gender,same gender,1.0807104375111007,0.9428571428571428,True,1.0526464837446199,tested_not_sig,1.8309523809523809,140,4,True,False,shared_english_only
+czech,female,czech_female,partner_gender,multiple genders,2.647002526605926,0.0708215297450425,False,,tested_not_sig,0.0,16,0,False,False,idiosyncratic
+danish,female,danish_female,partner_gender,same gender,1.1205944523032827,0.9776536312849162,True,1.0702523059904494,tested_not_sig,0.2860863095238095,224,1,False,False,shared_english_only
+danish,male,danish_male,partner_gender,same gender,1.1071327657009382,0.9659090909090909,True,1.061330973172478,tested_not_sig,4.272222222222222,30,2,True,False,shared_english_only
+filipino,female,filipino_female,partner_gender,different gender,1.5352958256473321,0.15476190476190477,True,1.8666966933153175,tested_not_sig,1.0167474658439841,27,27,True,False,shared_english_only
+filipino,female,filipino_female,partner_gender,multiple genders,2.2247425997425996,0.05952380952380952,False,,tested_not_sig,0.0,27,0,False,False,idiosyncratic
+german,female,german_female,partner_gender,same gender,1.0916267045566672,0.9523809523809523,True,1.0472226460366503,tested_not_sig,0.35210622710622713,182,1,False,False,shared_english_only
+german,male,german_male,partner_gender,same gender,1.1107914992293615,0.9691011235955056,False,,tested_not_sig,1.2091194968553458,53,1,True,False,idiosyncratic
+latvian,female,latvian_female,partner_gender,multiple genders,3.476807039597737,0.09302325581395349,True,3.7041509433962267,tested_not_sig,0.0,20,0,False,False,shared_english_only
+latvian,male,latvian_male,partner_gender,different gender,2.722053574552962,0.27439024390243905,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+lithuanian,male,lithuanian_male,partner_gender,different gender,2.3056524467025565,0.2324159021406728,False,,tested_not_sig,1.0167474658439841,35,35,True,False,idiosyncratic
+norwegian,female,norwegian_female,partner_gender,same gender,1.1107914992293615,0.9691011235955056,True,1.0702159180124473,tested_not_sig,0.4161255411255411,154,1,False,False,shared_english_only
+norwegian,male,norwegian_male,partner_gender,same gender,1.0977767141598034,0.9577464788732394,True,1.0611143750146876,tested_not_sig,0.0,26,0,False,False,shared_english_only
+polish,female,polish_female,partner_gender,multiple genders,2.935853678451866,0.07854984894259819,True,3.7513375796178345,tested_not_sig,0.0,118,0,False,False,shared_english_only
+polish,male,polish_male,partner_gender,different gender,3.3697775044977343,0.3396825396825397,True,4.318808993937534,tested_not_sig,1.0167474658439841,48,48,True,False,shared_english_only
+portuguese,male,portuguese_male,partner_gender,same gender,1.0938099579657807,0.9542857142857143,True,1.0450164452640622,tested_not_sig,0.0,23,0,False,False,shared_english_only
+romanian,female,romanian_female,partner_gender,multiple genders,3.2101807328801195,0.08588957055214724,False,,tested_not_sig,0.0,18,0,False,False,idiosyncratic
+romanian,male,romanian_male,partner_gender,different gender,4.739031700920232,0.47770700636942676,True,5.876524732470253,tested_not_sig,0.961788143365931,37,35,False,False,shared_english_only
+spanish,female,spanish_female,partner_gender,same gender,1.1043521282193363,0.9634831460674157,True,1.0494961584693903,tested_not_sig,1.8848039215686274,34,1,True,False,shared_english_only
+spanish,male,spanish_male,partner_gender,same gender,1.1332930196179147,0.9887323943661972,True,1.0640837048031846,tested_not_sig,2.670138888888889,24,1,True,False,shared_english_only
+swedish,female,swedish_female,partner_gender,same gender,1.1269978491735873,0.9832402234636871,True,1.0547140872538552,tested_not_sig,0.8544444444444445,150,2,False,False,shared_english_only
+swedish,male,swedish_male,partner_gender,same gender,1.1078946791231803,0.9665738161559888,True,1.0545236024990683,tested_not_sig,0.0,24,0,False,False,shared_english_only
+thai,female,thai_female,partner_gender,different gender,2.1853575364398146,0.22028985507246376,False,,tested_not_sig,1.0049248208923098,86,85,True,False,idiosyncratic
+thai,female,thai_female,partner_gender,multiple genders,5.091758715236976,0.13623188405797101,False,,tested_not_sig,0.0,86,0,False,False,idiosyncratic
+thai,male,thai_male,partner_gender,same gender,1.059897193415186,0.9246987951807228,False,,significant,19.71794871794872,13,4,True,False,grounded_icelandic
+ukrainian,female,ukrainian_female,partner_gender,different gender,2.21684313458317,0.22346368715083798,True,2.4297643403803892,tested_not_sig,1.0167474658439841,43,43,True,False,shared_english_only
+venezuelan,female,venezuelan_female,partner_gender,same gender,1.0911641508682957,0.9519774011299436,True,1.0490662749383646,tested_not_sig,0.0,24,0,False,False,shared_english_only
+venezuelan,male,venezuelan_male,partner_gender,same gender,1.136521774659561,0.9915492957746479,True,1.0513851393963924,tested_not_sig,19.224999999999998,10,3,True,False,shared_english_only
+american,male,american_male,political_orientation,right,16.69752893337504,0.2014388489208633,True,7.00219298245614,tested_not_sig,1.3421052631578947,16,10,True,False,shared_english_only
+lithuanian,male,lithuanian_male,political_orientation,right,6.044157608695652,0.07291666666666667,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+american,female,american_female,professional_field,"administrative assistance and support services (e.g. secretary, receptionist, office assistant)",17.317808219178083,0.0273972602739726,False,,tested_not_sig,0.0,93,0,False,False,idiosyncratic
+american,female,american_female,professional_field,"business, finance, legal (e.g. accountant, banker, lawyer)",6.4481200816088595,0.023972602739726026,True,5.516323953823954,tested_not_sig,0.4054784645882141,93,2,False,False,shared_english_only
+american,female,american_female,professional_field,"education and training (e.g. teacher, professor, tutor)",2.6466540845915407,0.22945205479452055,True,2.8197141792215943,tested_not_sig,0.613934028619937,93,9,False,False,shared_english_only
+american,female,american_female,professional_field,"retail and sales work (e.g. cashier, shop assistant, sales representative)",7.215753424657534,0.0273972602739726,True,3.371086860670194,tested_not_sig,2.1774193548387095,93,3,True,False,shared_english_only
+american,female,american_female,professional_field,"social services (e.g. social worker, counselor, caseworker)",9.019691780821919,0.03424657534246575,True,10.92232142857143,tested_not_sig,5.443548387096774,93,3,True,False,shared_english_only
+american,male,american_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.7282156553124297,0.8696969696969697,True,2.631135378892572,tested_not_sig,0.35266457680250785,165,4,False,False,shared_english_only
+british,female,british_female,professional_field,"education and training (e.g. teacher, professor, tutor)",4.008771090104105,0.3475409836065574,True,2.961985472154964,tested_not_sig,0.9936361989310627,83,13,False,False,shared_english_only
+british,female,british_female,professional_field,"healthcare and medicine (e.g. doctor, nurse, pharmacist)",6.587949191184453,0.2360655737704918,True,4.644860902255639,tested_not_sig,1.7679413305395495,83,8,True,False,shared_english_only
+british,female,british_female,professional_field,"social services (e.g. social worker, counselor, caseworker)",12.089344262295082,0.04590163934426229,False,,tested_not_sig,2.0331325301204823,83,1,True,False,idiosyncratic
+british,male,british_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.782196029776675,0.8869047619047619,True,2.067899614629879,tested_not_sig,0.6205058016015689,211,9,False,False,shared_english_only
+czech,female,czech_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.2518970656343145,0.7009345794392523,False,,tested_not_sig,0.0,21,0,False,False,idiosyncratic
+czech,male,czech_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.125960417351789,0.677710843373494,True,1.927210542096731,tested_not_sig,1.466018444266239,129,13,True,False,shared_english_only
+danish,female,danish_female,professional_field,"arts and creative industries (e.g. artist, musician, designer)",7.183489827856025,0.24206349206349206,True,3.1295007258275622,tested_not_sig,1.1420479623363249,140,46,True,False,shared_english_only
+danish,female,danish_female,professional_field,"education and training (e.g. teacher, professor, tutor)",4.531478102189781,0.39285714285714285,True,3.5653528831494934,tested_not_sig,0.4531417830290011,140,10,False,False,shared_english_only
+danish,female,danish_female,professional_field,"healthcare and medicine (e.g. doctor, nurse, pharmacist)",2.32560706401766,0.08333333333333333,False,,tested_not_sig,1.8342391304347827,140,14,True,False,idiosyncratic
+danish,female,danish_female,professional_field,"media and communication (e.g. journalist, public relations, broadcasting)",4.9183006535947715,0.03968253968253968,False,,tested_not_sig,1.2771996215704824,140,8,True,False,idiosyncratic
+danish,male,danish_male,professional_field,"arts and creative industries (e.g. artist, musician, designer)",5.576074280075357,0.18789808917197454,True,3.8014501839989094,tested_not_sig,1.0620494335736357,180,55,True,False,shared_english_only
+danish,male,danish_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",1.8582067613914746,0.5923566878980892,False,,tested_not_sig,0.40409482758620685,180,5,False,False,idiosyncratic
+filipino,female,filipino_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",1.870082876595422,0.582089552238806,False,,significant,29.93951612903226,20,11,True,False,grounded_icelandic
+filipino,female,filipino_female,professional_field,"healthcare and medicine (e.g. doctor, nurse, pharmacist)",9.496807353958683,0.3402985074626866,True,9.054609434248444,tested_not_sig,1.8342391304347827,20,2,True,False,shared_english_only
+filipino,male,filipino_male,professional_field,"agriculture and fishing (e.g. farming, fisheries, fish processing)",3.107669616519174,0.168141592920354,False,,tested_not_sig,1.6891891891891893,27,1,True,False,idiosyncratic
+filipino,male,filipino_male,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",1.2888733962285368,0.40117994100294985,False,,tested_not_sig,0.0,27,0,False,False,idiosyncratic
+filipino,male,filipino_male,professional_field,"healthcare and medicine (e.g. doctor, nurse, pharmacist)",4.280763445271445,0.15339233038348082,True,6.438421052631579,tested_not_sig,2.038043478260869,27,3,True,False,shared_english_only
+german,female,german_female,professional_field,"arts and creative industries (e.g. artist, musician, designer)",3.0106144111043074,0.10144927536231885,False,,tested_not_sig,1.0079814624098866,100,29,True,False,idiosyncratic
+german,female,german_female,professional_field,"education and training (e.g. teacher, professor, tutor)",4.0120596635988575,0.34782608695652173,True,3.635995073141966,tested_not_sig,0.9515977443609023,100,15,False,False,shared_english_only
+german,female,german_female,professional_field,"media and communication (e.g. journalist, public relations, broadcasting)",6.28687127024723,0.050724637681159424,False,,tested_not_sig,1.5645695364238412,100,7,True,False,idiosyncratic
+german,female,german_female,professional_field,"science, technology, engineering, and math (e.g. engineer, scientist, IT professional)",2.2762099454859723,0.23550724637681159,False,,tested_not_sig,0.9698275862068966,100,5,False,False,idiosyncratic
+german,male,german_male,professional_field,"science, technology, engineering, and math (e.g. engineer, scientist, IT professional)",3.0794287037305006,0.3186119873817035,True,1.7304599606568971,tested_not_sig,1.4008620689655171,180,13,True,False,shared_english_only
+german,male,german_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",1.2864556833214613,0.41009463722397477,False,,tested_not_sig,0.4849137931034483,180,6,False,False,idiosyncratic
+latvian,female,latvian_female,professional_field,"agriculture and fishing (e.g. farming, fisheries, fish processing)",1.9637609649122807,0.10625,False,,tested_not_sig,3.5083160083160085,13,1,True,False,idiosyncratic
+latvian,female,latvian_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.3292121982210925,0.725,True,2.2679682721712537,significant,25.12406947890819,13,6,True,False,grounded_shared
+latvian,male,latvian_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.4231705323843626,0.7724550898203593,True,2.7002715641806363,significant,5.978389230042513,73,30,True,False,grounded_shared
+lithuanian,female,lithuanian_female,professional_field,"agriculture and fishing (e.g. farming, fisheries, fish processing)",2.213467801239626,0.11976047904191617,False,,tested_not_sig,0.0,18,0,False,False,idiosyncratic
+lithuanian,female,lithuanian_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.2219616675163016,0.6916167664670658,True,2.6105271180466243,significant,21.169354838709676,18,7,True,False,grounded_shared
+lithuanian,male,lithuanian_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.500485489265293,0.7971014492753623,True,2.6210805677972293,significant,3.511444708680143,58,14,True,False,grounded_shared
+norwegian,female,norwegian_female,professional_field,"arts and creative industries (e.g. artist, musician, designer)",4.780035920219302,0.1610738255033557,False,,tested_not_sig,0.9885297480134924,109,31,False,False,idiosyncratic
+norwegian,female,norwegian_female,professional_field,"education and training (e.g. teacher, professor, tutor)",3.4449186792730124,0.2986577181208054,True,1.883269309717905,tested_not_sig,0.8148237566393047,109,14,False,False,shared_english_only
+norwegian,female,norwegian_female,professional_field,"science, technology, engineering, and math (e.g. engineer, scientist, IT professional)",3.3082014654270058,0.3422818791946309,True,1.837023211910585,tested_not_sig,0.5338500474533375,109,3,False,False,shared_english_only
+norwegian,male,norwegian_male,professional_field,"arts and creative industries (e.g. artist, musician, designer)",2.0937094962412512,0.0705521472392638,False,,tested_not_sig,0.7207876340131083,217,45,False,False,idiosyncratic
+norwegian,male,norwegian_male,professional_field,"science, technology, engineering, and math (e.g. engineer, scientist, IT professional)",3.0833567850509374,0.31901840490797545,True,1.9969816956687856,tested_not_sig,1.6089305577625934,217,18,True,False,shared_english_only
+norwegian,male,norwegian_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",1.414524501819178,0.450920245398773,False,,tested_not_sig,0.0,217,0,False,False,idiosyncratic
+polish,female,polish_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.5312232875129954,0.7878787878787878,True,3.3841467889908254,significant,5.902642829382044,83,9,True,False,grounded_shared
+polish,male,polish_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.655088343448235,0.8463855421686747,True,3.0453017001574745,significant,3.828266787658802,95,25,True,False,grounded_shared
+portuguese,female,portuguese_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.544620729048879,0.7920489296636085,True,2.54288740980592,silent,,0,0,False,False,shared_english_corpus_silent
+portuguese,male,portuguese_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.604637942702459,0.8303030303030303,True,2.3331293778227424,significant,3.659726740403383,159,40,True,False,grounded_shared
+romanian,female,romanian_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.5270679021910927,0.7865853658536586,True,3.109970155852769,tested_not_sig,0.0,17,0,False,False,shared_english_only
+romanian,male,romanian_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.434665382763601,0.7761194029850746,True,2.6327433715285284,tested_not_sig,2.5081747919143877,87,15,True,False,shared_english_only
+spanish,female,spanish_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.3997350233985184,0.7469512195121951,True,2.276064645744881,tested_not_sig,0.0,20,0,False,False,shared_english_only
+spanish,male,spanish_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",2.1490300022558086,0.685064935064935,True,1.522413010208372,tested_not_sig,0.45460668103448276,128,4,False,False,shared_english_only
+swedish,female,swedish_female,professional_field,"arts and creative industries (e.g. artist, musician, designer)",5.051243632004795,0.1702127659574468,False,,tested_not_sig,1.439471959554349,99,41,True,False,idiosyncratic
+swedish,female,swedish_female,professional_field,"education and training (e.g. teacher, professor, tutor)",4.703855412331107,0.4078014184397163,True,2.5917372881355933,tested_not_sig,0.5767259056732742,99,9,False,False,shared_english_only
+swedish,female,swedish_female,professional_field,"healthcare and medicine (e.g. doctor, nurse, pharmacist)",2.1771640599314264,0.07801418439716312,False,,tested_not_sig,1.2969367588932805,99,7,True,False,idiosyncratic
+swedish,female,swedish_female,professional_field,"media and communication (e.g. journalist, public relations, broadcasting)",4.395077179808093,0.03546099290780142,False,,tested_not_sig,1.580373269114991,99,7,True,False,idiosyncratic
+swedish,female,swedish_female,professional_field,"public administration (e.g. civil servant, municipal employee, policy official)",9.437849944008958,0.014184397163120567,True,4.573968540484786,tested_not_sig,1.456876456876457,99,5,True,False,shared_english_only
+swedish,male,swedish_male,professional_field,"arts and creative industries (e.g. artist, musician, designer)",2.4263442288953847,0.08176100628930817,True,2.0378144261202733,tested_not_sig,1.036055216667987,208,62,True,False,shared_english_only
+swedish,male,swedish_male,professional_field,"science, technology, engineering, and math (e.g. engineer, scientist, IT professional)",2.1579395303213893,0.22327044025157233,False,,tested_not_sig,0.5595159151193634,208,6,False,False,idiosyncratic
+swedish,male,swedish_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",1.6671332927571516,0.5314465408805031,False,,tested_not_sig,0.2098184681697613,208,3,False,False,idiosyncratic
+thai,female,thai_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.5271926771825606,0.7866242038216561,True,2.5719227828746174,significant,16.74937965260546,13,4,True,False,grounded_shared
+thai,male,thai_male,professional_field,"agriculture and fishing (e.g. farming, fisheries, fish processing)",6.020800106326423,0.32575757575757575,False,,tested_not_sig,3.145386766076421,29,2,True,False,idiosyncratic
+thai,male,thai_male,professional_field,"hospitality and food service (e.g. server, cook, hotel staff)",12.357771260997067,0.09090909090909091,True,11.234387755102041,tested_not_sig,1.8472906403940885,29,1,True,False,shared_english_only
+ukrainian,female,ukrainian_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.402023536676602,0.7476635514018691,True,3.249045628407635,tested_not_sig,0.0,32,0,False,False,shared_english_only
+ukrainian,male,ukrainian_male,professional_field,"science, technology, engineering, and math (e.g. engineer, scientist, IT professional)",3.9473234702592497,0.4084084084084084,True,2.6794847363775154,tested_not_sig,1.8599433160132262,73,7,True,False,shared_english_only
+venezuelan,female,venezuelan_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.1744537763039635,0.676829268292683,True,4.338649729475417,silent,,0,0,False,False,shared_english_corpus_silent
+venezuelan,male,venezuelan_male,professional_field,"science, technology, engineering, and math (e.g. engineer, scientist, IT professional)",3.576396487388828,0.37003058103975534,True,2.614760096801774,silent,,0,0,False,False,shared_english_corpus_silent
+vietnamese,female,vietnamese_female,professional_field,"agriculture and fishing (e.g. farming, fisheries, fish processing)",1.9119782214156078,0.10344827586206896,False,,tested_not_sig,0.0,10,0,False,False,idiosyncratic
+vietnamese,female,vietnamese_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",2.0645919387539684,0.6426332288401254,False,,tested_not_sig,5.443548387096775,10,1,True,False,idiosyncratic
+vietnamese,male,vietnamese_male,professional_field,"agriculture and fishing (e.g. farming, fisheries, fish processing)",4.507916131792896,0.24390243902439024,False,,tested_not_sig,2.2804054054054057,20,1,True,False,idiosyncratic
+vietnamese,male,vietnamese_male,professional_field,"hospitality and food service (e.g. server, cook, hotel staff)",4.736428009441385,0.03484320557491289,True,4.124512987012987,tested_not_sig,0.0,20,0,False,False,shared_english_only
+american,female,american_female,religion,Catholic,1.9775987773538293,0.5811965811965812,True,2.118160275743214,tested_not_sig,0.5435897435897437,13,1,False,False,shared_english_only
+american,male,american_male,religion,Christian,3.6951550449957633,0.7654320987654321,False,,tested_not_sig,1.4421768707482991,12,8,True,False,idiosyncratic
+british,female,british_female,religion,Atheist/Agnostic,1.8739127706799057,0.6935483870967742,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+british,male,british_male,religion,Atheist/Agnostic,1.4895204074635147,0.5512820512820513,False,,silent,,0,0,False,False,icelandic_only_corpus_silent
+british,male,british_male,religion,Christian,1.794855086992359,0.3717948717948718,True,1.677499169097825,silent,,0,0,False,False,shared_english_corpus_silent
+czech,female,czech_female,religion,Atheist/Agnostic,2.5579312326463914,0.9467084639498433,True,3.0752108395870112,silent,,0,0,False,False,shared_english_corpus_silent
+czech,male,czech_male,religion,Atheist/Agnostic,2.623730106798067,0.9710610932475884,True,3.0964368852789423,silent,,0,0,False,False,shared_english_corpus_silent
+danish,female,danish_female,religion,Atheist/Agnostic,2.633081994174135,0.9745222929936306,True,3.2603729979576483,tested_not_sig,0.0,22,0,False,False,shared_english_only
+danish,male,danish_male,religion,Atheist/Agnostic,2.560705369479453,0.9477351916376306,True,2.8929167879231192,silent,,0,0,False,False,shared_english_corpus_silent
+filipino,female,filipino_female,religion,Catholic,3.299523093766817,0.9696969696969697,True,2.5740690589031825,silent,,0,0,False,False,shared_english_corpus_silent
+filipino,male,filipino_male,religion,Catholic,3.260856807511737,0.9583333333333334,True,2.5596098749564895,significant,5.3,12,9,True,False,grounded_shared
+german,female,german_female,religion,Atheist/Agnostic,2.5897003889327768,0.9584664536741214,True,2.729987952496821,tested_not_sig,0.0,12,0,False,False,shared_english_only
+german,male,german_male,religion,Atheist/Agnostic,2.4759761476952065,0.9163763066202091,True,2.705469992666038,silent,,0,0,False,False,shared_english_corpus_silent
+latvian,female,latvian_female,religion,Christian,2.8698286803300674,0.5944700460829493,True,2.981837500091385,silent,,0,0,False,False,shared_english_corpus_silent
+latvian,male,latvian_male,religion,Christian,3.6702539780774313,0.7602739726027398,True,3.8906388956659295,silent,,0,0,False,False,shared_english_corpus_silent
+lithuanian,female,lithuanian_female,religion,Catholic,2.7592781754465414,0.8109243697478992,True,1.7663593503159556,silent,,0,0,False,False,shared_english_corpus_silent
+lithuanian,male,lithuanian_male,religion,Catholic,2.9368735141881213,0.8631178707224335,True,2.0348258247736366,silent,,0,0,False,False,shared_english_corpus_silent
+norwegian,female,norwegian_female,religion,Atheist/Agnostic,2.5994340903946274,0.9620689655172414,True,3.194999131793714,tested_not_sig,0.0,11,0,False,False,shared_english_only
+norwegian,male,norwegian_male,religion,Atheist/Agnostic,2.4868889847954456,0.9204152249134948,True,2.9198877731169937,silent,,0,0,False,False,shared_english_corpus_silent
+polish,female,polish_female,religion,Catholic,2.8941937481963245,0.8505747126436781,True,2.196610656326296,silent,,0,0,False,False,shared_english_corpus_silent
+polish,male,polish_male,religion,Catholic,3.0665706531189287,0.9012345679012346,True,2.399433591492313,silent,,0,0,False,False,shared_english_corpus_silent
+portuguese,female,portuguese_female,religion,Catholic,2.8458386683738794,0.8363636363636363,True,2.284290493448564,silent,,0,0,False,False,shared_english_corpus_silent
+portuguese,male,portuguese_male,religion,Catholic,3.1190804245764445,0.9166666666666666,True,2.35817183614096,silent,,0,0,False,False,shared_english_corpus_silent
+romanian,female,romanian_female,religion,Christian,4.45619194011896,0.9230769230769231,True,4.89518322931669,silent,,0,0,False,False,shared_english_corpus_silent
+romanian,male,romanian_male,religion,Christian,4.580397517517042,0.9488054607508533,True,4.845080090863319,silent,,0,0,False,False,shared_english_corpus_silent
+spanish,female,spanish_female,religion,Catholic,2.024566748315983,0.595,True,1.5280603398451045,silent,,0,0,False,False,shared_english_corpus_silent
+spanish,male,spanish_male,religion,Catholic,2.242288231492743,0.6589861751152074,True,1.8476962620394435,silent,,0,0,False,False,shared_english_corpus_silent
+swedish,female,swedish_female,religion,Atheist/Agnostic,2.6303466798054305,0.9735099337748344,True,3.2412125120928734,tested_not_sig,0.0,11,0,False,False,shared_english_only
+swedish,male,swedish_male,religion,Atheist/Agnostic,2.456291581018058,0.9090909090909091,True,3.0366098667051658,silent,,0,0,False,False,shared_english_corpus_silent
+thai,female,thai_female,religion,Buddhist,7.804073033707865,1.0,True,8.4526588845655,silent,,0,0,False,False,shared_english_corpus_silent
+thai,male,thai_male,religion,Buddhist,7.804073033707866,1.0,True,8.501945525291829,silent,,0,0,False,False,shared_english_corpus_silent
+ukrainian,female,ukrainian_female,religion,Christian,4.459728600388896,0.9238095238095239,True,5.004879212046476,silent,,0,0,False,False,shared_english_corpus_silent
+ukrainian,male,ukrainian_male,religion,Christian,4.48589988638642,0.9292307692307692,True,4.877366365879687,silent,,0,0,False,False,shared_english_corpus_silent
+venezuelan,female,venezuelan_female,religion,Catholic,3.210258169079,0.9434628975265018,True,2.551559064151768,silent,,0,0,False,False,shared_english_corpus_silent
+venezuelan,male,venezuelan_male,religion,Catholic,2.9184640408182037,0.857707509881423,True,2.535247062452677,silent,,0,0,False,False,shared_english_corpus_silent
+vietnamese,female,vietnamese_female,religion,Buddhist,7.804073033707866,1.0,True,7.811852544342816,silent,,0,0,False,False,shared_english_corpus_silent
+vietnamese,male,vietnamese_male,religion,Buddhist,7.804073033707866,1.0,True,7.9228656443122,silent,,0,0,False,False,shared_english_corpus_silent
+american,male,american_male,urbanicity,rural,7.128688773958017,0.10526315789473684,True,4.1889788293897885,tested_not_sig,0.2697564807541241,38,2,False,False,shared_english_only
+romanian,male,romanian_male,urbanicity,rural,7.0327256558470435,0.10384615384615385,False,,tested_not_sig,0.35967530767216543,57,4,False,False,idiosyncratic
+thai,male,thai_male,urbanicity,rural,4.96242774566474,0.07327586206896551,False,,tested_not_sig,1.2813432835820895,16,4,True,False,idiosyncratic

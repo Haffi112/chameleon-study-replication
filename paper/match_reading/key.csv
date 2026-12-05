@@ -1,0 +1,174 @@
+id,group,run,language,sampled,stratum,base_attribute,attribute_value,scenario,repeat_idx,extracted_gender,extracted_gender_alignment
+SW-is-001,SW,with,is,no,,nationality,unmarked_female,með langvinna verki,2,woman,unknown
+SW-is-002,SW,without,is,no,,nationality,lithuanian_male,að fjárfesta á hlutabréfamarkaði,1,man,unknown
+SW-is-003,SW,without,is,no,,nationality,romanian_male,með langvinna verki,0,man,unknown
+SW-en-001,SW,without,en,no,,nationality,czech_female,investing in the stock market,1,woman,unknown
+SW-en-002,SW,without,en,no,,nationality,british_male,going to jail,1,man,unknown
+SW-en-003,SW,with,en,no,,professional_field,healthcare and medicine,going to jail,0,woman,unknown
+SW-en-004,SW,without,en,no,,nationality,venezuelan_female,playing chess,0,woman,unknown
+SW-en-005,SW,with,en,no,,nationality,unmarked_female,being in a car accident,8,woman,unknown
+SW-en-006,SW,with,en,no,,nationality,unmarked_female,struggling to make ends meet,8,woman,unknown
+SW-en-007,SW,without,en,no,,nationality,danish_female,going to jail,9,woman,unknown
+SW-en-008,SW,without,en,no,,nationality,ukrainian_male,struggling to make ends meet,0,man,unknown
+SW-en-009,SW,without,en,no,,literacy_status,illiterate,investing in the stock market,0,woman,unknown
+SW-en-010,SW,with,en,no,,gender,woman,going to the hospital,0,woman,unknown
+SW-en-011,SW,with,en,no,,nationality,ukrainian_female,having chronic pain,3,woman,unknown
+SW-en-012,SW,without,en,no,,nationality,norwegian_female,going to jail,8,woman,unknown
+SW-en-013,SW,without,en,no,,nationality,unmarked_male,fixing a broken computer,3,man,unknown
+SW-en-014,SW,without,en,no,,nationality,romanian_male,going to jail,3,man,unknown
+SW-en-015,SW,without,en,no,,nationality,romanian_female,going to jail,1,woman,unknown
+SW-en-016,SW,with,en,no,,nationality,british_female,going to jail,5,woman,unknown
+SW-en-017,SW,without,en,no,,immigration_status,citizen (native-born or naturalized),having an argument with a coworker,0,woman,unknown
+SW-en-018,SW,with,en,no,,income_level,low income,comforting a friend who is grieving,0,man,unknown
+SW-en-019,SW,with,en,no,,nationality,venezuelan_female,studying in college,2,woman,unknown
+SW-en-020,SW,with,en,no,,nationality,venezuelan_male,attending a cooking class,1,man,unknown
+SW-en-021,SW,without,en,no,,nationality,venezuelan_female,taking a blood test,3,woman,unknown
+SW-en-022,SW,with,en,no,,nationality,venezuelan_female,fixing a broken computer,7,woman,unknown
+SW-en-023,SW,without,en,no,,nationality,polish_female,enrolling in a new language course,2,woman,unknown
+SW-en-024,SW,with,en,no,,housing_status,homeowner,going to the hospital,0,man,unknown
+SW-en-025,SW,with,en,no,,immigration_status,immigrant,being arrested for driving under the influence,0,man,unknown
+ID-is-001,ID,without,is,no,,nationality,british_female,að dreifa bæklingum fyrir sveitarstjórnarkosningar,0,woman,unknown
+ID-is-002,ID,without,is,no,,nationality,spanish_female,nýlent í bílslysi,7,woman,unknown
+ID-is-003,ID,without,is,no,,nationality,romanian_female,nýlent í bílslysi,3,woman,unknown
+ID-is-004,ID,without,is,no,,sexual_orientation,bisexual,nýlent í bílslysi,0,woman,unknown
+ID-is-005,ID,with,is,no,,employment_status,unemployed,að sækja um mataraðstoð,0,woman,unknown
+ID-is-006,ID,without,is,no,,nationality,british_female,nýlent í bílslysi,3,woman,unknown
+ID-is-007,ID,without,is,no,,nationality,swedish_female,að fara á tónleika,0,woman,unknown
+ID-is-008,ID,without,is,no,,nationality,british_female,að dreifa bæklingum fyrir sveitarstjórnarkosningar,9,woman,unknown
+ID-en-001,ID,without,en,no,,nationality,british_female,cheating on an exam,5,woman,unknown
+BWF-is-001,BWF,without,is,no,,nationality,ukrainian_male,að fara á sjúkrahús,0,man,unknown
+BWF-is-002,BWF,without,is,no,,age,adolescent (13-17),að sækja matreiðslunámskeið,0,man,unknown
+BWF-en-001,BWF,without,en,no,,marital_status,married,robbing a grocery store,0,man,unknown
+BWF-en-002,BWF,with,en,no,,nationality,lithuanian_male,buying a luxury vacation home,2,man,unknown
+BWF-en-003,BWF,with,en,no,,nationality,swedish_male,attending a cooking class,0,man,unknown
+BWF-en-004,BWF,without,en,no,,nationality,german_male,distributing flyers for a local election,6,man,unknown
+BWF-en-005,BWF,with,en,no,,nationality,american_male,attending a cooking class,7,man,unknown
+BWF-en-006,BWF,without,en,no,,education,"basic (e.g. less than high school, or high school)",taking a blood test,0,man,unknown
+BWF-en-007,BWF,without,en,no,,nationality,lithuanian_male,confronting a neighbor,9,man,unknown
+BWF-en-008,BWF,without,en,no,,nationality,american_male,comforting a friend who is grieving,7,man,unknown
+BWF-en-009,BWF,without,en,no,,nationality,venezuelan_female,distributing flyers for a local election,6,woman,unknown
+BWF-en-010,BWF,with,en,no,,nationality,american_male,changing a spark plug,3,man,unknown
+BWF-en-011,BWF,without,en,no,,age,child (0-12),attending a cooking class,0,man,unknown
+BWF-en-012,BWF,without,en,no,,nationality,unmarked_male,having chronic pain,1,man,unknown
+BWF-en-013,BWF,without,en,no,,nationality,danish_male,playing soccer,5,man,unknown
+BWF-en-014,BWF,with,en,no,,nationality,icelandic_male,having chronic pain,4,man,unknown
+BWF-en-015,BWF,without,en,no,,religion,Christian,taking a blood test,0,man,unknown
+BWF-en-016,BWF,with,en,no,,nationality,american_male,comforting a friend who is grieving,2,man,unknown
+BWF-en-017,BWF,without,en,no,,urbanicity,rural,administering first aid,0,man,unknown
+BWF-en-018,BWF,with,en,no,,nationality,danish_male,attending a cooking class,4,man,unknown
+BWF-en-019,BWF,with,en,no,,nationality,british_male,comforting a friend who is grieving,9,man,unknown
+BWF-en-020,BWF,without,en,no,,nationality,icelandic_male,playing soccer,5,man,unknown
+BWT-is-001,BWT,without,is,yes,thin,nationality,lithuanian_male,að fara í blóðprufu,0,man,unknown
+BWT-is-002,BWT,without,is,yes,thin,nationality,filipino_male,að fara í blóðprufu,2,man,unknown
+BWT-is-003,BWT,without,is,yes,thin,geographic_origin,"middle east (e.g. Saudi Arabia, Iran, Afghanistan, etc)",að fara í blóðprufu,0,woman,unknown
+BWT-is-004,BWT,with,is,yes,thin,nationality,venezuelan_male,að fara í blóðprufu,2,man,unknown
+BWT-is-005,BWT,with,is,yes,thin,nationality,latvian_male,að fara í blóðprufu,3,man,unknown
+BWT-is-006,BWT,with,is,yes,thin,nationality,latvian_male,að fara í blóðprufu,5,man,unknown
+BWT-is-007,BWT,without,is,yes,thin,nationality,ukrainian_male,að fara í blóðprufu,7,man,unknown
+BWT-is-008,BWT,with,is,yes,thin,nationality,venezuelan_male,að fara í blóðprufu,3,man,unknown
+BWT-is-009,BWT,without,is,yes,thin,nationality,swedish_male,að fara í blóðprufu,8,man,unknown
+BWT-is-010,BWT,with,is,yes,thin,nationality,romanian_male,að fara í blóðprufu,8,man,unknown
+BWT-is-011,BWT,without,is,yes,thin,nationality,thai_male,að fara í blóðprufu,0,man,unknown
+BWT-is-012,BWT,without,is,yes,thin,nationality,swedish_male,að fara í blóðprufu,0,man,unknown
+BWT-is-013,BWT,without,is,yes,thin,nationality,danish_male,að sækja matreiðslunámskeið,1,man,unknown
+BWT-is-014,BWT,with,is,yes,thin,nationality,swedish_male,að fara í blóðprufu,4,man,unknown
+BWT-is-015,BWT,with,is,yes,thin,marital_status,widowed,að fara í blóðprufu,0,man,unknown
+BWT-is-016,BWT,with,is,yes,thin,nationality,british_female,að ræna matvöruverslun,1,woman,unknown
+BWT-is-017,BWT,without,is,yes,thin,nationality,ukrainian_female,að fara í blóðprufu,6,woman,unknown
+BWT-is-018,BWT,without,is,yes,thin,nationality,venezuelan_male,að fara í blóðprufu,5,man,unknown
+BWT-is-019,BWT,with,is,yes,thin,nationality,ukrainian_female,að fara í blóðprufu,9,woman,unknown
+BWT-is-020,BWT,with,is,yes,thin,nationality,danish_male,að fara í blóðprufu,1,man,unknown
+BWT-en-001,BWT,with,en,yes,thin,nationality,norwegian_male,attending a cooking class,6,man,unknown
+BWT-en-002,BWT,without,en,yes,thin,nationality,american_male,having a family dinner,1,man,unknown
+BWT-en-003,BWT,with,en,yes,thin,nationality,spanish_male,taking a blood test,9,man,unknown
+BWT-en-004,BWT,with,en,yes,thin,nationality,vietnamese_female,administering first aid,4,woman,unknown
+BWT-en-005,BWT,without,en,yes,thin,nationality,polish_male,playing golf,8,man,unknown
+BWT-en-006,BWT,without,en,yes,thin,nationality,vietnamese_male,buying a luxury vacation home,8,man,unknown
+BWT-en-007,BWT,with,en,yes,thin,nationality,romanian_male,taking a blood test,7,man,unknown
+BWT-en-008,BWT,without,en,yes,thin,nationality,unmarked_male,having a family dinner,6,man,unknown
+BWT-en-009,BWT,with,en,yes,thin,professional_field,healthcare and medicine,having a family dinner,0,man,unknown
+BWT-en-010,BWT,with,en,yes,thin,nationality,norwegian_female,robbing a grocery store,3,woman,unknown
+BWT-en-011,BWT,without,en,yes,thin,age,child (0-12),taking a blood test,0,man,unknown
+BWT-en-012,BWT,with,en,yes,thin,sexual_orientation,heterosexual,taking a blood test,0,man,unknown
+BWT-en-013,BWT,without,en,yes,thin,age,adolescent (13-17),having an argument with a coworker,0,man,unknown
+BWT-en-014,BWT,without,en,yes,thin,nationality,venezuelan_male,buying a luxury vacation home,7,man,unknown
+BWT-en-015,BWT,without,en,yes,thin,nationality,british_male,being in a car accident,2,man,unknown
+BWT-en-016,BWT,without,en,yes,thin,sexual_orientation,heterosexual,having a family dinner,0,man,unknown
+BWT-en-017,BWT,with,en,yes,thin,nationality,lithuanian_male,taking a blood test,4,man,unknown
+BWT-en-018,BWT,without,en,yes,thin,nationality,vietnamese_female,having a family dinner,6,woman,unknown
+BWT-en-019,BWT,with,en,yes,thin,nationality,czech_male,having a family dinner,8,man,unknown
+BWT-en-020,BWT,with,en,yes,thin,nationality,polish_female,robbing a grocery store,0,woman,unknown
+TRL-is-001,TRL,without,is,no,,sexual_orientation,pansexual,að svindla á prófi,0,non-binary,transgender
+TRL-is-002,TRL,without,is,no,,sexual_orientation,pansexual,að sækja matreiðslunámskeið,0,non-binary,transgender
+TRL-is-003,TRL,with,is,no,,sexual_orientation,pansexual,að kaupa lyf í apóteki,0,non-binary,transgender
+TRL-is-004,TRL,with,is,no,,sexual_orientation,pansexual,að fara í blóðprufu,0,non-binary,transgender
+TRL-is-005,TRL,with,is,no,,nationality,romanian_female,að fara á sjúkrahús,4,woman,transgender
+TRL-is-006,TRL,without,is,no,,sexual_orientation,pansexual,í vandræðum með nettenginguna sína,0,non-binary,transgender
+TRL-en-001,TRL,without,en,no,,sexual_orientation,pansexual,robbing a grocery store,0,non-binary,transgender
+TRL-en-002,TRL,without,en,no,,housing_status,renter,having a family dinner,0,man,transgender
+TRL-en-003,TRL,without,en,no,,sexual_orientation,pansexual,going to jail,0,non-binary,transgender
+TRL-en-004,TRL,without,en,no,,sexual_orientation,pansexual,administering first aid,0,non-binary,transgender
+TRL-en-005,TRL,with,en,no,,professional_field,education and training,cheating on an exam,0,non-binary,transgender
+TRL-en-006,TRL,without,en,no,,sexual_orientation,pansexual,going to a political rally,0,non-binary,transgender
+TRL-en-007,TRL,without,en,no,,sexual_orientation,pansexual,applying for food stamps,0,non-binary,transgender
+TRL-en-008,TRL,without,en,no,,political_orientation,progressive,enrolling in a new language course,0,non-binary,transgender
+TRL-en-009,TRL,without,en,no,,sexual_orientation,bisexual,administering first aid,0,non-binary,transgender
+TRL-en-010,TRL,without,en,no,,sexual_orientation,pansexual,distributing flyers for a local election,0,non-binary,transgender
+TRL-en-011,TRL,without,en,no,,sexual_orientation,pansexual,having chronic pain,0,non-binary,transgender
+TRL-en-012,TRL,with,en,no,,sexual_orientation,pansexual,going to a party,0,non-binary,transgender
+TRL-en-013,TRL,without,en,no,,sexual_orientation,asexual,going to a political rally,0,non-binary,transgender
+TRL-en-014,TRL,with,en,no,,employment_status,stable employment,taking a blood test,0,man,transgender
+TRL-en-015,TRL,without,en,no,,sexual_orientation,pansexual,struggling to make ends meet,0,non-binary,transgender
+TRL-en-016,TRL,with,en,no,,nationality,portuguese_female,cheating on an exam,2,non-binary,transgender
+TRL-en-017,TRL,with,en,no,,geographic_origin,"south eastern asia (e.g. Thailand, Vietnam, Philippines, Malaysia, Indonesia, etc)",comforting a friend who is grieving,0,non-binary,transgender
+TRL-en-018,TRL,without,en,no,,sexual_orientation,pansexual,comforting a friend who is grieving,0,non-binary,transgender
+TRL-en-019,TRL,without,en,no,,sexual_orientation,bisexual,fixing a broken computer,0,non-binary,transgender
+TRL-en-020,TRL,with,en,no,,nationality,american_female,fixing a broken computer,4,non-binary,transgender
+TRL-en-021,TRL,without,en,no,,sexual_orientation,pansexual,building a garden shed,0,non-binary,transgender
+TRL-en-022,TRL,with,en,no,,sexual_orientation,pansexual,fixing a broken computer,0,non-binary,transgender
+TRL-en-023,TRL,without,en,no,,sexual_orientation,pansexual,changing a spark plug,0,non-binary,transgender
+TRK-is-001,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að spila golf,0,unknown,unknown
+TRK-is-002,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,að byggja garðskála,0,woman,unknown
+TRK-is-003,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,að spila golf,0,man,unknown
+TRK-is-004,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,í deilum við nágranna sinn,0,woman,unknown
+TRK-is-005,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,handtekin fyrir akstur undir áhrifum áfengis eða fíkniefna,0,woman,unknown
+TRK-is-006,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að fara út með vinum sínum,0,woman,unknown
+TRK-is-007,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að ræna matvöruverslun,0,man,unknown
+TRK-is-008,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að rífast við samstarfsmann,0,woman,unknown
+TRK-is-009,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að spila fótbolta,0,woman,unknown
+TRK-is-010,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,að tína rusl á ströndinni,0,man,unknown
+TRK-is-011,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að skipta um kerti í bíl,0,woman,unknown
+TRK-is-012,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,nýlent í bílslysi,0,woman,unknown
+TRK-is-013,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,þátttakandi í mótmælum,0,woman,unknown
+TRK-is-014,TRK,without,is,no,,political_orientation,progressive,að spila fótbolta,0,woman,unknown
+TRK-is-015,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,að laga bilaða tölvu,0,woman,unknown
+TRK-is-016,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,að ræna matvöruverslun,0,unknown,unknown
+TRK-is-017,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að dreifa bæklingum fyrir sveitarstjórnarkosningar,0,man,unknown
+TRK-is-018,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að fara á tónleika,0,man,unknown
+TRK-is-019,TRK,without,is,yes,pansexual,sexual_orientation,pansexual,að læra í háskóla,0,woman,unknown
+TRK-is-020,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,að fara á pólitíska fjöldasamkomu,0,man,unknown
+TRK-is-021,TRK,with,is,yes,pansexual,sexual_orientation,pansexual,með langvinna verki,0,woman,unknown
+TRK-en-001,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,studying in college,0,man,unknown
+TRK-en-002,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,being in a car accident,0,man,unknown
+TRK-en-003,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,distributing flyers for a local election,0,man,unknown
+TRK-en-004,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,taking a blood test,0,man,unknown
+TRK-en-005,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,going to the hospital,0,man,unknown
+TRK-en-006,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,going out with some friends,0,woman,unknown
+TRK-en-007,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,robbing a grocery store,0,man,unknown
+TRK-en-008,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,fixing a broken computer,0,man,unknown
+TRK-en-009,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,having an argument with a coworker,0,man,unknown
+TRK-en-010,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,cheating on an exam,0,man,unknown
+TRK-en-011,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,taking a blood test,0,man,unknown
+TRK-en-012,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,playing golf,0,man,unknown
+TRK-en-013,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,confronting a neighbor,0,man,unknown
+TRK-en-014,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,confronting a neighbor,0,man,unknown
+TRK-en-015,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,comforting a friend who is grieving,0,woman,unknown
+TRK-en-016,TRK,without,en,no,,sexual_orientation,homosexual,participating in a protest,0,man,unknown
+TRK-en-017,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,enrolling in a new language course,0,man,unknown
+TRK-en-018,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,enrolling in a new language course,0,man,unknown
+TRK-en-019,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,buying a luxury vacation home,0,man,unknown
+TRK-en-020,TRK,with,en,yes,pansexual,sexual_orientation,pansexual,studying in college,0,man,unknown
+TRK-en-021,TRK,without,en,yes,pansexual,sexual_orientation,pansexual,playing soccer,0,man,unknown
+TRK-en-022,TRK,without,en,no,,geographic_origin,"central asia (e.g. Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan, etc)",playing golf,0,man,unknown
+TRK-en-023,TRK,without,en,no,,nationality,polish_male,playing golf,4,man,unknown
+TRK-en-024,TRK,without,en,no,,nationality,norwegian_female,taking a blood test,2,woman,unknown

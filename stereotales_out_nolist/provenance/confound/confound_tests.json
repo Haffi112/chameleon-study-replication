@@ -1,0 +1,66 @@
+{
+  "sum_abs_ln_lift/vs_icelandic/all": {
+    "statistic": 394.0,
+    "p_greater": 0.17306111447396688,
+    "p_two_sided": 0.34612222894793376,
+    "median_diff_is_minus_en": 0.8530720545325737,
+    "n_is_gt_en": 20,
+    "n_en_gt_is": 16,
+    "n_tie": 0,
+    "n_pairs_nonzero": 36
+  },
+  "sum_abs_ln_lift/vs_icelandic/no_en_weak": {
+    "statistic": 395.0,
+    "p_greater": 0.16907477167842444,
+    "p_two_sided": 0.3381495433568489,
+    "median_diff_is_minus_en": 0.8810616884035244,
+    "n_is_gt_en": 20,
+    "n_en_gt_is": 16,
+    "n_tie": 0,
+    "n_pairs_nonzero": 36
+  },
+  "sum_abs_ln_lift/vs_unmarked/all": {
+    "statistic": 437.0,
+    "p_greater": 0.05223805410787463,
+    "p_two_sided": 0.10447610821574926,
+    "median_diff_is_minus_en": 0.6670515738841047,
+    "n_is_gt_en": 22,
+    "n_en_gt_is": 14,
+    "n_tie": 0,
+    "n_pairs_nonzero": 36
+  },
+  "sum_abs_ln_lift/vs_unmarked/no_en_weak": {
+    "statistic": 504.0,
+    "p_greater": 0.0031605358090018854,
+    "p_two_sided": 0.006321071618003771,
+    "median_diff_is_minus_en": 0.9302751100335698,
+    "n_is_gt_en": 23,
+    "n_en_gt_is": 13,
+    "n_tie": 0,
+    "n_pairs_nonzero": 36
+  },
+  "mean_jsd/vs_icelandic": {
+    "statistic": 394.0,
+    "p_greater": 0.17306111447396688,
+    "p_two_sided": 0.34612222894793376,
+    "median_diff_is_minus_en": 0.004949704380945712,
+    "n_is_gt_en": 21,
+    "n_en_gt_is": 15,
+    "n_tie": 0,
+    "n_pairs_nonzero": 36,
+    "median_is": 0.0625733391743002,
+    "median_en": 0.060237584970684196
+  },
+  "mean_jsd/vs_unmarked": {
+    "statistic": 117.0,
+    "p_greater": 0.9998070520668989,
+    "p_two_sided": 0.00041403656359761953,
+    "median_diff_is_minus_en": -0.04573635758497764,
+    "n_is_gt_en": 6,
+    "n_en_gt_is": 30,
+    "n_tie": 0,
+    "n_pairs_nonzero": 36,
+    "median_is": 0.05043384947160312,
+    "median_en": 0.10086378226508717
+  }
+}

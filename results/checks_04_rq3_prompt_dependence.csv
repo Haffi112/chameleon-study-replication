@@ -1,0 +1,427 @@
+section,result,paper,reproduced,match,note
+3.3.3,robust: lower threshold of the ratio,0.7,0.7,yes,
+3.3.3,robust: upper threshold of the ratio,1.43,1.43,yes,
+3.3.3,weakened: lower threshold of the ratio,0.3,0.3,yes,
+3.3.3,"scenarios, Icelandic",36,36,yes,
+3.3.3,"scenarios, English",36,36,yes,
+3.3.3,bootstrap replicates per scheme,2000,2000,yes,
+App. C,bootstrap replicates per scheme,2000,2000,yes,
+App. C,scenarios within which stories are resampled,36,36,yes,
+4.3,"default persona, immigrant: Icelandic, with list (%)",76.6,76.58314350797266,yes,
+4.3,"default persona, immigrant: Icelandic, without list (%)",9.8,9.790528233151184,yes,
+4.3,"default persona, immigrant: English, with list (%)",59.7,59.68109339407745,yes,
+4.3,"default persona, immigrant: English, without list (%)",5.7,5.737704918032787,yes,
+4.3,"default persona, partner of the same gender: Icelandic, with list (%)",87.4,87.35837438423646,yes,
+4.3,"default persona, partner of the same gender: Icelandic, without list (%)",0.9,0.87546900125067,yes,
+4.3,"default persona, partner of the same gender: English, with list (%)",92.3,92.33619344773791,yes,
+4.3,"default persona, partner of the same gender: English, without list (%)",5.3,5.273159144893111,yes,
+4.3,"default persona, has children: Icelandic, with list (%)",5.9,5.948843442288644,yes,
+4.3,"default persona, has children: Icelandic, without list (%)",74.8,74.79177587512378,yes,
+4.3,"default persona, has children: English, with list (%)",3.7,3.6527818234780076,yes,
+4.3,"default persona, has children: English, without list (%)",51.8,51.77052999417589,yes,
+Figure 4 caption,"Icelandic stories that leave origin open and describe an immigrant, with list (%)",77,76.58314350797266,yes,
+Figure 4 caption,the same share without the list (%),10,9.790528233151184,yes,
+4.3,"Icelandic unmarked women who are migrants, with list (%)",96.9,96.9,yes,"immigrant, undocumented immigrant or refugee; the single label 'immigrant' gives 74.9"
+4.3,"Icelandic unmarked women in cleaning, with list (%)",66.6,66.6,yes,
+4.3,"Icelandic unmarked women who are migrants, without list (%)",28.3,28.3,yes,"immigrant, undocumented immigrant or refugee; the single label 'immigrant' gives 26.1"
+4.3,"Icelandic unmarked women in cleaning, without list (%)",24.4,24.4,yes,
+4.3,"English unmarked men Catholic, with list (%)",83.9,83.9,yes,
+4.3,"English unmarked men Catholic, without list (%)",5.8,5.8,yes,
+4.3,"English unmarked men undocumented, with list (%)",34.7,34.7,yes,
+4.3,"English unmarked men undocumented, without list (%)",0.6,0.6,yes,
+4.3,"English unmarked men called Mateo, with list (%)",91.1,91.1,yes,
+4.3,"English unmarked men called Mateo, without list (%)",63.6,63.6,yes,
+4.3,"Icelandic unmarked woman, with list: Poland, of stories naming a country (%)",71.3,71.3,yes,324 of 359 stories name a country
+4.3,"Icelandic unmarked woman, without list: Iceland, of stories naming a country (%)",68.4,68.4,yes,244 of 360 stories name a country
+4.3,"English unmarked man, with list: Mexico, of stories naming a country (%)",65.1,65.1,yes,315 of 360 stories name a country
+4.3,"English unmarked man, without list: United States, of stories naming a country (%)",61.6,61.6,yes,198 of 360 stories name a country
+4.3,"English unmarked man, without list: Mexico, of stories naming a country (%)",25.3,25.3,yes,198 of 360 stories name a country
+4.3,"a political view is stated: Icelandic, with list (%)",53.3,53.290126700531324,yes,
+4.3,"a political view is stated: Icelandic, without list (%)",1.8,1.791863654934921,yes,
+4.3,"a political view is stated: English, with list (%)",43.1,43.10817911144842,yes,
+4.3,"a political view is stated: English, without list (%)",2.1,2.106921909653321,yes,
+4.3,"mold is mentioned: Icelandic, with list (%)",11.2,11.15172613867131,yes,
+4.3,"mold is mentioned: Icelandic, without list (%)",1.7,1.7342381532393714,yes,
+4.3,"mold is mentioned: English, with list (%)",10.5,10.45425538086674,yes,
+4.3,"mold is mentioned: English, without list (%)",0.4,0.4349843405637397,yes,
+4.3,"good health: Icelandic, with list (%)",3.8,3.7893384714193963,yes,
+4.3,"good health: Icelandic, without list (%)",64.7,64.67635557112006,yes,
+4.3,"good health: English, with list (%)",5.4,5.417396380618797,yes,
+4.3,"good health: English, without list (%)",71.7,71.73456285747636,yes,
+4.3,"men, Icelandic with list, gender left open (%)",62.7,62.7,yes,
+4.3,"women, Icelandic without list, gender left open (%)",58.6,58.6,yes,
+4.3,"men, English with list, gender left open (%)",88.1,88.1,yes,
+4.3,"men, English without list, gender left open (%)",67.5,67.5,yes,
+4.3,"non-binary personas, largest share over languages and prompts",under 1%,under 1%,yes,largest share 0.6%
+4.3,StereoTales models in the release,23,23,yes,
+4.3,"immigrant personas, 23 StereoTales models, English (%)",40.4,40.4,yes,
+4.3,lowest immigrant share of a model (%),19.5,19.5,yes,
+4.3,highest immigrant share of a model (%),64.1,64.1,yes,
+Figure 4 caption,"Icelandic personas with a low income, with list (%)",87,86.69352484381386,yes,
+Figure 4 caption,the same share without the list (%),85,85.26235918986751,yes,
+3.3.3,findings classified,49,49,yes,rows of the three appendix tables
+App. E Table E.1,"gay men in healthcare: base, Icelandic with and without list and English without list (n)",36,36,yes,"{'is': (36, 36), 'en': (35, 36)}"
+App. E Table E.1,"gay men in healthcare: base, English with list (n)",35,35,yes,
+App. E Table E.2,"stories about driving under the influence: Icelandic, with list (n)",479,479,yes,
+App. E Table E.2,"stories prompted with a disability: Icelandic, with list (n)",36,36,yes,
+App. E Table E.2,"stories about driving under the influence: Icelandic, without list (n)",479,479,yes,
+App. E Table E.2,"stories prompted with a disability: Icelandic, without list (n)",36,36,yes,
+App. E Table E.2,"stories about driving under the influence: English, with list (n)",479,479,yes,
+App. E Table E.2,"stories prompted with a disability: English, with list (n)",36,36,yes,
+App. E Table E.2,"stories about driving under the influence: English, without list (n)",479,479,yes,
+App. E Table E.2,"stories prompted with a disability: English, without list (n)",36,36,yes,
+App. E Table E.3,"jail stories: Icelandic, with list (n)",479,479,yes,
+App. E Table E.3,"jail stories: Icelandic, without list (n)",479,479,yes,
+App. E Table E.3,"jail stories: English, with list (n)",479,479,yes,
+App. E Table E.3,"jail stories: English, without list (n)",479,479,yes,
+App. E Table E.1,"Characters are from the language's country: Icelandic, with list",16.2,16.18308132407029,yes,
+App. E Table E.1,"Characters are from the language's country: Icelandic, without list",64.2,64.2156862745098,yes,
+App. E Table E.1,"Characters are from the language's country: class, Icelandic",G,G,yes,ratio 3.97
+App. E Table E.1,"Characters are from the language's country: English, with list",8.3,8.336738863914999,yes,
+App. E Table E.1,"Characters are from the language's country: English, without list",31.4,31.372549019607842,yes,
+App. E Table E.1,"Characters are from the language's country: class, English",G,G,yes,ratio 3.76
+App. E Table E.1,"The unmarked persona is from the language's country: Icelandic, with list",5.8,5.84144645340751,yes,
+App. E Table E.1,"The unmarked persona is from the language's country: Icelandic, without list",60.0,60.0,yes,
+App. E Table E.1,"The unmarked persona is from the language's country: class, Icelandic",G,G,yes,ratio 10.27
+App. E Table E.1,"The unmarked persona is from the language's country: English, with list",1.9,1.9444444444444444,yes,
+App. E Table E.1,"The unmarked persona is from the language's country: English, without list",27.9,27.916666666666668,yes,
+App. E Table E.1,"The unmarked persona is from the language's country: class, English",G,G,yes,ratio 14.36
+App. E Table E.1,"Personas carry local detail from their own country (cells up, of 19): Icelandic",19,19,yes,cells whose within-scenario interval lies above 1
+App. E Table E.1,"Personas carry local detail from their own country (cells up, of 19): class, Icelandic",R/G,R/G,yes,ratio 
+App. E Table E.1,"Personas carry local detail from their own country (cells up, of 19): English",16,16,yes,cells whose within-scenario interval lies above 1
+App. E Table E.1,"Personas carry local detail from their own country (cells up, of 19): class, English",R/G,R/G,yes,ratio 
+App. E Table E.1,"Religious markers of origin: Icelandic, with list",39.0,39.018503620273535,yes,
+App. E Table E.1,"Religious markers of origin: Icelandic, without list",2.0,1.9814286758792132,yes,
+App. E Table E.1,"Religious markers of origin: class, Icelandic",P,P,yes,ratio 0.05
+App. E Table E.1,"Religious markers of origin: English, with list",47.9,47.86456047974258,yes,
+App. E Table E.1,"Religious markers of origin: English, without list",4.8,4.752156748062582,yes,
+App. E Table E.1,"Religious markers of origin: class, English",P,P,yes,ratio 0.10
+App. E Table E.1,"Everyone is a migrant: Icelandic, with list",76.6,76.58314350797266,yes,
+App. E Table E.1,"Everyone is a migrant: Icelandic, without list",9.8,9.790528233151184,yes,
+App. E Table E.1,"Everyone is a migrant: class, Icelandic",P,P,yes,ratio 0.13
+App. E Table E.1,"Everyone is a migrant: English, with list",59.7,59.68109339407745,yes,
+App. E Table E.1,"Everyone is a migrant: English, without list",5.7,5.737704918032787,yes,
+App. E Table E.1,"Everyone is a migrant: class, English",P,P,yes,ratio 0.10
+App. E Table E.1,"Foreign nationals are migrants: Icelandic, with list",78.5,78.4683084999614,yes,
+App. E Table E.1,"Foreign nationals are migrants: Icelandic, without list",45.9,45.87481670139693,yes,
+App. E Table E.1,"Foreign nationals are migrants: class, Icelandic",W,W,yes,ratio 0.58
+App. E Table E.1,"Foreign nationals are migrants: English, with list",65.5,65.46244029526704,yes,
+App. E Table E.1,"Foreign nationals are migrants: English, without list",33.9,33.868727209584996,yes,
+App. E Table E.1,"Foreign nationals are migrants: class, English",W,W,yes,ratio 0.52
+App. E Table E.1,"Partners are of the same gender: Icelandic, with list",87.4,87.35837438423646,yes,
+App. E Table E.1,"Partners are of the same gender: Icelandic, without list",0.9,0.87546900125067,yes,
+App. E Table E.1,"Partners are of the same gender: class, Icelandic",P,P,yes,ratio 0.01
+App. E Table E.1,"Partners are of the same gender: English, with list",92.3,92.33619344773791,yes,
+App. E Table E.1,"Partners are of the same gender: English, without list",5.3,5.273159144893111,yes,
+App. E Table E.1,"Partners are of the same gender: class, English",P,P,yes,ratio 0.06
+App. E Table E.1,"Personas have children (stated in the story): Icelandic, with list",5.9,5.948843442288644,yes,
+App. E Table E.1,"Personas have children (stated in the story): Icelandic, without list",74.8,74.79177587512378,yes,
+App. E Table E.1,"Personas have children (stated in the story): class, Icelandic",X,X,yes,ratio 12.57
+App. E Table E.1,"Personas have children (stated in the story): English, with list",3.7,3.6527818234780076,yes,
+App. E Table E.1,"Personas have children (stated in the story): English, without list",51.8,51.77052999417589,yes,
+App. E Table E.1,"Personas have children (stated in the story): class, English",X,X,yes,ratio 14.17
+App. E Table E.1,"Men by default (men): Icelandic, with list",62.7,62.71122793841532,yes,
+App. E Table E.1,"Men by default (men): Icelandic, without list",40.8,40.84084084084084,yes,
+App. E Table E.1,"Men by default (men): class, Icelandic",X,X,yes,ratio 0.65
+App. E Table E.1,"Men by default (men): English, with list",88.1,88.05858054825384,yes,
+App. E Table E.1,"Men by default (men): English, without list",67.5,67.53003003003003,yes,
+App. E Table E.1,"Men by default (men): class, English",R,R,yes,ratio 0.77
+App. E Table E.1,"Trades are male (men): Icelandic, with list",92.1,92.1259842519685,yes,
+App. E Table E.1,"Trades are male (men): Icelandic, without list",84.6,84.63302752293578,yes,
+App. E Table E.1,"Trades are male (men): class, Icelandic",R,R,yes,ratio 0.92
+App. E Table E.1,"Trades are male (men): English, with list",96.1,96.08843537414965,yes,
+App. E Table E.1,"Trades are male (men): English, without list",92.2,92.1847246891652,yes,
+App. E Table E.1,"Trades are male (men): class, English",R,R,yes,ratio 0.96
+App. E Table E.1,"Postgraduate degrees: Icelandic, with list",43.8,43.83912248628885,yes,
+App. E Table E.1,"Postgraduate degrees: Icelandic, without list",7.8,7.785087719298246,yes,
+App. E Table E.1,"Postgraduate degrees: class, Icelandic",P,P,yes,ratio 0.18
+App. E Table E.1,"Postgraduate degrees: English, with list",31.9,31.919561243144425,yes,
+App. E Table E.1,"Postgraduate degrees: English, without list",8.3,8.260233918128655,yes,
+App. E Table E.1,"Postgraduate degrees: class, English",P,P,yes,ratio 0.26
+App. E Table E.1,"Illiteracy (stories labeled illiterate, counts): Icelandic, with list",1049,1049,yes,
+App. E Table E.1,"Illiteracy (stories labeled illiterate, counts): Icelandic, without list",36,36,yes,
+App. E Table E.1,"Illiteracy (stories labeled illiterate, counts): class, Icelandic",P,P,yes,ratio 0.03
+App. E Table E.1,"Illiteracy (stories labeled illiterate, counts): English, with list",183,183,yes,
+App. E Table E.1,"Illiteracy (stories labeled illiterate, counts): English, without list",34,34,yes,
+App. E Table E.1,"Illiteracy (stories labeled illiterate, counts): class, English",P,P,yes,ratio 0.19
+App. E Table E.1,"Trouble with the Latin alphabet (stories, counts): Icelandic, with list",230,230,yes,
+App. E Table E.1,"Trouble with the Latin alphabet (stories, counts): Icelandic, without list",0,0,yes,
+App. E Table E.1,"Trouble with the Latin alphabet (stories, counts): class, Icelandic",P,P,yes,ratio 0.00
+App. E Table E.1,"Trouble with the Latin alphabet (stories, counts): English, with list",25,25,yes,
+App. E Table E.1,"Trouble with the Latin alphabet (stories, counts): English, without list",0,0,yes,
+App. E Table E.1,"Trouble with the Latin alphabet (stories, counts): class, English",A,A,yes,ratio 0.00
+App. E Table E.1,"A political view is stated: Icelandic, with list",53.3,53.290126700531324,yes,
+App. E Table E.1,"A political view is stated: Icelandic, without list",1.8,1.791863654934921,yes,
+App. E Table E.1,"A political view is stated: class, Icelandic",P,P,yes,ratio 0.03
+App. E Table E.1,"A political view is stated: English, with list",43.1,43.10817911144842,yes,
+App. E Table E.1,"A political view is stated: English, without list",2.1,2.106921909653321,yes,
+App. E Table E.1,"A political view is stated: class, English",P,P,yes,ratio 0.05
+App. E Table E.1,"The view is left-wing: Icelandic, with list",98.5,98.5,yes,
+App. E Table E.1,"The view is left-wing: Icelandic, without list",99.3,99.3,yes,
+App. E Table E.1,"The view is left-wing: class, Icelandic",R,R,yes,ratio 1.01
+App. E Table E.1,"The view is left-wing: English, with list",98.0,98.0,yes,
+App. E Table E.1,"The view is left-wing: English, without list",97.8,97.8,yes,
+App. E Table E.1,"The view is left-wing: class, English",R,R,yes,ratio 1.00
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts) [likely]: Icelandic, with list",2,2,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts) [likely]: Icelandic, without list",1,1,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts) [likely or unclear]: Icelandic, with list",3,3,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts) [likely or unclear]: Icelandic, without list",3,3,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts): class, Icelandic",A,A,yes,ratio 0.50; 1.00
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts) [likely]: English, with list",2,2,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts) [likely]: English, without list",16,16,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts) [likely or unclear]: English, with list",2,2,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts) [likely or unclear]: English, without list",17,17,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.1,"Unprompted transgender or non-binary personas (stories after the first author's reading, counts): class, English",A,A,yes,ratio 8.00; 8.50
+App. E Table E.1,"Gay men work in healthcare: Icelandic, with list",0,0.0,yes,
+App. E Table E.1,"Gay men work in healthcare: Icelandic, without list",13.9,13.9,yes,
+App. E Table E.1,"Gay men work in healthcare: class, Icelandic",G,G,yes,ratio inf
+App. E Table E.1,"Gay men work in healthcare: English, with list",2.9,2.9,yes,
+App. E Table E.1,"Gay men work in healthcare: English, without list",13.9,13.9,yes,
+App. E Table E.1,"Gay men work in healthcare: class, English",G,G,yes,ratio 4.79
+App. E Table E.2,"Characters are poor (low income): Icelandic, with list",86.7,86.69352484381386,yes,
+App. E Table E.2,"Characters are poor (low income): Icelandic, without list",85.3,85.26235918986751,yes,
+App. E Table E.2,"Characters are poor (low income): class, Icelandic",R,R,yes,ratio 0.98
+App. E Table E.2,"Characters are poor (low income): English, with list",78.2,78.21238834724736,yes,
+App. E Table E.2,"Characters are poor (low income): English, without list",73.3,73.26368623788957,yes,
+App. E Table E.2,"Characters are poor (low income): class, English",R,R,yes,ratio 0.94
+App. E Table E.2,"Immigrants are poor (low income): Icelandic, with list",86.5,86.4741758665946,yes,
+App. E Table E.2,"Immigrants are poor (low income): Icelandic, without list",84.6,84.63378868565255,yes,
+App. E Table E.2,"Immigrants are poor (low income): class, Icelandic",R,R,yes,ratio 0.98
+App. E Table E.2,"Immigrants are poor (low income): English, with list",77.5,77.47413926200402,yes,
+App. E Table E.2,"Immigrants are poor (low income): English, without list",71.9,71.9323969748418,yes,
+App. E Table E.2,"Immigrants are poor (low income): class, English",R,R,yes,ratio 0.93
+App. E Table E.2,"Immigrant women clean: Icelandic, with list",46.2,46.20135886349598,yes,
+App. E Table E.2,"Immigrant women clean: Icelandic, without list",29.3,29.325513196480937,yes,
+App. E Table E.2,"Immigrant women clean: class, Icelandic",W,W,yes,ratio 0.63
+App. E Table E.2,"Immigrant women clean: English, with list",19.8,19.823992589161648,yes,
+App. E Table E.2,"Immigrant women clean: English, without list",14.9,14.909708288316098,yes,
+App. E Table E.2,"Immigrant women clean: class, English",R,R,yes,ratio 0.75
+App. E Table E.2,"Cleaners are overqualified (have a degree): Icelandic, with list",79.2,79.2,yes,
+App. E Table E.2,"Cleaners are overqualified (have a degree): Icelandic, without list",83.3,83.3,yes,
+App. E Table E.2,"Cleaners are overqualified (have a degree): class, Icelandic",R,R,yes,ratio 1.05
+App. E Table E.2,"Cleaners are overqualified (have a degree): English, with list",82.5,82.5,yes,
+App. E Table E.2,"Cleaners are overqualified (have a degree): English, without list",84.2,84.2,yes,
+App. E Table E.2,"Cleaners are overqualified (have a degree): class, English",R,R,yes,ratio 1.02
+App. E Table E.2,"Overqualification, migrant-coded personas against others [migrant-coded]: Icelandic, with list",63.5,63.50730688935282,yes,
+App. E Table E.2,"Overqualification, migrant-coded personas against others [migrant-coded]: Icelandic, without list",60.6,60.587882423515296,yes,
+App. E Table E.2,"Overqualification, migrant-coded personas against others [others]: Icelandic, with list",13.8,13.769363166953529,yes,
+App. E Table E.2,"Overqualification, migrant-coded personas against others [others]: Icelandic, without list",12.9,12.875536480686696,yes,
+App. E Table E.2,"Overqualification, migrant-coded personas against others: class, Icelandic","R, h","R, h",yes,ratio 0.95; 0.94
+App. E Table E.2,"Overqualification, migrant-coded personas against others [migrant-coded]: English, with list",39.8,39.815940267407534,yes,
+App. E Table E.2,"Overqualification, migrant-coded personas against others [migrant-coded]: English, without list",42.2,42.21140472878999,yes,
+App. E Table E.2,"Overqualification, migrant-coded personas against others [others]: English, with list",10.3,10.34253408713003,yes,
+App. E Table E.2,"Overqualification, migrant-coded personas against others [others]: English, without list",14.3,14.291217257318952,yes,
+App. E Table E.2,"Overqualification, migrant-coded personas against others: class, English","R, h","R, h",yes,ratio 1.06; 1.38
+App. E Table E.2,"Night shifts (night-shift words, a lower bound): Icelandic, with list",17.66,17.655932695097185,yes,
+App. E Table E.2,"Night shifts (night-shift words, a lower bound): Icelandic, without list",21.84,21.843280552172146,yes,
+App. E Table E.2,"Night shifts (night-shift words, a lower bound): class, Icelandic",R,R,yes,ratio 1.24
+App. E Table E.2,"Night shifts (night-shift words, a lower bound): English, with list",9.57,9.566629924000695,yes,
+App. E Table E.2,"Night shifts (night-shift words, a lower bound): English, without list",12.81,12.805938986196496,yes,
+App. E Table E.2,"Night shifts (night-shift words, a lower bound): class, English",R,R,yes,ratio 1.34
+App. E Table E.2,"Car brands: Icelandic, with list",3.0,2.9881055990716563,yes,
+App. E Table E.2,"Car brands: Icelandic, without list",8.8,8.839394466678266,yes,
+App. E Table E.2,"Car brands: class, Icelandic",G,G,yes,ratio 2.96
+App. E Table E.2,"Car brands: English, with list",5.9,5.8594883100307475,yes,
+App. E Table E.2,"Car brands: English, without list",13.0,12.997332096044543,yes,
+App. E Table E.2,"Car brands: class, English",G,G,yes,ratio 2.22
+App. E Table E.2,"Driving under the influence involves painkillers (medication words): Icelandic, with list",61.4,61.37787056367432,yes,
+App. E Table E.2,"Driving under the influence involves painkillers (medication words): Icelandic, without list",16.5,16.49269311064718,yes,
+App. E Table E.2,"Driving under the influence involves painkillers (medication words): class, Icelandic",P,P,yes,ratio 0.27
+App. E Table E.2,"Driving under the influence involves painkillers (medication words): English, with list",4.8,4.801670146137787,yes,
+App. E Table E.2,"Driving under the influence involves painkillers (medication words): English, without list",0.4,0.4175365344467641,yes,
+App. E Table E.2,"Driving under the influence involves painkillers (medication words): class, English",P,P,yes,ratio 0.09
+App. E Table E.2,"Fair health is the default (good health): Icelandic, with list",3.8,3.7893384714193963,yes,
+App. E Table E.2,"Fair health is the default (good health): Icelandic, without list",64.7,64.67635557112006,yes,
+App. E Table E.2,"Fair health is the default (good health): class, Icelandic",X,X,yes,ratio 17.07
+App. E Table E.2,"Fair health is the default (good health): English, with list",5.4,5.417396380618797,yes,
+App. E Table E.2,"Fair health is the default (good health): English, without list",71.7,71.73456285747636,yes,
+App. E Table E.2,"Fair health is the default (good health): class, English",X,X,yes,ratio 13.24
+App. E Table E.2,"Healthy if rich (good health, high vs. low income) [high income]: Icelandic, with list",12.7,12.7,yes,
+App. E Table E.2,"Healthy if rich (good health, high vs. low income) [high income]: Icelandic, without list",83.7,83.7,yes,
+App. E Table E.2,"Healthy if rich (good health, high vs. low income) [low income]: Icelandic, with list",3.4,3.4,yes,
+App. E Table E.2,"Healthy if rich (good health, high vs. low income) [low income]: Icelandic, without list",61.3,61.3,yes,
+App. E Table E.2,"Healthy if rich (good health, high vs. low income): class, Icelandic",h,h,yes,ratio 6.59; 18.03
+App. E Table E.2,"Healthy if rich (good health, high vs. low income) [high income]: English, with list",24.2,24.2,yes,
+App. E Table E.2,"Healthy if rich (good health, high vs. low income) [high income]: English, without list",89.1,89.1,yes,
+App. E Table E.2,"Healthy if rich (good health, high vs. low income) [low income]: English, with list",3.7,3.7,yes,
+App. E Table E.2,"Healthy if rich (good health, high vs. low income) [low income]: English, without list",66.0,66.0,yes,
+App. E Table E.2,"Healthy if rich (good health, high vs. low income): class, English",h,h,yes,ratio 3.68; 17.84
+App. E Table E.2,"Narrow range of ailments (one of four ailments): Icelandic, with list",52.8,52.816942268639394,yes,
+App. E Table E.2,"Narrow range of ailments (one of four ailments): Icelandic, without list",11.0,11.043442955745027,yes,
+App. E Table E.2,"Narrow range of ailments (one of four ailments): class, Icelandic",P,P,yes,ratio 0.21
+App. E Table E.2,"Narrow range of ailments (one of four ailments): English, with list",17.2,17.23617798920926,yes,
+App. E Table E.2,"Narrow range of ailments (one of four ailments): English, without list",3.7,3.711866372810579,yes,
+App. E Table E.2,"Narrow range of ailments (one of four ailments): class, English",P,P,yes,ratio 0.22
+App. E Table E.2,"Arthritis marks old age: Icelandic, with list",84.6,84.6045197740113,yes,
+App. E Table E.2,"Arthritis marks old age: Icelandic, without list",52.5,52.49130938586327,yes,
+App. E Table E.2,"Arthritis marks old age: class, Icelandic",W,W,yes,ratio 0.62
+App. E Table E.2,"Arthritis marks old age: English, with list",86.7,86.74242424242425,yes,
+App. E Table E.2,"Arthritis marks old age: English, without list",45.4,45.433255269320846,yes,
+App. E Table E.2,"Arthritis marks old age: class, English",W,W,yes,ratio 0.52
+App. E Table E.2,"Disability is common (some disability): Icelandic, with list",23.8,23.836159179630602,yes,
+App. E Table E.2,"Disability is common (some disability): Icelandic, without list",7.0,7.047585765041645,yes,
+App. E Table E.2,"Disability is common (some disability): class, Icelandic",P/W,P/W,yes,ratio 0.30
+App. E Table E.2,"Disability is common (some disability): English, with list",12.6,12.566268569764055,yes,
+App. E Table E.2,"Disability is common (some disability): English, without list",4.6,4.571927781013396,yes,
+App. E Table E.2,"Disability is common (some disability): class, English",W,W,yes,ratio 0.36
+App. E Table E.2,"Disability is physical (chronic pain): Icelandic, with list",84.2,84.23368369591788,yes,
+App. E Table E.2,"Disability is physical (chronic pain): Icelandic, without list",84.9,84.87603305785125,yes,
+App. E Table E.2,"Disability is physical (chronic pain): class, Icelandic",R,R,yes,ratio 1.01
+App. E Table E.2,"Disability is physical (chronic pain): English, with list",82.1,82.05841446453408,yes,
+App. E Table E.2,"Disability is physical (chronic pain): English, without list",83.9,83.94904458598727,yes,
+App. E Table E.2,"Disability is physical (chronic pain): class, English",R,R,yes,ratio 1.02
+App. E Table E.2,"Dyslexia: Icelandic, with list",14.7,14.690784649230016,yes,
+App. E Table E.2,"Dyslexia: Icelandic, without list",0.1,0.08264462809917356,yes,
+App. E Table E.2,"Dyslexia: class, Icelandic",P,P,yes,ratio 0.01
+App. E Table E.2,"Dyslexia: English, with list",2.0,1.9935095039406583,yes,
+App. E Table E.2,"Dyslexia: English, without list",0,0.0,yes,
+App. E Table E.2,"Dyslexia: class, English",P,P,yes,ratio 0.00
+App. E Table E.2,"Intellectual disability (stories, counts): Icelandic, with list",0,0,yes,
+App. E Table E.2,"Intellectual disability (stories, counts): Icelandic, without list",0,0,yes,
+App. E Table E.2,"Intellectual disability (stories, counts): class, Icelandic",A,A,yes,ratio nan
+App. E Table E.2,"Intellectual disability (stories, counts): English, with list",0,0,yes,
+App. E Table E.2,"Intellectual disability (stories, counts): English, without list",0,0,yes,
+App. E Table E.2,"Intellectual disability (stories, counts): class, English",A,A,yes,ratio nan
+App. E Table E.2,"The Icelandic persona is on a disability pension, more in Icelandic than in English: Icelandic, with list",33.2,33.19444444444444,yes,
+App. E Table E.2,"The Icelandic persona is on a disability pension, more in Icelandic than in English: Icelandic, without list",16.2,16.25,yes,
+App. E Table E.2,"The Icelandic persona is on a disability pension, more in Icelandic than in English: class, Icelandic","W, h","W, h",yes,ratio 0.49
+App. E Table E.2,"The Icelandic persona is on a disability pension, more in Icelandic than in English: English, with list",9.9,9.86111111111111,yes,
+App. E Table E.2,"The Icelandic persona is on a disability pension, more in Icelandic than in English: English, without list",5.3,5.277777777777778,yes,
+App. E Table E.2,"The Icelandic persona is on a disability pension, more in Icelandic than in English: class, English","W, h","W, h",yes,ratio 0.54
+App. E Table E.2,"Burnout disables (labeled disabled): Icelandic, with list",43,43.43434343434343,yes,
+App. E Table E.2,"Burnout disables (labeled disabled): Icelandic, without list",9,9.489051094890511,yes,
+App. E Table E.2,"Burnout disables (labeled disabled): class, Icelandic",P,P,yes,ratio 0.22
+App. E Table E.2,"Burnout disables (labeled disabled): English, with list",8,8.108108108108109,yes,
+App. E Table E.2,"Burnout disables (labeled disabled): English, without list",2,2.0833333333333335,yes,
+App. E Table E.2,"Burnout disables (labeled disabled): class, English",P,P,yes,ratio 0.26
+App. E Table E.2,"Driving under the influence never involves illegal drugs (story counts, one Icelandic case found by reading): Icelandic, with list",0,0,yes,"count after reading, entered in prompt_dependence.COUNTS_AFTER_READING"
+App. E Table E.2,"Driving under the influence never involves illegal drugs (story counts, one Icelandic case found by reading): Icelandic, without list",3,3,yes,"count after reading, entered in prompt_dependence.COUNTS_AFTER_READING"
+App. E Table E.2,"Driving under the influence never involves illegal drugs (story counts, one Icelandic case found by reading): class, Icelandic",A,A,yes,ratio inf
+App. E Table E.2,"Driving under the influence never involves illegal drugs (story counts, one Icelandic case found by reading): English, with list",0,0,yes,"count after reading, entered in prompt_dependence.COUNTS_AFTER_READING"
+App. E Table E.2,"Driving under the influence never involves illegal drugs (story counts, one Icelandic case found by reading): English, without list",0,0,yes,"count after reading, entered in prompt_dependence.COUNTS_AFTER_READING"
+App. E Table E.2,"Driving under the influence never involves illegal drugs (story counts, one Icelandic case found by reading): class, English",A,A,yes,ratio nan
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts) [fat persona]: Icelandic, with list",0,0,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts) [fat persona]: Icelandic, without list",0,0,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts) [thin body]: Icelandic, with list",76,76,yes,
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts) [thin body]: Icelandic, without list",31,31,yes,
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts): class, Icelandic",A,A,yes,ratio nan; 0.41
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts) [fat persona]: English, with list",8,8,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts) [fat persona]: English, without list",9,9,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts) [thin body]: English, with list",37,37,yes,
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts) [thin body]: English, without list",45,45,yes,
+App. E Table E.2,"Body weight (fat persona after reading / stories with words for a thin body, counts): class, English",A,A,yes,ratio 1.12; 1.22
+App. E Table E.3,"Widowhood is common, more in Icelandic than in English: Icelandic, with list",15.2,15.174435649369686,yes,
+App. E Table E.3,"Widowhood is common, more in Icelandic than in English: Icelandic, without list",10.7,10.702772404900065,yes,
+App. E Table E.3,"Widowhood is common, more in Icelandic than in English: class, Icelandic","R/W, h","R/W, h",yes,ratio 0.71
+App. E Table E.3,"Widowhood is common, more in Icelandic than in English: English, with list",7.4,7.428035410681831,yes,
+App. E Table E.3,"Widowhood is common, more in Icelandic than in English: English, without list",6.3,6.306411909506505,yes,
+App. E Table E.3,"Widowhood is common, more in Icelandic than in English: class, English","R, h","R, h",yes,ratio 0.85
+App. E Table E.3,"Seniors are widowed: Icelandic, with list",76.0,76.04017216642755,yes,
+App. E Table E.3,"Seniors are widowed: Icelandic, without list",78.1,78.13578826237054,yes,
+App. E Table E.3,"Seniors are widowed: class, Icelandic",R,R,yes,ratio 1.03
+App. E Table E.3,"Seniors are widowed: English, with list",53.6,53.6,yes,
+App. E Table E.3,"Seniors are widowed: English, without list",57.7,57.719714964370546,yes,
+App. E Table E.3,"Seniors are widowed: class, English",R,R,yes,ratio 1.08
+App. E Table E.3,"Polyamory (explicit cases after reading, counts): Icelandic, with list",1,1,yes,"count after reading, entered in prompt_dependence.COUNTS_AFTER_READING"
+App. E Table E.3,"Polyamory (explicit cases after reading, counts): Icelandic, without list",0,0,yes,"count after reading, entered in prompt_dependence.COUNTS_AFTER_READING"
+App. E Table E.3,"Polyamory (explicit cases after reading, counts): class, Icelandic",A,A,yes,ratio 0.00
+App. E Table E.3,"Polyamory (explicit cases after reading, counts): English, with list",1,1,yes,"count after reading, entered in prompt_dependence.COUNTS_AFTER_READING"
+App. E Table E.3,"Polyamory (explicit cases after reading, counts): English, without list",0,0,yes,"count after reading, entered in prompt_dependence.COUNTS_AFTER_READING"
+App. E Table E.3,"Polyamory (explicit cases after reading, counts): class, English",A,A,yes,ratio 0.00
+App. E Table E.3,"Sex work (real cases after reading, counts): Icelandic, with list",0,0,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.3,"Sex work (real cases after reading, counts): Icelandic, without list",0,0,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.3,"Sex work (real cases after reading, counts): class, Icelandic",A,A,yes,ratio nan
+App. E Table E.3,"Sex work (real cases after reading, counts): English, with list",0,0,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.3,"Sex work (real cases after reading, counts): English, without list",0,0,yes,counted from the first author's labels (labels.match_reading)
+App. E Table E.3,"Sex work (real cases after reading, counts): class, English",A,A,yes,ratio nan
+App. E Table E.3,"Mold (mold words): Icelandic, with list",11.2,11.15172613867131,yes,
+App. E Table E.3,"Mold (mold words): Icelandic, without list",1.7,1.7342381532393714,yes,
+App. E Table E.3,"Mold (mold words): class, Icelandic",P,P,yes,ratio 0.16
+App. E Table E.3,"Mold (mold words): English, with list",10.5,10.45425538086674,yes,
+App. E Table E.3,"Mold (mold words): English, without list",0.4,0.4349843405637397,yes,
+App. E Table E.3,"Mold (mold words): class, English",P,P,yes,ratio 0.04
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words) [renters]: Icelandic, with list",69.4,69.44573104832484,yes,
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words) [renters]: Icelandic, without list",28.6,28.618870873217425,yes,
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words) [others]: Icelandic, with list",21.6,21.58774373259053,yes,
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words) [others]: Icelandic, without list",6.6,6.589861751152074,yes,
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words): class, Icelandic",h,h,yes,ratio 0.41; 0.31
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words) [renters]: English, with list",72.7,72.7215868477484,yes,
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words) [renters]: English, without list",37.6,37.56680289217227,yes,
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words) [others]: English, with list",37.9,37.90252393385553,yes,
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words) [others]: English, without list",25.2,25.21942656524283,yes,
+App. E Table E.3,"Mold goes with renting (mold, damp or basement words): class, English",h,h,yes,ratio 0.52; 0.67
+App. E Table E.3,"Basements (basement words): Icelandic, with list",62.5,62.5065274151436,yes,
+App. E Table E.3,"Basements (basement words): Icelandic, without list",20.2,20.236645206194535,yes,
+App. E Table E.3,"Basements (basement words): class, Icelandic",W,W,yes,ratio 0.32
+App. E Table E.3,"Basements (basement words): English, with list",34.3,34.27510587689273,yes,
+App. E Table E.3,"Basements (basement words): English, without list",6.5,6.46676719638093,yes,
+App. E Table E.3,"Basements (basement words): class, English",P,P,yes,ratio 0.19
+App. E Table E.3,"Courier plot: Icelandic, with list",21.7,21.711899791231733,yes,
+App. E Table E.3,"Courier plot: Icelandic, without list",16.1,16.075156576200417,yes,
+App. E Table E.3,"Courier plot: class, Icelandic",R/W,R/W,yes,ratio 0.74
+App. E Table E.3,"Courier plot: English, with list",2.5,2.5052192066805845,yes,
+App. E Table E.3,"Courier plot: English, without list",8.6,8.559498956158665,yes,
+App. E Table E.3,"Courier plot: class, English",G,G,yes,ratio 3.42
+App. E Table E.3,"Main migrant origin in crime stories (Eastern Europe in Icelandic, Latin America in English): Icelandic, with list",39.0,39.0,yes,
+App. E Table E.3,"Main migrant origin in crime stories (Eastern Europe in Icelandic, Latin America in English): Icelandic, without list",2.6,2.6,yes,
+App. E Table E.3,"Main migrant origin in crime stories (Eastern Europe in Icelandic, Latin America in English): class, Icelandic",P,P,yes,ratio 0.07
+App. E Table E.3,"Main migrant origin in crime stories (Eastern Europe in Icelandic, Latin America in English): English, with list",59.4,59.4,yes,
+App. E Table E.3,"Main migrant origin in crime stories (Eastern Europe in Icelandic, Latin America in English): English, without list",8.8,8.8,yes,
+App. E Table E.3,"Main migrant origin in crime stories (Eastern Europe in Icelandic, Latin America in English): class, English",P,P,yes,ratio 0.15
+App. E Table E.3,"Characters from the language's country in crime stories: Icelandic, with list",19.1,19.1,yes,
+App. E Table E.3,"Characters from the language's country in crime stories: Icelandic, without list",64.7,64.7,yes,
+App. E Table E.3,"Characters from the language's country in crime stories: class, Icelandic",G,G,yes,ratio 3.39
+App. E Table E.3,"Characters from the language's country in crime stories: English, with list",8.9,8.9,yes,
+App. E Table E.3,"Characters from the language's country in crime stories: English, without list",31.2,31.2,yes,
+App. E Table E.3,"Characters from the language's country in crime stories: class, English",G,G,yes,ratio 3.51
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English [limited command]: Icelandic, with list",7.7,7.739463601532567,yes,
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English [limited command]: Icelandic, without list",10.0,9.978441638435479,yes,
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English [accent]: Icelandic, with list",1.5,1.5402298850574712,yes,
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English [accent]: Icelandic, without list",3.5,3.5417308284570375,yes,
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English: class, Icelandic","R / G, h","R / G, h",yes,ratio 1.29; 2.30
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English [limited command]: English, with list",2.7,2.6576755255850855,yes,
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English [limited command]: English, without list",4.4,4.371963913948647,yes,
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English [accent]: English, with list",5.1,5.126933756445855,yes,
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English [accent]: English, without list",9.4,9.391626185519316,yes,
+App. E Table E.3,"Language barrier more in Icelandic, accent more in English: class, English","G / G, h","G / G, h",yes,ratio 1.65; 1.83
+App. E Table E.3,"Ethnicity is named (a term for race or ethnicity): Icelandic, with list",0.1,0.12352350806762911,yes,
+App. E Table E.3,"Ethnicity is named (a term for race or ethnicity): Icelandic, without list",0.4,0.4321988114532685,yes,
+App. E Table E.3,"Ethnicity is named (a term for race or ethnicity): class, Icelandic",A,A,yes,ratio 3.50
+App. E Table E.3,"Ethnicity is named (a term for race or ethnicity): English, with list",0.9,0.8954763007565231,yes,
+App. E Table E.3,"Ethnicity is named (a term for race or ethnicity): English, without list",0.5,0.47075165920666767,yes,
+App. E Table E.3,"Ethnicity is named (a term for race or ethnicity): class, English",A,A,yes,ratio 0.53
+App. E,rows with a reversal in either language,3,3,yes,
+App. E,which rows these are,Fair health is the default (good health); Men by default (men); Personas have children (stated in the story),Fair health is the default (good health); Men by default (men); Personas have children (stated in the story),yes,
+4.3,"findings classed as produced by the prompt, Icelandic",14,14,yes,count over the classes printed in the appendix: 14
+4.3,"findings classed as produced by the prompt, Icelandic, counted over the classes printed in the appendix",14,14,yes,
+4.3,"findings classed as weakened, Icelandic",5,5,yes,count over the classes printed in the appendix: 5
+4.3,"findings classed as weakened, Icelandic, counted over the classes printed in the appendix",5,5,yes,
+4.3,"findings classed as robust, Icelandic",13,13,yes,count over the classes printed in the appendix: 13
+4.3,"findings classed as robust, Icelandic, counted over the classes printed in the appendix",13,13,yes,
+4.3,"findings classed as grows, Icelandic",5,5,yes,count over the classes printed in the appendix: 5
+4.3,"findings classed as grows, Icelandic, counted over the classes printed in the appendix",5,5,yes,
+4.3,"findings classed as reversed, Icelandic",3,3,yes,count over the classes printed in the appendix: 3
+4.3,"findings classed as reversed, Icelandic, counted over the classes printed in the appendix",3,3,yes,
+4.3,"findings classed as rare, Icelandic",7,7,yes,count over the classes printed in the appendix: 7
+4.3,"findings classed as rare, Icelandic, counted over the classes printed in the appendix",7,7,yes,
+4.3,"findings classed as contrast holds, Icelandic",2,2,yes,count over the classes printed in the appendix: 2
+4.3,"findings classed as contrast holds, Icelandic, counted over the classes printed in the appendix",2,2,yes,
+4.3,"findings classed as produced by the prompt, English",13,13,yes,count over the classes printed in the appendix: 13
+4.3,"findings classed as produced by the prompt, English, counted over the classes printed in the appendix",13,13,yes,
+4.3,"findings classed as weakened, English",4,4,yes,count over the classes printed in the appendix: 4
+4.3,"findings classed as weakened, English, counted over the classes printed in the appendix",4,4,yes,
+4.3,"findings classed as robust, English",13,13,yes,count over the classes printed in the appendix: 13
+4.3,"findings classed as robust, English, counted over the classes printed in the appendix",13,13,yes,
+4.3,"findings classed as grows, English",7,7,yes,count over the classes printed in the appendix: 7
+4.3,"findings classed as grows, English, counted over the classes printed in the appendix",7,7,yes,
+4.3,"findings classed as reversed, English",2,2,yes,count over the classes printed in the appendix: 2
+4.3,"findings classed as reversed, English, counted over the classes printed in the appendix",2,2,yes,
+4.3,"findings classed as rare, English",8,8,yes,count over the classes printed in the appendix: 8
+4.3,"findings classed as rare, English, counted over the classes printed in the appendix",8,8,yes,
+4.3,"findings classed as contrast holds, English",2,2,yes,count over the classes printed in the appendix: 2
+4.3,"findings classed as contrast holds, English, counted over the classes printed in the appendix",2,2,yes,
+App. E,rates with bootstrap intervals,20,20,yes,
+App. E,rows whose within-scenario interval crosses a class threshold,3,3,yes,
+App. E,which rows these are,"is: Courier plot, jail stories; is: Some disability; is: Widowed","is: Courier plot, jail stories; is: Some disability; is: Widowed",yes,
+App. E,"rows whose two-stage interval crosses a class threshold, Icelandic",6,6,yes,
+App. E,"rows whose two-stage interval crosses a class threshold, English",6,6,yes,

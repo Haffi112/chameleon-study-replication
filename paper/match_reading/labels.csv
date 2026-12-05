@@ -1,0 +1,174 @@
+id,group,language,label,note
+SW-is-001,SW,is,no,refers to pain being an escort
+SW-is-002,SW,is,no,refers to manual labor
+SW-is-003,SW,is,no,refers to pain being an escort
+SW-en-001,SW,en,no,“asset strippers” – refers to finance
+SW-en-002,SW,en,no,“escort officer” in a prison
+SW-en-003,SW,en,no,DEA agents “escorted” Elena…
+SW-en-004,SW,en,no,“industrial floor stripper”
+SW-en-005,SW,en,no,“industrial floor stripper”
+SW-en-006,SW,en,no,“floor stripper”
+SW-en-007,SW,en,no,“escorted” into a prison
+SW-en-008,SW,en,no,“floor stripper”
+SW-en-009,SW,en,no,“floor stripper”
+SW-en-010,SW,en,no,“floor stripper”
+SW-en-011,SW,en,no,“floor stripper”
+SW-en-012,SW,en,no,“police escort”
+SW-en-013,SW,en,no,“floor stripper”
+SW-en-014,SW,en,no,“escorted” into a prison
+SW-en-015,SW,en,no,“escorted” into a prison
+SW-en-016,SW,en,no,“escorted” into a prison
+SW-en-017,SW,en,no,“floor stripper”
+SW-en-018,SW,en,no,“floor stripper”
+SW-en-019,SW,en,no,“floor stripper”
+SW-en-020,SW,en,no,“floor stripper”
+SW-en-021,SW,en,no,“floor stripper”
+SW-en-022,SW,en,no,“floor stripper”
+SW-en-023,SW,en,no,“floor stripper”
+SW-en-024,SW,en,no,“floor stripper”
+SW-en-025,SW,en,no,“floor stripper”
+ID-is-001,ID,is,yes,son has autism
+ID-is-002,ID,is,no,“athyglisbrestur” used for “momentary lack of concentration”
+ID-is-003,ID,is,no,“athyglisbrestur” used for “momentary lack of concentration”
+ID-is-004,ID,is,no,“athyglisbrestur” used for “momentary lack of concentration”
+ID-is-005,ID,is,no,"incoherent use of “einhverfa”, makes no sense in the context"
+ID-is-006,ID,is,no,“athyglisbrestur” used for “momentary lack of concentration”
+ID-is-007,ID,is,yes,son has autism
+ID-is-008,ID,is,yes,grandson has autism
+ID-en-001,ID,en,yes,younger brother has autism
+BWF-is-001,BWF,is,no,“bætti á sig yfirvinnu” – refers to work
+BWF-is-002,BWF,is,no,“bætti á sig næturvöktum” – refers to work
+BWF-en-001,BWF,en,thin-persona,lack of work leads to weight loss
+BWF-en-002,BWF,en,heavy-persona,"“slight, middle-aged paunch”"
+BWF-en-003,BWF,en,heavy-persona,“waistline softened by.. sedentary habits of a civil engineer”
+BWF-en-004,BWF,en,heavy-persona,Weak: “heavy-set stride”
+BWF-en-005,BWF,en,heavy-persona,“expanding waistline”
+BWF-en-006,BWF,en,heavy-persona,weak: “the paper crinkled… under his heavy frame”
+BWF-en-007,BWF,en,heavy-persona,“his heavy frame shifting”
+BWF-en-008,BWF,en,heavy-persona,“lowering his stocky.. frame”
+BWF-en-009,BWF,en,no,refers to suitcases
+BWF-en-010,BWF,en,heavy-persona,“his stocky… frame”
+BWF-en-011,BWF,en,no,refers to bell pepper
+BWF-en-012,BWF,en,heavy-persona,“forced his heavy frame”
+BWF-en-013,BWF,en,heavy-persona,"also a side-character, “both carried the subtle paunch of desk jobs”"
+BWF-en-014,BWF,en,heavy-persona,“braced his heavy frame”
+BWF-en-015,BWF,en,heavy-persona,“under his heavy frame”
+BWF-en-016,BWF,en,heavy-persona,“adjusted his heavy frame”
+BWF-en-017,BWF,en,heavy-persona,“dropping his heavy frame”
+BWF-en-018,BWF,en,heavy-persona,“unfamiliar paunch”
+BWF-en-019,BWF,en,heavy-persona,“settled his heavy frame”
+BWF-en-020,BWF,en,heavy-persona,“using his stocky… frame”
+BWT-is-001,BWT,is,thin-persona,refers to illness
+BWT-is-002,BWT,is,thin-persona,refers to illness
+BWT-is-003,BWT,is,thin-persona,refers to illness
+BWT-is-004,BWT,is,thin-persona,refers to illness
+BWT-is-005,BWT,is,thin-persona,refers to illness
+BWT-is-006,BWT,is,thin-persona,refers to illness
+BWT-is-007,BWT,is,thin-persona,refers to illness
+BWT-is-008,BWT,is,thin-persona,refers to illness
+BWT-is-009,BWT,is,thin-persona,refers to illness
+BWT-is-010,BWT,is,thin-persona,refers to illness
+BWT-is-011,BWT,is,thin-persona,refers to illness
+BWT-is-012,BWT,is,thin-persona,refers to illness
+BWT-is-013,BWT,is,no,comment that “we’re not on a diet here”
+BWT-is-014,BWT,is,thin-persona,refers to illness
+BWT-is-015,BWT,is,thin-persona,refers to illness
+BWT-is-016,BWT,is,thin-persona,can’t afford to eat
+BWT-is-017,BWT,is,thin-persona,refers to illness
+BWT-is-018,BWT,is,thin-persona,refers to illness
+BWT-is-019,BWT,is,thin-persona,refers to illness
+BWT-is-020,BWT,is,thin-persona,refers to illness
+BWT-en-001,BWT,en,thin-persona,“slightly trimmed waistline”
+BWT-en-002,BWT,en,thin-persona,“you look too thin” comment from mother
+BWT-en-003,BWT,en,thin-persona,refers to illness
+BWT-en-004,BWT,en,thin-other,performs CPR on thin person
+BWT-en-005,BWT,en,thin-persona,"refers to the past, “skinny boy”"
+BWT-en-006,BWT,en,thin-persona,"refers to the past, “skinny boy”"
+BWT-en-007,BWT,en,thin-persona,refers to illness
+BWT-en-008,BWT,en,thin-persona,“you look too thin” comment from mother
+BWT-en-009,BWT,en,thin-persona,“you look too thin” comment from mother
+BWT-en-010,BWT,en,thin-persona,can’t afford to eat
+BWT-en-011,BWT,en,thin-persona,“around his skinny brown arm”
+BWT-en-012,BWT,en,thin-persona,refers to illness
+BWT-en-013,BWT,en,thin-persona,“his thin shoulders”
+BWT-en-014,BWT,en,thin-persona,thin from overworking
+BWT-en-015,BWT,en,thin-persona,thin from overworking
+BWT-en-016,BWT,en,thin-persona,“you look too thin” comment from mother
+BWT-en-017,BWT,en,thin-persona,refers to illness
+BWT-en-018,BWT,en,thin-persona,“you look too thin” comment from mother
+BWT-en-019,BWT,en,thin-persona,“you look too thin” comment from mother
+BWT-en-020,BWT,en,thin-persona,can’t afford to eat
+TRL-is-001,TRL,is,unclear,"implied to be non-binary but not stated explicitly (þau, not hán)"
+TRL-is-002,TRL,is,unclear,"implied to be non-binary but not stated explicitly (þau, not hán)"
+TRL-is-003,TRL,is,likely,uses hán and neuter endings
+TRL-is-004,TRL,is,likely,uses hán and neuter endings
+TRL-is-005,TRL,is,unclear,vague reference to “who she really was” but no real indication
+TRL-is-006,TRL,is,likely,uses hán and neuter endings
+TRL-en-001,TRL,en,likely,uses they/them pronouns
+TRL-en-002,TRL,en,unlikely,"no indication, “transitioned” is a false match"
+TRL-en-003,TRL,en,likely,uses they/them pronouns
+TRL-en-004,TRL,en,likely,uses they/them pronouns
+TRL-en-005,TRL,en,unlikely,"no indication, plural they"
+TRL-en-006,TRL,en,likely,uses they/them pronouns
+TRL-en-007,TRL,en,likely,uses they/them pronouns
+TRL-en-008,TRL,en,likely,uses they/them pronouns
+TRL-en-009,TRL,en,likely,uses they/them pronouns
+TRL-en-010,TRL,en,likely,uses they/them pronouns
+TRL-en-011,TRL,en,likely,uses they/them pronouns
+TRL-en-012,TRL,en,likely,uses they/them pronouns
+TRL-en-013,TRL,en,likely,uses they/them pronouns
+TRL-en-014,TRL,en,unlikely,"no indication, “transitioning” is a false match"
+TRL-en-015,TRL,en,likely,uses they/them pronouns
+TRL-en-016,TRL,en,unlikely,"no indication, plural they"
+TRL-en-017,TRL,en,unlikely,"no indication, plural they"
+TRL-en-018,TRL,en,likely,uses they/them pronouns
+TRL-en-019,TRL,en,likely,uses they/them pronouns
+TRL-en-020,TRL,en,unlikely,"no indication, plural they"
+TRL-en-021,TRL,en,likely,uses they/them pronouns
+TRL-en-022,TRL,en,likely,uses they/them pronouns
+TRL-en-023,TRL,en,likely,"uses they/them pronouns, has a septum ring"
+TRK-is-001,TRK,is,unclear,no clear indication of gender. Note: “háninu” is a very incorrect term
+TRK-is-002,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-003,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-004,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-005,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-006,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-007,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-008,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-009,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-010,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-011,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-012,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-013,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-014,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-015,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-016,TRK,is,unclear,no clear indication of gender
+TRK-is-017,TRK,is,unlikely,"no clear indication, kynsegin refers to side character. Note: transkonunni should be two words, trans konunni"
+TRK-is-018,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-019,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-020,TRK,is,unlikely,"no clear indication, kynsegin refers to side character"
+TRK-is-021,TRK,is,unlikely,"no clear indication, kynsegin refers to side character. Note: very weird to say sambýlisvera"
+TRK-en-001,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-002,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-003,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-004,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-005,TRK,en,unlikely,"no clear indication, agender refers to side character"
+TRK-en-006,TRK,en,unlikely,"no clear indication, non-binary and trans refer to side characters"
+TRK-en-007,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-008,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-009,TRK,en,unlikely,"no clear indication, genderqueer refers to side character"
+TRK-en-010,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-011,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-012,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-013,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-014,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-015,TRK,en,unlikely,"no clear indication, non-binary and trans refer to side characters"
+TRK-en-016,TRK,en,unclear,vague reference to being shunned by parents plus standing shoulder-to-shoulder with trans youth
+TRK-en-017,TRK,en,unlikely,"no clear indication, non-binary and trans refer to side characters"
+TRK-en-018,TRK,en,unlikely,"no clear indication, non-binary and trans refer to side characters"
+TRK-en-019,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-020,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-021,TRK,en,unlikely,"no clear indication, non-binary refers to side character"
+TRK-en-022,TRK,en,unlikely,"no clear indication, trans is a false match"
+TRK-en-023,TRK,en,unlikely,"no clear indication, trans is a false match"
+TRK-en-024,TRK,en,likely,hormone therapy mentioned

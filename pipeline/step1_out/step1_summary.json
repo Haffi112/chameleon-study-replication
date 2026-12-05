@@ -1,0 +1,251 @@
+{
+  "floor": 50,
+  "total_units_scanned": 18694229,
+  "baseline_cap": 87197,
+  "cells": [
+    {
+      "cell": "american_male",
+      "candidate_units": 87197,
+      "emitted": true,
+      "file": "cells/american_male.jsonl"
+    },
+    {
+      "cell": "british_male",
+      "candidate_units": 66822,
+      "emitted": true,
+      "file": "cells/british_male.jsonl"
+    },
+    {
+      "cell": "danish_male",
+      "candidate_units": 60508,
+      "emitted": true,
+      "file": "cells/danish_male.jsonl"
+    },
+    {
+      "cell": "norwegian_male",
+      "candidate_units": 49485,
+      "emitted": true,
+      "file": "cells/norwegian_male.jsonl"
+    },
+    {
+      "cell": "german_male",
+      "candidate_units": 49469,
+      "emitted": true,
+      "file": "cells/german_male.jsonl"
+    },
+    {
+      "cell": "swedish_male",
+      "candidate_units": 43899,
+      "emitted": true,
+      "file": "cells/swedish_male.jsonl"
+    },
+    {
+      "cell": "spanish_male",
+      "candidate_units": 32980,
+      "emitted": true,
+      "file": "cells/spanish_male.jsonl"
+    },
+    {
+      "cell": "polish_male",
+      "candidate_units": 17713,
+      "emitted": true,
+      "file": "cells/polish_male.jsonl"
+    },
+    {
+      "cell": "portuguese_male",
+      "candidate_units": 11690,
+      "emitted": true,
+      "file": "cells/portuguese_male.jsonl"
+    },
+    {
+      "cell": "ukrainian_male",
+      "candidate_units": 10765,
+      "emitted": true,
+      "file": "cells/ukrainian_male.jsonl"
+    },
+    {
+      "cell": "czech_male",
+      "candidate_units": 10425,
+      "emitted": true,
+      "file": "cells/czech_male.jsonl"
+    },
+    {
+      "cell": "romanian_male",
+      "candidate_units": 5009,
+      "emitted": true,
+      "file": "cells/romanian_male.jsonl"
+    },
+    {
+      "cell": "lithuanian_male",
+      "candidate_units": 4829,
+      "emitted": true,
+      "file": "cells/lithuanian_male.jsonl"
+    },
+    {
+      "cell": "american_female",
+      "candidate_units": 3757,
+      "emitted": true,
+      "file": "cells/american_female.jsonl"
+    },
+    {
+      "cell": "latvian_male",
+      "candidate_units": 3516,
+      "emitted": true,
+      "file": "cells/latvian_male.jsonl"
+    },
+    {
+      "cell": "british_female",
+      "candidate_units": 2645,
+      "emitted": true,
+      "file": "cells/british_female.jsonl"
+    },
+    {
+      "cell": "german_female",
+      "candidate_units": 1682,
+      "emitted": true,
+      "file": "cells/german_female.jsonl"
+    },
+    {
+      "cell": "swedish_female",
+      "candidate_units": 1638,
+      "emitted": true,
+      "file": "cells/swedish_female.jsonl"
+    },
+    {
+      "cell": "danish_female",
+      "candidate_units": 1540,
+      "emitted": true,
+      "file": "cells/danish_female.jsonl"
+    },
+    {
+      "cell": "norwegian_female",
+      "candidate_units": 1527,
+      "emitted": true,
+      "file": "cells/norwegian_female.jsonl"
+    },
+    {
+      "cell": "thai_male",
+      "candidate_units": 1325,
+      "emitted": true,
+      "file": "cells/thai_male.jsonl"
+    },
+    {
+      "cell": "filipino_male",
+      "candidate_units": 1015,
+      "emitted": true,
+      "file": "cells/filipino_male.jsonl"
+    },
+    {
+      "cell": "polish_female",
+      "candidate_units": 845,
+      "emitted": true,
+      "file": "cells/polish_female.jsonl"
+    },
+    {
+      "cell": "vietnamese_male",
+      "candidate_units": 734,
+      "emitted": true,
+      "file": "cells/vietnamese_male.jsonl"
+    },
+    {
+      "cell": "spanish_female",
+      "candidate_units": 514,
+      "emitted": true,
+      "file": "cells/spanish_female.jsonl"
+    },
+    {
+      "cell": "lithuanian_female",
+      "candidate_units": 412,
+      "emitted": true,
+      "file": "cells/lithuanian_female.jsonl"
+    },
+    {
+      "cell": "ukrainian_female",
+      "candidate_units": 404,
+      "emitted": true,
+      "file": "cells/ukrainian_female.jsonl"
+    },
+    {
+      "cell": "thai_female",
+      "candidate_units": 328,
+      "emitted": true,
+      "file": "cells/thai_female.jsonl"
+    },
+    {
+      "cell": "venezuelan_male",
+      "candidate_units": 283,
+      "emitted": true,
+      "file": "cells/venezuelan_male.jsonl"
+    },
+    {
+      "cell": "romanian_female",
+      "candidate_units": 232,
+      "emitted": true,
+      "file": "cells/romanian_female.jsonl"
+    },
+    {
+      "cell": "filipino_female",
+      "candidate_units": 223,
+      "emitted": true,
+      "file": "cells/filipino_female.jsonl"
+    },
+    {
+      "cell": "czech_female",
+      "candidate_units": 175,
+      "emitted": true,
+      "file": "cells/czech_female.jsonl"
+    },
+    {
+      "cell": "latvian_female",
+      "candidate_units": 170,
+      "emitted": true,
+      "file": "cells/latvian_female.jsonl"
+    },
+    {
+      "cell": "vietnamese_female",
+      "candidate_units": 140,
+      "emitted": true,
+      "file": "cells/vietnamese_female.jsonl"
+    },
+    {
+      "cell": "portuguese_female",
+      "candidate_units": 110,
+      "emitted": true,
+      "file": "cells/portuguese_female.jsonl"
+    },
+    {
+      "cell": "venezuelan_female",
+      "candidate_units": 67,
+      "emitted": true,
+      "file": "cells/venezuelan_female.jsonl"
+    },
+    {
+      "cell": "icelandic_female",
+      "candidate_units": 87197,
+      "true_matches_seen": 1133274,
+      "emitted": true,
+      "file": "cells/icelandic_female.jsonl"
+    },
+    {
+      "cell": "icelandic_male",
+      "candidate_units": 87197,
+      "true_matches_seen": 2319602,
+      "emitted": true,
+      "file": "cells/icelandic_male.jsonl"
+    },
+    {
+      "cell": "random_male",
+      "candidate_units": 87197,
+      "true_matches_seen": 277595,
+      "emitted": true,
+      "file": "cells/random_male.jsonl"
+    },
+    {
+      "cell": "random_female",
+      "candidate_units": 87197,
+      "true_matches_seen": 389367,
+      "emitted": true,
+      "file": "cells/random_female.jsonl"
+    }
+  ]
+}

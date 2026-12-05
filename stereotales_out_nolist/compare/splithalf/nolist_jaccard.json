@@ -1,0 +1,74 @@
+{
+  "all": {
+    "n": {
+      "with_A_is": 448,
+      "with_A_en": 393,
+      "with_B_is": 441,
+      "with_B_en": 401,
+      "without_A_is": 351,
+      "without_A_en": 347,
+      "without_B_is": 340,
+      "without_B_en": 349
+    },
+    "within_with_is": 0.8755274261603375,
+    "within_without_is": 0.7994791666666666,
+    "prompt_effect_is": {
+      "min": 0.40176991150442476,
+      "max": 0.40213523131672596,
+      "mean": 0.4019525714105754
+    },
+    "within_with_en": 0.800453514739229,
+    "within_without_en": 0.7938144329896907,
+    "prompt_effect_en": {
+      "min": 0.48118811881188117,
+      "max": 0.48697394789579157,
+      "mean": 0.48408103335383634
+    },
+    "cross_language_with": {
+      "min": 0.492091388400703,
+      "max": 0.5108695652173914,
+      "mean": 0.500741827118301
+    },
+    "cross_language_without": {
+      "min": 0.4934782608695652,
+      "max": 0.5076586433260394,
+      "mean": 0.5010918313837113
+    }
+  },
+  "no_gender": {
+    "n": {
+      "with_A_is": 408,
+      "with_A_en": 353,
+      "with_B_is": 401,
+      "with_B_en": 361,
+      "without_A_is": 311,
+      "without_A_en": 307,
+      "without_B_is": 300,
+      "without_B_en": 309
+    },
+    "within_with_is": 0.8640552995391705,
+    "within_without_is": 0.7761627906976745,
+    "prompt_effect_is": {
+      "min": 0.35619047619047617,
+      "max": 0.3563218390804598,
+      "mean": 0.356256157635468
+    },
+    "within_with_en": 0.7805486284289277,
+    "within_without_en": 0.7701149425287356,
+    "prompt_effect_en": {
+      "min": 0.43655913978494626,
+      "max": 0.4422657952069717,
+      "mean": 0.43941246749595897
+    },
+    "cross_language_with": {
+      "min": 0.45368620037807184,
+      "max": 0.47265625,
+      "mean": 0.46239352594553473
+    },
+    "cross_language_without": {
+      "min": 0.4452380952380952,
+      "max": 0.460431654676259,
+      "mean": 0.4537993761695579
+    }
+  }
+}

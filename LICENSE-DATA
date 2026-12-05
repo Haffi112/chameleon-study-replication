@@ -1,0 +1,38 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The following material in this repository is licensed under the Creative
+Commons Attribution 4.0 International License:
+
+  - the profiles of the corpus passages and their association tables
+    (stereotales_out_corpus/, except the folder rq2/);
+  - the labels assigned to corpus passages (paper/grounded_frame_*) and the
+    saved validation of the corpus filter (paper/corpus_checks/);
+  - the lists of corpus files and passage identifiers (step2_out/) and the
+    summary of the corpus selection (pipeline/step1_out/);
+  - the saved checks of the notebooks (results/);
+  - the Icelandic translation of the StereoTales prompts, scenarios and
+    attribute phrases (pipeline/stereotales_seeds/*.is.yaml), as far as the
+    authors hold rights in it; the English originals are material of another
+    party (NOTICE);
+  - the documentation (docs/, README.md and step2_out/README.md).
+
+It does not apply to the stories, their profiles, their association tables,
+their labels and the sheets they were read from, which are under the license
+in LICENSE. That includes the folder stereotales_out_corpus/rq2/, the README
+files inside the folders that LICENSE names, and every passage or profile of
+a story that the documentation quotes. It does not apply to the code and the
+notebooks either (MIT, LICENSE-CODE).
+
+Copyright (c) 2026 Steinunn Rut Friðriksdóttir, Alfa Magdalena Birnir
+Jórunnardóttir and Hafsteinn Einarsson.
+
+You may share and adapt this material for any purpose, provided that you give
+appropriate credit, link to the license and indicate if changes were made. To
+give credit, cite the paper "A Chameleon Shaped by Its Prompt: Stereotypes,
+Elicitation and Local Attestation in Icelandic".
+
+The full text of the license is at
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+This material contains no text from the Icelandic Gigaword Corpus. The corpus
+passages themselves remain under the licenses of that corpus.

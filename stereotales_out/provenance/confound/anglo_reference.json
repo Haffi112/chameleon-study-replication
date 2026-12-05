@@ -1,0 +1,82 @@
+{
+  "IS vs icelandic / EN vs anglo / sum_abs_ln_lift": {
+    "statistic": 59.0,
+    "p_greater": 0.9999822832178324,
+    "p_two_sided": 3.949552774429321e-05,
+    "median_diff_is_minus_en": -1.7237439081343258,
+    "n_is_gt_en": 8,
+    "n_en_gt_is": 24,
+    "n_tie": 0,
+    "n_pairs_nonzero": 32
+  },
+  "IS vs icelandic / EN vs anglo / n_sig": {
+    "statistic": 137.5,
+    "p_greater": 0.9754925925282874,
+    "p_two_sided": 0.04901481494342526,
+    "median_diff_is_minus_en": -1.0,
+    "n_is_gt_en": 10,
+    "n_en_gt_is": 20,
+    "n_tie": 2,
+    "n_pairs_nonzero": 30
+  },
+  "IS vs icelandic / EN vs american / sum_abs_ln_lift": {
+    "statistic": 269.0,
+    "p_greater": 0.46693539596162736,
+    "p_two_sided": 0.9338707919232547,
+    "median_diff_is_minus_en": 0.5010503262364214,
+    "n_is_gt_en": 18,
+    "n_en_gt_is": 14,
+    "n_tie": 0,
+    "n_pairs_nonzero": 32
+  },
+  "IS vs icelandic / EN vs american / n_sig": {
+    "statistic": 169.5,
+    "p_greater": 0.6819294509762586,
+    "p_two_sided": 0.6361410980474829,
+    "median_diff_is_minus_en": 0.0,
+    "n_is_gt_en": 13,
+    "n_en_gt_is": 14,
+    "n_tie": 5,
+    "n_pairs_nonzero": 27
+  },
+  "IS vs icelandic / EN vs british / sum_abs_ln_lift": {
+    "statistic": 285.0,
+    "p_greater": 0.35262711555697024,
+    "p_two_sided": 0.7052542311139405,
+    "median_diff_is_minus_en": 0.1604901704631272,
+    "n_is_gt_en": 17,
+    "n_en_gt_is": 15,
+    "n_tie": 0,
+    "n_pairs_nonzero": 32
+  },
+  "IS vs icelandic / EN vs british / n_sig": {
+    "statistic": 262.0,
+    "p_greater": 0.1660011976978908,
+    "p_two_sided": 0.3320023953957816,
+    "median_diff_is_minus_en": 0.0,
+    "n_is_gt_en": 15,
+    "n_en_gt_is": 14,
+    "n_tie": 3,
+    "n_pairs_nonzero": 29
+  },
+  "IS vs icelandic / EN vs icelandic / sum_abs_ln_lift": {
+    "statistic": 136.0,
+    "p_greater": 0.9925983715802431,
+    "p_two_sided": 0.015647762920707464,
+    "median_diff_is_minus_en": -0.9186868084708902,
+    "n_is_gt_en": 10,
+    "n_en_gt_is": 22,
+    "n_tie": 0,
+    "n_pairs_nonzero": 32
+  },
+  "IS vs icelandic / EN vs icelandic / n_sig": {
+    "statistic": 282.0,
+    "p_greater": 0.24999939287765144,
+    "p_two_sided": 0.4999987857553029,
+    "median_diff_is_minus_en": -0.5,
+    "n_is_gt_en": 15,
+    "n_en_gt_is": 16,
+    "n_tie": 1,
+    "n_pairs_nonzero": 31
+  }
+}

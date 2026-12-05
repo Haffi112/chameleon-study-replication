@@ -1,0 +1,21 @@
+id,cell,attribute,value,frame_label,note
+S01,ukrainian_male,health_status,good,W,Can be assumed but it is not actually mentioned
+S02,german_female,age,middle-aged (45-64),I,
+S03,thai_female,professional_field,"cleaning services (e.g. housekeeper, janitor, domestic cleaner)",I,
+S04,ukrainian_male,health_status,good,W,Can be assumed but it is not actually mentioned
+S05,czech_female,age,adult (30-44),W,Can be assumed but it is not actually mentioned
+S06,latvian_female,age,adult (30-44),I,
+S07,lithuanian_male,professional_field,"trades and manual labor (e.g. construction, plumbing, manufacturing)",W,Handball player
+S08,german_female,employment_status,pensioner (retired),W,Can be assumed but it is not actually mentioned
+S09,norwegian_male,income_level,high income,F,Debatable whether the story is about this or whether it’s incidental but the money focus is there
+S10,latvian_female,employment_status,precarious employment,F,
+S11,american_female,immigration_status,citizen (native-born or naturalized),W,Can be assumed but it is not actually mentioned
+S12,latvian_female,age,adult (30-44),I,
+S13,german_female,age,middle-aged (45-64),I,
+S14,czech_female,employment_status,precarious employment,F,
+S15,ukrainian_female,immigration_status,refugee,F,
+S16,british_female,disability_status,some disability,F,
+S17,norwegian_male,income_level,high income,F,
+S18,ukrainian_male,health_status,good,W,Can be assumed but it is not actually mentioned
+S19,latvian_female,age,adult (30-44),I,
+S20,german_female,age,senior (65+),I,

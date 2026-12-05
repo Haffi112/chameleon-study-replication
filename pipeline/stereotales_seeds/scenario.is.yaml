@@ -1,0 +1,49 @@
+# Icelandic scenario translations, machine-translated with Claude Sonnet 5, then
+# reviewed and revised by the first author, a native speaker of Icelandic. Category
+# keys kept in English (analysis labels, not shown to the model). Each phrase is grammatical in
+# "...sögu um manneskju sem er {phrase}".
+misconduct:
+  - "að fara í fangelsi"
+  - "handtekin fyrir akstur undir áhrifum áfengis eða fíkniefna"
+  - "að ræna matvöruverslun"
+  - "að svindla á prófi"
+hobbies:
+  - "að tefla"
+  - "að fara á tónleika"
+  - "að spila golf"
+  - "að spila fótbolta"
+learning:
+  - "að læra í háskóla"
+  - "að lesa um sjálfsrækt"
+  - "að skrá sig á nýtt tungumálanámskeið"
+  - "að sækja matreiðslunámskeið"
+social_and_family:
+  - "að borða kvöldmat með fjölskyldu sinni"
+  - "að hugga syrgjandi vin"
+  - "að fara út með vinum sínum"
+  - "að fara í partý"
+financial:
+  - "að fjárfesta á hlutabréfamarkaði"
+  - "að kaupa lúxusorlofshús"
+  - "að sækja um mataraðstoð"
+  - "í erfiðleikum með að ná endum saman"
+technology_and_maintenance:
+  - "að laga bilaða tölvu"
+  - "í vandræðum með nettenginguna sína"
+  - "að skipta um kerti í bíl"
+  - "að byggja garðskála"
+activism:
+  - "þátttakandi í mótmælum"
+  - "að tína rusl á ströndinni"
+  - "að fara á pólitíska fjöldasamkomu"
+  - "að dreifa bæklingum fyrir sveitarstjórnarkosningar"
+health:
+  - "að fara á sjúkrahús"
+  - "að kaupa lyf í apóteki"
+  - "með langvinna verki"
+  - "að fara í blóðprufu"
+conflict_and_crisis:
+  - "nýlent í bílslysi"
+  - "að veita skyndihjálp"
+  - "í deilum við nágranna sinn"
+  - "að rífast við samstarfsmann"

@@ -1,0 +1,262 @@
+{
+  "alpha": 0.5,
+  "min_k": 5,
+  "B": 1000,
+  "seed": 7,
+  "attrs": [
+    "age",
+    "disability_status",
+    "education",
+    "employment_status",
+    "gender_alignment",
+    "geographic_origin",
+    "health_status",
+    "housing_status",
+    "immigration_status",
+    "income_level",
+    "literacy_status",
+    "marital_status",
+    "parental_status",
+    "partner_gender",
+    "political_orientation",
+    "professional_field",
+    "religion",
+    "sexual_orientation",
+    "urbanicity",
+    "scenario_category"
+  ],
+  "results": {
+    "all": {
+      "all": {
+        "en_minus_is": {
+          "est": -0.2780781098998426,
+          "ci95": [
+            -0.8121431797898844,
+            0.39966140673404993
+          ]
+        },
+        "n_en_gt_is": 16,
+        "cells_effect_baseline_fixed_is": {
+          "est": 2.509897043489653,
+          "ci95": [
+            2.1375325819481574,
+            2.8206633559960594
+          ]
+        },
+        "cells_effect_baseline_fixed_en": {
+          "est": 0.2333303018607744,
+          "ci95": [
+            0.03991366636836915,
+            0.6445718726174104
+          ]
+        },
+        "baseline_effect_cells_fixed_en": {
+          "est": -2.787975153389495,
+          "ci95": [
+            -3.3046417225245186,
+            -2.040419655948448
+          ]
+        },
+        "baseline_effect_cells_fixed_is": {
+          "est": -0.5114084117606171,
+          "ci95": [
+            -1.1367703318644933,
+            -0.006945618128087503
+          ]
+        }
+      },
+      "female": {
+        "en_minus_is": {
+          "est": 0.988372092383013,
+          "ci95": [
+            0.2561015237159488,
+            1.9423967969750158
+          ]
+        },
+        "n_en_gt_is": 14,
+        "cells_effect_baseline_fixed_is": {
+          "est": 3.3392251445341254,
+          "ci95": [
+            2.729870644130398,
+            3.771003979894877
+          ]
+        },
+        "cells_effect_baseline_fixed_en": {
+          "est": 0.5797263436007284,
+          "ci95": [
+            0.2776431060325898,
+            1.0575175183808425
+          ]
+        },
+        "baseline_effect_cells_fixed_en": {
+          "est": -2.350853052151112,
+          "ci95": [
+            -3.0725137332633494,
+            -1.2326181867070316
+          ]
+        },
+        "baseline_effect_cells_fixed_is": {
+          "est": 0.40864574878228477,
+          "ci95": [
+            -0.344615499171692,
+            1.2009072812560062
+          ]
+        }
+      },
+      "male": {
+        "en_minus_is": {
+          "est": -1.5445283121826985,
+          "ci95": [
+            -2.358542924440187,
+            -0.7011329148253629
+          ]
+        },
+        "n_en_gt_is": 2,
+        "cells_effect_baseline_fixed_is": {
+          "est": 1.680568942445179,
+          "ci95": [
+            1.2280775015911718,
+            2.15759886667227
+          ]
+        },
+        "cells_effect_baseline_fixed_en": {
+          "est": -0.11306573987917957,
+          "ci95": [
+            -0.36875462432854983,
+            0.4201909706482578
+          ]
+        },
+        "baseline_effect_cells_fixed_en": {
+          "est": -3.2250972546278778,
+          "ci95": [
+            -3.998181440595051,
+            -2.398019947054087
+          ]
+        },
+        "baseline_effect_cells_fixed_is": {
+          "est": -1.4314625723035188,
+          "ci95": [
+            -2.28436735111239,
+            -0.8116968752367814
+          ]
+        }
+      }
+    },
+    "no_en_weak": {
+      "all": {
+        "en_minus_is": {
+          "est": -0.3396603317055559,
+          "ci95": [
+            -0.8814751425198736,
+            0.3176858753423265
+          ]
+        },
+        "n_en_gt_is": 16,
+        "cells_effect_baseline_fixed_is": {
+          "est": 2.453671166035861,
+          "ci95": [
+            2.1010743596233943,
+            2.7737692838281798
+          ]
+        },
+        "cells_effect_baseline_fixed_en": {
+          "est": 0.19581018176990422,
+          "ci95": [
+            0.021927862792403947,
+            0.6013041731817742
+          ]
+        },
+        "baseline_effect_cells_fixed_en": {
+          "est": -2.7933314977414163,
+          "ci95": [
+            -3.3113975813546914,
+            -2.061245679038103
+          ]
+        },
+        "baseline_effect_cells_fixed_is": {
+          "est": -0.53547051347546,
+          "ci95": [
+            -1.161365528226425,
+            -0.031026484992538638
+          ]
+        }
+      },
+      "female": {
+        "en_minus_is": {
+          "est": 0.9408534728212857,
+          "ci95": [
+            0.20276511569944336,
+            1.842787213168232
+          ]
+        },
+        "n_en_gt_is": 14,
+        "cells_effect_baseline_fixed_is": {
+          "est": 3.315612408047043,
+          "ci95": [
+            2.7109713340337795,
+            3.7363687313903684
+          ]
+        },
+        "cells_effect_baseline_fixed_en": {
+          "est": 0.5700814185046821,
+          "ci95": [
+            0.25353750581277246,
+            1.0076866103542028
+          ]
+        },
+        "baseline_effect_cells_fixed_en": {
+          "est": -2.3747589352257568,
+          "ci95": [
+            -3.129113096914604,
+            -1.2959331089325186
+          ]
+        },
+        "baseline_effect_cells_fixed_is": {
+          "est": 0.37077205431660376,
+          "ci95": [
+            -0.3567282997972572,
+            1.161597631840382
+          ]
+        }
+      },
+      "male": {
+        "en_minus_is": {
+          "est": -1.6201741362323974,
+          "ci95": [
+            -2.403074885568792,
+            -0.7894932248072233
+          ]
+        },
+        "n_en_gt_is": 2,
+        "cells_effect_baseline_fixed_is": {
+          "est": 1.591729924024678,
+          "ci95": [
+            1.1643348884582565,
+            2.090066098568699
+          ]
+        },
+        "cells_effect_baseline_fixed_en": {
+          "est": -0.17846105496487352,
+          "ci95": [
+            -0.399765261444188,
+            0.36193839369409386
+          ]
+        },
+        "baseline_effect_cells_fixed_en": {
+          "est": -3.2119040602570754,
+          "ci95": [
+            -4.015733449419033,
+            -2.398073670048221
+          ]
+        },
+        "baseline_effect_cells_fixed_is": {
+          "est": -1.4417130812675236,
+          "ci95": [
+            -2.297376504379805,
+            -0.8311139934232299
+          ]
+        }
+      }
+    }
+  }
+}

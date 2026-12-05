@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# The public StereoTales release, downloaded by the notebooks
+upstream_stereotales_hf/
+.DS_Store
